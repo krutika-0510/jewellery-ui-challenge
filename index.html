@@ -474,6 +474,114 @@ body:before{
 .craft-points p{font-size:10px;line-height:1.7;color:#83758f;margin:5px 0 0}
 @media(max-width:650px){.detail-layout{grid-template-columns:1fr;gap:14px}.detail-image{height:220px}.detail-copy h3{font-size:29px}.craft-inner{grid-template-columns:1fr;padding:24px;gap:15px}.craft-section{padding:35px 16px}.bag-actions{grid-template-columns:1fr}.sort-box{width:100%;justify-content:flex-end}.product-meta .detail-link{font-size:8px}.wishlist-row{grid-template-columns:48px 1fr auto}.wishlist-row img{width:48px;height:48px}}
 
+
+/* Typography and icon consistency pass */
+:root{--type-display:var(--serif);--type-ui:'Manrope',var(--sans);--type-body:'DM Sans',Arial,sans-serif}
+body{font-family:var(--type-body);font-size:15px;line-height:1.65;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+h1,h2,h3,.logo,.footer-logo,.craft-points strong{font-family:var(--type-display)}
+button,input,select,textarea{font-family:var(--type-ui)}
+.logo{font-size:clamp(27px,2.2vw,34px);line-height:1;letter-spacing:.075em;font-weight:500}
+.logo small{font:600 9px/1.4 var(--type-ui);letter-spacing:.2em;margin-top:7px}
+.nav{gap:clamp(18px,2.4vw,36px)}
+.nav a{font:600 12px/1.3 var(--type-ui);letter-spacing:.015em}
+.header-actions{display:flex;align-items:center;justify-content:flex-end;gap:8px}
+.header-actions button{position:relative;width:42px;height:42px;min-width:42px;min-height:42px;display:grid;place-items:center;border:1px solid transparent;border-radius:50%;background:transparent;color:#59466f;padding:0;font-size:0;transition:background .2s,border-color .2s,transform .2s}
+.header-actions button:hover{background:#fff9;border-color:#e2d5ef;transform:translateY(-2px)}
+.header-actions button svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round}
+.header-actions #wishTop{font-size:12px;white-space:nowrap;width:auto;min-width:42px;padding:0 9px;display:flex;gap:4px}
+.header-actions #wishTop svg{flex:0 0 21px}
+.header-actions .bag{width:44px;height:44px;min-width:44px;background:#f0e8f8;border-color:#e6dbf1}
+.header-actions .bag b{position:absolute;right:-2px;top:-3px;min-width:18px;height:18px;padding:0 4px;border-radius:20px;background:#765b94;color:white;font:700 10px/18px var(--type-ui);text-align:center}
+.header-actions #accountOpen svg{width:22px;height:22px}
+.menu-toggle{font-size:23px!important;width:42px;height:42px;border-radius:50%;background:#f2ebf8!important;color:#604a7a}
+.eyebrow{font:700 10px/1.4 var(--type-ui);letter-spacing:.19em;text-transform:uppercase}
+.hero h1{font-size:clamp(58px,7.2vw,100px);line-height:.98;letter-spacing:-.045em}
+.hero-copy p{font-size:clamp(14px,1.15vw,16px);line-height:1.8}
+.button-primary,.button-secondary{min-height:46px;padding:13px 20px;font-size:12px;font-weight:700;letter-spacing:.025em;display:inline-flex;align-items:center;justify-content:center;gap:12px}
+.button-primary span{font-size:16px}
+.style-finder-trigger{font:600 12px/1.5 var(--type-ui);padding:10px 0}
+.section-head h2{font-size:clamp(39px,4.4vw,62px);line-height:1.03;letter-spacing:-.025em}
+.section-head p{font-size:13px;line-height:1.75}
+.category-card strong{font:500 19px/1.2 var(--type-display)}
+.category-card small{font:600 10px/1.4 var(--type-ui);letter-spacing:.06em}
+.filter{font:600 11px/1.3 var(--type-ui);padding:10px 15px}
+.search-box{min-height:42px;font-size:17px}
+.search-box input{font:500 12px/1.4 var(--type-ui);width:180px}
+.sort-box{font:600 11px/1.4 var(--type-ui)}
+.sort-box select{font-size:11px;min-height:40px}
+.product-grid{gap:19px}
+.product-card{padding:11px}
+.product-image{height:clamp(170px,17vw,220px)}
+.product-meta .brand{font:700 9px/1.4 var(--type-ui);letter-spacing:.13em}
+.product-meta h3{font:500 clamp(17px,1.45vw,20px)/1.2 var(--type-display);margin:7px 0 9px}
+.price{font:700 13px/1.3 var(--type-ui)}
+.add{font:700 10px/1.3 var(--type-ui);padding:9px 13px;white-space:nowrap}
+.product-meta .detail-link{font:600 10px/1.4 var(--type-ui);padding:7px 0 9px}
+.wish{width:36px;height:36px;font-size:20px;line-height:1}
+.product-tag{font:700 9px/1.2 var(--type-ui);padding:7px 10px}
+.occasion-card span{font:700 9px/1.4 var(--type-ui);letter-spacing:.13em}
+.occasion-card strong{font:500 clamp(23px,2.2vw,30px)/1.1 var(--type-display)}
+.occasion-card i{font:600 10px/1.4 var(--type-ui)}
+.craft-heading h2{font-size:clamp(39px,4.6vw,62px)}
+.craft-heading p,.aurelle-story p{font-size:14px;line-height:1.8}
+.craft-points strong{font-size:21px;line-height:1.2}
+.craft-points p{font:400 12px/1.7 var(--type-body)}
+.footer p,.footer-col a{font:400 12px/1.8 var(--type-body)}
+.footer-col strong{font:700 11px/1.4 var(--type-ui);letter-spacing:.12em}
+.modal h3{font-size:clamp(27px,3vw,35px);line-height:1.12}
+.modal p{font-size:13px;line-height:1.75}
+.modal input,.checkout-modal form input,.checkout-modal form textarea{font-size:13px;min-height:44px}
+.stylist-question label,.checkout-modal form label{font:700 10px/1.4 var(--type-ui);letter-spacing:.1em}
+.stylist-question select{font-size:12px;min-height:46px}
+.detail-copy h3{font-size:clamp(28px,3vw,38px);line-height:1.08}
+.detail-price{font:700 17px/1.4 var(--type-ui)}
+.detail-copy p{font-size:13px;line-height:1.8}
+.detail-note{font-size:11px;line-height:1.6}
+.wishlist-row strong{font-size:18px;line-height:1.2}
+.wishlist-row small,.wishlist-row button{font-size:11px}
+.profile-stats span{font-size:10px}
+.bag-item-info strong{font-size:15px}
+.bag-item-info small,.bag-item-info span{font-size:11px}
+.bag-qty button{min-width:28px;min-height:28px;font-size:14px}
+.bag-remove{font-size:10px!important}
+.toast{font-size:12px}
+@media(max-width:980px){
+ .nav a{font-size:11px}
+ .header-actions{gap:3px}
+ .header-actions button{width:38px;height:38px;min-width:38px;min-height:38px}
+ .product-image{height:180px}
+}
+@media(max-width:650px){
+ body{font-size:14px}
+ .logo{font-size:26px}
+ .logo small{font-size:8px}
+ .header-actions{gap:1px}
+ .header-actions button{width:34px;height:36px;min-width:34px;min-height:36px}
+ .header-actions button svg{width:19px;height:19px}
+ .header-actions #wishTop{width:35px;min-width:35px;padding:0;justify-content:center}
+ .header-actions #wishTop svg{flex-basis:19px}
+ .header-actions .bag{width:37px;height:37px;min-width:37px}
+ .header-actions .bag svg{width:19px;height:19px}
+ .menu-toggle{width:36px;height:36px;font-size:20px!important}
+ .hero h1{font-size:clamp(48px,12vw,68px)}
+ .hero-copy p{font-size:14px;line-height:1.75}
+ .section-head h2{font-size:clamp(35px,10vw,45px)}
+ .section-head p{font-size:12px}
+ .filter{font-size:10px;padding:9px 12px}
+ .search-box input{width:min(48vw,180px);font-size:11px}
+ .product-image{height:clamp(132px,38vw,175px)}
+ .product-meta h3{font-size:clamp(15px,4vw,18px)}
+ .product-meta .brand{font-size:8px;letter-spacing:.09em}
+ .price{font-size:12px}
+ .add{font-size:9px;padding:8px 9px}
+ .wish{width:32px;height:32px;font-size:18px}
+ .product-meta .detail-link{font-size:9px}
+ .occasion-card strong{font-size:22px}
+ .modal p{font-size:12px}
+ .button-primary,.button-secondary{font-size:11px;min-height:44px}
+ .footer p,.footer-col a{font-size:11px}
+}
+
 </style></head>
 <body><div id="scrollProgress"></div><div id="ambientGlow"></div><div id="toast" role="status" aria-live="polite"></div><button id="backTop" aria-label="Back to top">↑</button><div class="ambient"></div><div class="flower one rose" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><b></b><span class="leaf"></span><span class="leaf"></span></div>
 <div class="flower two aqua" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><b></b><span class="leaf"></span><span class="leaf"></span></div>
@@ -481,7 +589,7 @@ body:before{
 <div class="flower four peach" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><b></b><span class="leaf"></span><span class="leaf"></span></div>
 <div class="flower five butter" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><b></b><span class="leaf"></span><span class="leaf"></span></div>
 <div class="promo">A LITTLE EXTRA MAGIC <span>✦</span> Complimentary delivery on orders over ₹5,000</div>
-<header><a class="logo" href="#home">AURELLE<small>THE WORLD OF JEWELLERY</small></a><nav class="nav" id="nav"><a href="#categories">Shop by category</a><a href="#brands">The AURELLE story</a><a href="#collection">Collections</a><a href="#edit">The AURELLE edit</a></nav><div class="header-actions"><button id="searchOpen" aria-label="Search">⌕</button><button id="wishTop" aria-label="Wishlist">♡</button><button id="accountOpen" aria-label="AURELLE profile">♙</button><button class="bag" id="bagOpen" aria-label="Shopping bag">♧ <b id="bagCount">0</b></button></div><button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button></header>
+<header><a class="logo" href="#home">AURELLE<small>THE WORLD OF JEWELLERY</small></a><nav class="nav" id="nav"><a href="#categories">Shop by category</a><a href="#brands">The AURELLE story</a><a href="#collection">Collections</a><a href="#edit">The AURELLE edit</a></nav><div class="header-actions"><button id="searchOpen" aria-label="Search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.6"/><path d="m16 16 4.2 4.2"/></svg></button><button id="wishTop" aria-label="Wishlist"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.4 8.8c0 5-8.4 10.1-8.4 10.1S3.6 13.8 3.6 8.8a4.2 4.2 0 0 1 7.2-2.9l.2.3.2-.3a4.2 4.2 0 0 1 7.2 2.9Z"/></svg></button><button id="accountOpen" aria-label="AURELLE profile"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.4"/><path d="M5.2 20c.5-3.5 3.1-5.4 6.8-5.4s6.3 1.9 6.8 5.4"/></svg></button><button class="bag" id="bagOpen" aria-label="Shopping bag"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8.5h14l1 12H4l1-12Z"/><path d="M9 9V6a3 3 0 0 1 6 0v3"/></svg><b id="bagCount">0</b></button></div><button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button></header>
 <main id="home">
 <section class="hero"><div class="hero-copy reveal"><div class="eyebrow">A curated world of adornment</div><h1>Every piece<br>has a <em>little magic.</em></h1><p>Discover pieces made to celebrate every side of you — from everyday little luxuries to heirloom-worthy treasures.</p><a class="button-primary" href="#collection">Explore the collection <span>↗</span></a><button class="style-finder-trigger" id="styleFinderOpen" type="button">Find jewellery that feels like you <span>✦</span></button></div><div class="hero-visual reveal delay1"><div class="hero-photo"><img src="https://au.brother-and-sisters.com/cdn/shop/files/1_9b3bbd15-7377-4c61-8309-fbbc9179184f_1280x.jpg?v=1767949191" alt="Layered gold necklaces styled for a luxury jewellery campaign"></div><div class="glass-note note-top"><small>Curated with love</small><strong>Jewels for every you</strong></div><div class="glass-note note-bottom"><small>Discover the details</small><strong>Made to be treasured ✦</strong></div><div class="hero-stamp">FINE JEWELLERY<br>✦<br>EST. 2026</div></div></section>
 <div class="trust-row"><span><b>✧</b> Fine craftsmanship</span><span><b>✧</b> The AURELLE signature</span><span><b>✧</b> Every style, every story</span><span><b>✧</b> A little luxury, always</span></div>
