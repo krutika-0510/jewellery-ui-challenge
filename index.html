@@ -762,7 +762,7 @@ function renderWishlist(){
 }
 $('#wishTop').addEventListener('click',()=>{renderWishlist();openModal('wishlistModal')});
 $('#wishlistItems').addEventListener('click',e=>{const b=e.target.closest('[data-wish-remove]');if(!b)return;const card=cards[Number(b.dataset.wishRemove)];const wish=card?.querySelector('.wish');if(wish){wish.classList.remove('on');wish.textContent='♡'}renderWishlist()});
-$('.wish').forEach(b=>b.addEventListener('click',()=>setTimeout(renderWishlist,0)));
+$$('.wish').forEach(b=>b.addEventListener('click',()=>setTimeout(renderWishlist,0)));
 $('#accountOpen').addEventListener('click',()=>{renderWishlist();$('#profileBag').textContent=bagCount;openModal('accountModal')});
 $('#profileStylist').addEventListener('click',()=>{closeModal('accountModal');openModal('stylistModal')});
 $('#styleFinderOpen').addEventListener('click',()=>{});
