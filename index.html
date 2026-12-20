@@ -920,6 +920,14 @@ h1,h2,h3,h4,strong,b{color:inherit}
  .flower,.hero-stamp,.jewel-ring,.jewel-earring,.stage-orb{animation:none!important}
 }
 
+
+
+/* Resilient image presentation: preserve the composition when a remote host blocks an asset. */
+.image-fallback{position:relative!important;display:grid!important;place-items:center!important;overflow:hidden!important;background:radial-gradient(ellipse at 50% 35%,rgba(255,255,255,.96),rgba(232,218,245,.86) 48%,rgba(210,190,229,.72))!important;border:1px solid rgba(255,255,255,.78)!important}
+.image-fallback::after{content:'AURELLE  ·  FINE JEWELLERY';display:block;padding:10px;color:#624b73;font:700 9px/1.5 'Manrope',sans-serif;letter-spacing:.16em;text-align:center}
+.floating-jewel.image-fallback{min-width:76px;min-height:86px}
+.detail-image.image-fallback{min-height:220px;border-radius:18px}
+@media(max-width:650px){.image-fallback::after{font-size:8px;letter-spacing:.1em}}
 </style></head>
 <body><div id="scrollProgress"></div><div id="ambientGlow"></div><div id="toast" role="status" aria-live="polite"></div><button id="backTop" aria-label="Back to top">↑</button><div class="ambient"></div><div class="flower one rose" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><b></b><span class="leaf"></span><span class="leaf"></span></div>
 <div class="flower two aqua" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><b></b><span class="leaf"></span><span class="leaf"></span></div>
@@ -1031,7 +1039,7 @@ $$('.wish').forEach(b=>b.addEventListener('click',()=>toast(b.classList.contains
 $$('.category-card').forEach(card=>card.setAttribute('role','button'));
 $$('.category-card').forEach(card=>card.setAttribute('tabindex','0'));
 $$('.category-card').forEach(card=>card.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();card.click()}}));
-$$('.product-image img,.cat-img img,.occasion-card img,.hero-photo img,.banner-image img').forEach(img=>{img.addEventListener('error',()=>{img.style.display='none';img.parentElement.classList.add('image-fallback');img.alt='AURELLE jewellery image placeholder'})});
+$('img').forEach(img=>{img.addEventListener('error',()=>{img.hidden=true;img.parentElement?.classList.add('image-fallback')})});
 
 /* Hover, wishlist, category filters and the style finder provide lightweight interactions. */
 
