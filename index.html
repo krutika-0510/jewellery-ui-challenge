@@ -24,6 +24,90 @@ footer{background:#211b1c;color:var(--ivory);padding:68px 6% 25px}.foot-top{disp
 @media(max-width:850px){.nav{gap:18px}.nav-note{display:none}.hero-inner{left:7%}.campaign{grid-template-columns:1fr}.campaign-image{min-height:470px}.campaign-copy{padding:70px 9%}.category{height:350px}.foot-links{gap:32px}}
 @media(max-width:620px){header{height:68px;padding:0 5%}.brand{font-size:28px}.nav{display:none;position:absolute;top:68px;left:0;right:0;background:var(--wine);padding:24px 7%;flex-direction:column;gap:17px}.nav.open{display:flex}.menu{display:block}.hero{min-height:660px;height:92svh}.hero-bg{background-position:58% center}.hero-inner{left:7%;right:7%;top:47%}.hero h1{font-size:clamp(82px,19vw,122px)}.hero-side{right:4%;font-size:7px}.intro{padding:95px 7% 105px}.section,.categories{padding-left:5%;padding-right:5%;padding-bottom:100px}.section-head{gap:14px}.section-head h2{font-size:48px}.products{grid-template-columns:1fr 1fr;gap:22px 12px}.product:last-child{display:none}.product-meta h3{font-size:19px}.product-meta p{font-size:7px}.price{font-size:9px}.quick{display:none}.campaign{margin:0 5% 100px}.campaign-image{min-height:390px}.campaign-copy{padding:60px 8%}.category-grid{grid-template-columns:1fr 1fr;gap:12px}.category{height:280px}.category:first-child{grid-column:span 2;height:370px}.category:nth-child(2),.category:nth-child(3){margin-top:0}.category-caption h3{font-size:28px}.statement{padding:95px 7%}.story{grid-template-columns:1fr}.story-image img{height:410px;min-height:410px}.story-copy{padding:70px 8%}.newsletter{padding:90px 7%}.foot-top{display:block}.foot-links{margin-top:38px;gap:38px}.foot-brand{font-size:40px}.foot-bottom{flex-wrap:wrap;gap:12px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
+
+/* Precision typography, balanced image scale and campaign motion */
+:root{--body-size:13px}
+body{font-size:13px}
+.nav a,.nav-note{font-size:10px;letter-spacing:.15em}
+.brand{font-size:31px;letter-spacing:.16em}
+.hero-inner{max-width:620px;left:9%;top:49%}
+.hero h1{font-size:clamp(76px,9.2vw,132px);line-height:.91;letter-spacing:-.025em;margin:30px 0 22px}
+.hero h1 em{font-size:.57em;line-height:1.05;margin:14px 0 0 1.15em;white-space:nowrap}
+.eyebrow{font-size:10px;letter-spacing:.24em}
+.hero-copy{font-size:14px;line-height:1.8;max-width:370px;margin:26px 0}
+.cta{font-size:10px;letter-spacing:.14em;padding:15px 18px}
+.hero-index{font-size:13px}.hero-side{font-size:9px}
+.intro{padding:100px 8% 105px}
+.intro h2{font-size:clamp(43px,5.4vw,72px);line-height:1.12;max-width:850px;margin:24px auto}
+.intro p{font-size:14px;line-height:1.9;max-width:520px}
+.section{padding-bottom:105px}
+.section-head h2{font-size:clamp(43px,5vw,66px)}
+.text-link{font-size:10px;letter-spacing:.13em}
+.products{gap:24px}
+.photo{aspect-ratio:1.03;max-height:440px}
+.product-meta{padding:13px 2px}
+.product-meta h3{font-size:23px}
+.product-meta p{font-size:10px;letter-spacing:.1em}
+.price{font-size:12px}
+.label{font-size:9px;padding:8px 10px}
+.quick{font-size:10px}
+.campaign{min-height:0;margin-bottom:105px}
+.campaign-image{min-height:0;height:500px}
+.campaign-copy{padding:8%}
+.campaign-copy h2{font-size:clamp(58px,6vw,82px);line-height:.94;margin:24px 0}
+.campaign-copy p,.story-copy p{font-size:14px;line-height:1.9}
+.categories{padding-bottom:110px}
+.category{height:350px}
+.category:nth-child(2){margin-top:35px}.category:nth-child(3){margin-top:70px}
+.category-caption{left:20px;bottom:20px}
+.category-caption small{font-size:9px;letter-spacing:.14em}
+.category-caption h3{font-size:31px}
+.statement{padding:100px 8%}
+.statement h2{font-size:clamp(43px,5.6vw,76px);line-height:1.13}
+.statement p{font-size:10px;letter-spacing:.18em}
+.story{min-height:0}
+.story-image img{min-height:0;height:520px}
+.story-copy{padding:9%}
+.story-copy h2{font-size:clamp(58px,5.8vw,80px);line-height:.96}
+.newsletter{padding:90px 8%}
+.newsletter h2{font-size:clamp(44px,5vw,68px)}
+.newsletter p{font-size:13px}
+.signup input{font-size:13px}.signup button{font-size:10px}
+.foot-brand{font-size:42px}.foot-links a{font-size:12px}.foot-links small{font-size:9px}
+.foot-bottom{font-size:9px;letter-spacing:.1em}
+.marquee{overflow:hidden;background:var(--wine);color:var(--ivory);padding:20px 0;white-space:nowrap}
+.marquee-track{display:flex;width:max-content;animation:marqueeMove 28s linear infinite}
+.marquee span{font:clamp(25px,3.2vw,42px) var(--display);letter-spacing:.06em;padding:0 28px}
+.marquee i{font:normal 20px var(--serif);color:var(--gold);align-self:center}
+@keyframes marqueeMove{to{transform:translateX(-50%)}}
+@media(max-width:850px){.hero h1{font-size:clamp(74px,11vw,112px)}.campaign-image{height:420px}.category{height:300px}.story-image img{height:440px}}
+@media(max-width:620px){
+.hero{min-height:630px}.hero-inner{left:7%;right:8%;top:47%}
+.hero h1{font-size:clamp(70px,16vw,98px);line-height:.95;margin:26px 0 18px}
+.hero h1 em{font-size:.54em;margin:13px 0 0 .7em}
+.hero-copy{font-size:13px;max-width:290px;line-height:1.75}
+.hero-side{font-size:8px}.hero-index{font-size:12px}
+.intro{padding:78px 7% 82px}.intro h2{font-size:clamp(39px,10vw,54px);line-height:1.13}
+.intro p{font-size:13px}
+.section,.categories{padding-bottom:78px}
+.section-head h2{font-size:40px}
+.products{gap:18px 12px}.product:last-child{display:block}
+.photo{aspect-ratio:.92;max-height:none}
+.product-meta{display:block;padding:11px 1px}.product-meta h3{font-size:19px}.product-meta p{font-size:9px;line-height:1.5}.price{display:block;font-size:11px;padding-top:7px}
+.label{font-size:8px;top:9px;left:9px}
+.campaign{margin:0 5% 78px}.campaign-image{height:310px;min-height:0}.campaign-copy{padding:48px 7%}
+.campaign-copy h2{font-size:64px}.campaign-copy p,.story-copy p{font-size:13px}
+.category-grid{gap:10px}.category{height:235px}.category:first-child{height:300px}
+.category:nth-child(2),.category:nth-child(3){margin-top:0}
+.category-caption{left:13px;bottom:14px}.category-caption small{font-size:7px}.category-caption h3{font-size:24px}
+.statement{padding:78px 7%}.statement h2{font-size:clamp(39px,9vw,54px)}
+.story-image img{height:330px;min-height:0}.story-copy{padding:58px 8%}.story-copy h2{font-size:62px}
+.newsletter{padding:75px 7%}.newsletter h2{font-size:46px}.newsletter p{font-size:12px}
+.foot-brand{font-size:36px}.foot-links{gap:28px}.foot-links a{font-size:11px}
+.foot-bottom{font-size:8px}
+}
+@media(prefers-reduced-motion:reduce){.marquee-track{animation:none}}
+
 </style>
 </head>
 <body>
@@ -32,6 +116,7 @@ footer{background:#211b1c;color:var(--ivory);padding:68px 6% 25px}.foot-top{disp
 <main>
 <section class="hero" id="home"><div class="hero-bg"></div><div class="hero-inner"><div class="eyebrow">An expression of you</div><h1>Wear<br>your <em>own light.</em></h1><p class="hero-copy">Jewellery with a point of view. Sculptural forms, considered details and a little unexpected magic.</p><a class="cta" href="#collection">Enter the collection <b>↗</b></a></div><div class="hero-index">01 — The new expression</div><div class="hero-side">Objects to keep · Stories to tell</div><div class="scroll-line"></div></section>
 <section class="intro reveal"><div class="eyebrow">A different kind of precious</div><h2>Not made to follow.<br>Made to <em>mean something.</em></h2><p>Adornment is personal. It can be a quiet signature, a bold beginning, or a reminder of who you are. Find the pieces that feel like you.</p><div class="ornament">✳</div></section>
+<div class="marquee" aria-label="AURELLE jewellery, made to be yours"><div class="marquee-track"><span>THE ART OF ADORNMENT</span><i>✳</i><span>MADE TO BE YOURS</span><i>✳</i><span>OBJECTS TO KEEP</span><i>✳</i><span>THE ART OF ADORNMENT</span><i>✳</i><span>MADE TO BE YOURS</span><i>✳</i><span>OBJECTS TO KEEP</span><i>✳</i></div></div>
 <section class="section" id="collection"><div class="section-head reveal"><div><div class="eyebrow">The pieces you'll live in</div><h2>Considered forms.</h2></div><a class="text-link" href="#categories">Explore the edit ↗</a></div><div class="products">
 <article class="product reveal"><div class="photo"><img loading="lazy" src="https://images.unsplash.com/photo-1611652022419-a9419f74343d?auto=format&fit=crop&w=1000&q=88" alt="Sculptural gold jewellery"><span class="label">A signature</span><span class="quick">Discover the piece ↗</span></div><div class="product-meta"><div><h3>Solace Hoops</h3><p>Gold vermeil · 18k finish</p></div><span class="price">₹ 8,900</span></div></article>
 <article class="product reveal delay1"><div class="photo"><img loading="lazy" src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=1000&q=88" alt="Minimal gold ring with a luminous stone"><span class="label">New form</span><span class="quick">Discover the piece ↗</span></div><div class="product-meta"><div><h3>Étoile Ring</h3><p>Gold · luminous stone</p></div><span class="price">₹ 12,500</span></div></article>
