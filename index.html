@@ -540,7 +540,7 @@ body:before{
 <div class="overlay" id="confirmationModal" role="dialog" aria-modal="true" aria-labelledby="confirmationTitle"><div class="modal"><div class="confirmation-mark">✦</div><h3 id="confirmationTitle">A lovely choice.</h3><p>Your checkout preview is complete. No order has been placed and no payment has been taken.</p><button class="button-primary" data-close="confirmationModal">Back to AURELLE <span>↗</span></button></div></div>
 <script>
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
-const styleFinder=$('#styleFinderModal'),styleChoices=$('.style-choices [data-style]'),showMyEdit=$('#showMyEdit');let chosenStyle='';
+const styleFinder=$('#styleFinderModal'),styleChoices=$$('.style-choices [data-style]'),showMyEdit=$('#showMyEdit');let chosenStyle='';
 $('#styleFinderOpen').addEventListener('click',()=>openModal('stylistModal'));
 styleChoices.forEach(choice=>choice.addEventListener('click',()=>{styleChoices.forEach(item=>item.classList.remove('selected'));choice.classList.add('selected');chosenStyle=choice.dataset.style;showMyEdit.disabled=false;$('#styleNote').textContent='A lovely starting point — your edit is ready when you are.'}));
 showMyEdit.addEventListener('click',()=>{if(!chosenStyle)return;activeFilter=chosenStyle;filters.forEach(item=>item.classList.toggle('active',item.dataset.filter===chosenStyle));catCards.forEach(item=>item.classList.remove('active'));search.value='';filterProducts();closeModal('styleFinderModal');$('#collection').scrollIntoView({behavior:'smooth'});toast('Your '+chosenStyle.toLowerCase()+' edit is waiting for you ✦')});
