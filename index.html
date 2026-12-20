@@ -1032,6 +1032,45 @@ h1,h2,h3,h4,strong,b{color:inherit}
  #occasions .occasion-card strong{font-size:17px}
 }
 
+
+/* AURELLE motion suite — cinematic, restrained and accessible */
+:root{--motion-ease:cubic-bezier(.22,.72,.18,1)}
+@media (prefers-reduced-motion:no-preference){
+  .hero-copy .eyebrow,.hero-copy h1,.hero-copy p,.hero-copy .button-primary{opacity:0;animation:aurelleRise .85s var(--motion-ease) forwards}
+  .hero-copy .eyebrow{animation-delay:.12s}.hero-copy h1{animation-delay:.25s}.hero-copy p{animation-delay:.4s}.hero-copy .button-primary{animation-delay:.55s}
+  .hero-photo{clip-path:inset(12% 0 12% 0 round 48% 48% 12px 12px);animation:aurelleCurtain 1.25s .18s var(--motion-ease) forwards}
+  .hero-visual .glass-note{opacity:0;animation:aurelleRise .8s .72s var(--motion-ease) forwards}
+  .hero-visual .note-bottom{animation-delay:.88s}
+  .hero-stamp{animation:spin 22s linear infinite,stampIn .9s .8s both}
+  .motion-ready .reveal{transition:opacity .8s var(--motion-ease),transform .8s var(--motion-ease),filter .8s var(--motion-ease)}
+  .motion-ready .reveal:not(.in-view){opacity:0;transform:translateY(28px);filter:blur(5px)}
+  .motion-ready .reveal.in-view{opacity:1;transform:translateY(0);filter:blur(0)}
+  .motion-ready .product-card.reveal:not(.in-view){transform:translateY(32px) scale(.985)}
+  .product-card{transform-style:preserve-3d;will-change:transform;transition:transform .45s var(--motion-ease),box-shadow .45s var(--motion-ease)}
+  .product-card:hover{transform:perspective(900px) rotateX(var(--tilt-x,0deg)) rotateY(var(--tilt-y,0deg)) translateY(-5px)}
+  .product-image{overflow:hidden}
+  .product-image:after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(115deg,transparent 25%,rgba(255,255,255,.34) 48%,transparent 68%);transform:translateX(-130%);transition:transform .9s var(--motion-ease)}
+  .product-card:hover .product-image:after{transform:translateX(130%)}
+  .category-card,.brand-word,.button-primary,.text-link{transition-timing-function:var(--motion-ease)}
+  .category-card .cat-img{transform:translateZ(0)}
+  .category-card:hover .cat-img img{transform:scale(1.09) rotate(-1.2deg)}
+  .section-head h2 em{background:linear-gradient(100deg,#8d6bb8,#c19bd8,#8d6bb8);background-size:200% auto;-webkit-background-clip:text;background-clip:text;color:transparent;animation:lavenderBreathe 7s ease-in-out infinite alternate}
+  .button-primary{position:relative;overflow:hidden}
+  .button-primary:after{content:"";position:absolute;inset:-60% auto -60% -35%;width:24%;background:rgba(255,255,255,.22);transform:rotate(22deg) translateX(-180%);transition:transform .8s}
+  .button-primary:hover:after{transform:rotate(22deg) translateX(650%)}
+}
+@keyframes aurelleRise{from{opacity:0;transform:translateY(24px);filter:blur(5px)}to{opacity:1;transform:translateY(0);filter:blur(0)}}
+@keyframes aurelleCurtain{0%{clip-path:inset(12% 0 12% 0 round 48% 48% 12px 12px);transform:scale(1.055);opacity:.55}100%{clip-path:inset(0 0 0 0 round 48% 48% 12px 12px);transform:scale(1);opacity:1}}
+@keyframes stampIn{from{opacity:0;scale:.7}to{opacity:1;scale:1}}
+@media (max-width:700px){
+  .motion-ready .reveal:not(.in-view){transform:translateY(18px);filter:none}
+  .product-card:hover{transform:translateY(-3px)}
+  .hero-photo{animation-duration:1s}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+}
+
 </style></head>
 <body><div id="scrollProgress"></div><div id="ambientGlow"></div><div id="toast" role="status" aria-live="polite"></div><button id="backTop" aria-label="Back to top">↑</button><div class="ambient"></div><div class="flower one rose" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><b></b><span class="leaf"></span><span class="leaf"></span></div>
 <div class="flower two aqua" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><b></b><span class="leaf"></span><span class="leaf"></span></div>
@@ -1245,5 +1284,38 @@ $('#checkoutForm').addEventListener('submit',e=>{
 });
 const originalRenderBag=renderBag;
 renderBag=function(){originalRenderBag();const profileBag=$('#profileBag');if(profileBag)profileBag.textContent=bagCount};
+
+
+/* Scroll choreography and gentle product depth */
+(()=>{
+ const reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+ const revealTargets=$('.section-head,.category-card,.brand-panel,.brand-word,.product-card,.trust-row,.hero-copy,.hero-visual,.editorial-card,.story-panel,.campaign-card');
+ revealTargets.forEach((el,i)=>{el.classList.add('reveal');if(el.classList.contains('product-card')||el.classList.contains('category-card')||el.classList.contains('brand-word'))el.style.transitionDelay=(Math.min(i%6,5)*65)+'ms'});
+ if(!reduce&&'IntersectionObserver' in window){
+   const revealObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{
+     if(entry.isIntersecting){entry.target.classList.add('in-view');revealObserver.unobserve(entry.target)}
+   }),{threshold:.12,rootMargin:'0px 0px -42px 0px'});
+   revealTargets.forEach(el=>revealObserver.observe(el));
+   document.documentElement.classList.add('motion-ready');
+ }else revealTargets.forEach(el=>el.classList.add('in-view'));
+ if(!reduce&&window.matchMedia('(hover:hover) and (pointer:fine)').matches){
+   $('.product-card').forEach(card=>{
+     card.addEventListener('pointermove',e=>{
+       const r=card.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;
+       card.style.setProperty('--tilt-x',((.5-y)*5).toFixed(2)+'deg');
+       card.style.setProperty('--tilt-y',((x-.5)*6).toFixed(2)+'deg');
+     });
+     card.addEventListener('pointerleave',()=>{card.style.setProperty('--tilt-x','0deg');card.style.setProperty('--tilt-y','0deg')});
+   });
+   const visual=$('.hero-visual');
+   if(visual){
+     visual.addEventListener('pointermove',e=>{
+       const r=visual.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;
+       visual.style.setProperty('--hero-x',(x*8).toFixed(1)+'px');visual.style.setProperty('--hero-y',(y*7).toFixed(1)+'px');
+     });
+     visual.addEventListener('pointerleave',()=>{visual.style.setProperty('--hero-x','0px');visual.style.setProperty('--hero-y','0px')});
+   }
+ }
+})();
 
 </script></body></html>
