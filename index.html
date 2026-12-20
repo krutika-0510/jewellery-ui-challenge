@@ -541,7 +541,7 @@ body:before{
 <script>
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const styleFinder=$('#styleFinderModal'),styleChoices=$('.style-choices [data-style]'),showMyEdit=$('#showMyEdit');let chosenStyle='';
-$('#styleFinderOpen').addEventListener('click',()=>openModal('styleFinderModal'));
+$('#styleFinderOpen').addEventListener('click',()=>openModal('stylistModal'));
 styleChoices.forEach(choice=>choice.addEventListener('click',()=>{styleChoices.forEach(item=>item.classList.remove('selected'));choice.classList.add('selected');chosenStyle=choice.dataset.style;showMyEdit.disabled=false;$('#styleNote').textContent='A lovely starting point — your edit is ready when you are.'}));
 showMyEdit.addEventListener('click',()=>{if(!chosenStyle)return;activeFilter=chosenStyle;filters.forEach(item=>item.classList.toggle('active',item.dataset.filter===chosenStyle));catCards.forEach(item=>item.classList.remove('active'));search.value='';filterProducts();closeModal('styleFinderModal');$('#collection').scrollIntoView({behavior:'smooth'});toast('Your '+chosenStyle.toLowerCase()+' edit is waiting for you ✦')});
 const nav=$('#nav'),menu=$('#menuToggle');menu.addEventListener('click',()=>{nav.classList.toggle('open');menu.textContent=nav.classList.contains('open')?'×':'☰'});$$('.nav a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menu.textContent='☰'}));
@@ -662,9 +662,9 @@ $('#createStylistEdit').addEventListener('click',()=>{
  const mood=$('#stylistMood').value,occasion=$('#stylistOccasion').value,metal=$('#stylistMetal').value;
  let chosen=metal!=='Any'?metal:mood;
  if(occasion==='Bridal')chosen='Bridal';
- else if(occasion==='Everyday'&&chosen==='All')chosen='Gold';
- else if(occasion==='Work'&&chosen==='All')chosen='Diamond';
- else if(occasion==='Gift'&&chosen==='All')chosen='Pearl';
+ else if(occasion==='Everyday')chosen='Gold';
+ else if(occasion==='Work')chosen='Diamond';
+ else if(occasion==='Gift')chosen='Pearl';
  activeFilter=chosen;
  filters.forEach(f=>f.classList.toggle('active',f.dataset.filter===chosen));
  catCards.forEach(c=>c.classList.remove('active'));
