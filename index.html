@@ -157,12 +157,91 @@ body{font-family:var(--sans);background:#f6f0ff}
 .image-fallback:before{content:"✧";font:400 46px 'Playfair Display',serif;color:#a48ac6}
 .image-fallback:after{content:"AURELLE  ·  THE JEWELLERY EDIT";font:600 8px 'Manrope',sans-serif;letter-spacing:.18em;color:#9278b0}
 
+
+/* LUXE LAVENDER CAMPAIGN DIRECTION — inspired by the supplied Dribbble reference */
+:root{
+ --ink:#38263f;--plum:#563653;--violet:#8f638d;--lilac:#c9a9d1;
+ --pale:#f7f0f8;--white:#fffaff;--gold:#c5a36c;--muted:#806e81;
+ --line:#e5d5e6;--serif:'Playfair Display',Georgia,serif;
+ --sans:'Manrope','DM Sans',sans-serif;
+ --shadow:0 22px 65px rgba(83,48,83,.13)
+}
+body{background:#f8f1f8;color:var(--ink)}
+body:before{background:
+ radial-gradient(ellipse at 12% 16%,rgba(255,255,255,.98),transparent 27%),
+ radial-gradient(ellipse at 88% 18%,rgba(211,174,218,.48),transparent 30%),
+ radial-gradient(ellipse at 72% 82%,rgba(239,211,231,.58),transparent 27%),
+ linear-gradient(135deg,#fcf8fc 0%,#f0e3f1 48%,#fbf6fa 100%)}
+.ambient{background:radial-gradient(ellipse at 15% 10%,#fff 0,transparent 34%),radial-gradient(ellipse at 88% 24%,#ead8ed 0,transparent 32%),linear-gradient(135deg,#fbf7fc,#f0e4f2 58%,#fbf6fb)}
+.flower{opacity:.17;filter:saturate(.72)}
+.promo{background:linear-gradient(90deg,#493047,#694866,#493047);color:#fff8ff}
+.promo span{color:#e8d2aa}
+header{background:rgba(255,250,255,.78);border-bottom-color:#fff;box-shadow:0 8px 30px rgba(91,56,91,.07)}
+.logo,.footer-logo{font-family:var(--serif);font-weight:500;letter-spacing:.2em;color:#50384f}
+.nav a,.header-actions button{color:#665269}
+.hero{position:relative;isolation:isolate}
+.hero:before{content:"";position:absolute;z-index:-1;right:2%;top:8%;width:48%;height:82%;border-radius:48% 48% 18px 18px;background:linear-gradient(145deg,#ead9ec,#f8edf7 58%,#dfc6e2);box-shadow:inset 0 0 0 1px #fff9}
+.hero:after{content:"";position:absolute;z-index:-1;right:4%;top:12%;width:42%;height:73%;border:1px solid rgba(255,255,255,.8);border-radius:48% 48% 16px 16px;pointer-events:none}
+.hero h1,.section-head h2,.banner-copy h2{font-family:var(--serif);font-weight:400;letter-spacing:-.045em}
+.hero h1{color:#493348;line-height:.98}
+.hero h1 em,.section-head h2 em{color:#986e99;font-style:italic}
+.hero-copy p{color:#786879}
+.eyebrow{color:#98769a;letter-spacing:.2em}
+.eyebrow:before{background:linear-gradient(90deg,#c7a16c,#b48ab8)}
+.hero-photo{border-radius:46% 46% 13px 13px;box-shadow:0 30px 70px rgba(87,53,89,.22);outline:1px solid rgba(255,255,255,.75);outline-offset:8px}
+.hero-photo img{object-position:center center;filter:saturate(.94)}
+.hero-photo:after{border-color:rgba(255,255,255,.82)}
+.glass-note{background:rgba(255,250,255,.68);border:1px solid rgba(255,255,255,.95);box-shadow:0 16px 42px rgba(80,48,82,.15);backdrop-filter:blur(22px)}
+.glass-note strong{color:#6d4c70}
+.hero-stamp{border-color:#c8a66f;color:#7b5a79;background:rgba(255,250,255,.82)}
+.button-primary{background:linear-gradient(115deg,#68496b,#9a739c 58%,#b28db0);border-color:#a77da6;box-shadow:0 12px 28px rgba(117,75,117,.22)}
+.button-primary:hover{box-shadow:0 18px 36px rgba(117,75,117,.3)}
+.trust-row,.brand-panel{background:rgba(255,251,255,.58);border-color:#fff;box-shadow:0 12px 35px rgba(91,56,91,.07)}
+.section-head h2{color:#49364a}
+.category-card,.product-card{background:rgba(255,251,255,.78);border-color:rgba(255,255,255,.95);box-shadow:0 12px 30px rgba(91,56,91,.08)}
+.category-card:hover,.category-card.active,.product-card:hover{border-color:#d9bfdc;box-shadow:0 20px 42px rgba(91,56,91,.15)}
+.category-card .cat-img{background:linear-gradient(145deg,#f8eff8,#e8d7eb)}
+.category-card strong,.product-meta h3{font-family:var(--serif);color:#50394f}
+.brand-word{background:rgba(255,252,255,.72);border-color:#e7d7e8;color:#755b78;font-family:var(--serif)}
+.brand-word:hover{box-shadow:0 10px 24px rgba(91,56,91,.12)}
+.filter{background:rgba(255,252,255,.8);border-color:#e2d0e3;color:#755b78}
+.filter:hover,.filter.active{background:#765477;border-color:#765477}
+.search-box{background:rgba(255,252,255,.9);border-color:#e2d0e3}
+.product-image{background:linear-gradient(145deg,#fcf7fc,#eaddec)}
+.product-tag{background:rgba(255,251,255,.88);color:#795879}
+.wish{color:#795879}
+.add{border-color:#d8bfd9;color:#765477;background:#fff9}
+.add:hover{background:#765477}
+.occasion-card{box-shadow:0 15px 36px rgba(83,48,83,.16)}
+.occasion-card:after{background:linear-gradient(0deg,rgba(49,31,51,.82),rgba(49,31,51,.02) 76%)}
+.banner-inner{background:linear-gradient(115deg,#563c59,#86638a 58%,#b38db0)}
+.banner-copy .eyebrow{color:#f2dfef}
+.banner-copy h2{color:#fff9ff}
+.banner-image:after{background:linear-gradient(90deg,rgba(94,61,96,.32),transparent 42%)}
+.footer{background:linear-gradient(115deg,#493348,#634663);color:#fff8ff}
+.footer-col strong{color:#e7c99a}
+#scrollProgress{background:linear-gradient(90deg,#b78eb8,#e5c9df,#c7a16c)}
+#ambientGlow{background:radial-gradient(circle,rgba(196,151,200,.24),rgba(241,220,239,.12) 42%,transparent 70%)}
+.petal{background:linear-gradient(135deg,#fff,#d8b9dc)}
+#backTop{color:#765477}
+#toast{background:rgba(79,54,81,.94)}
+.overlay{background:rgba(52,34,54,.62)}
+.modal{background:#fffaff;border-color:#fff}
+.modal h3{font-family:var(--serif);color:#50394f}
+@media(max-width:650px){
+ .hero:before{right:3%;top:48%;width:94%;height:45%}
+ .hero:after{right:6%;top:51%;width:88%;height:39%}
+ .hero-photo{outline-offset:5px}
+ .hero h1{font-family:var(--serif);letter-spacing:-.045em}
+}
+@media(prefers-reduced-motion:reduce){.hero:before,.hero:after{animation:none!important}}
+
 </style></head>
 <body><div id="scrollProgress"></div><div id="ambientGlow"></div><div id="toast" role="status" aria-live="polite"></div><button id="backTop" aria-label="Back to top">↑</button><div class="ambient"></div><div class="flower one"></div><div class="flower two"></div><div class="flower three"></div>
 <div class="promo">A LITTLE EXTRA MAGIC <span>✦</span> Complimentary delivery on orders over ₹5,000</div>
 <header><a class="logo" href="#home">AURELLE<small>THE WORLD OF JEWELLERY</small></a><nav class="nav" id="nav"><a href="#categories">Shop by category</a><a href="#brands">Our brands</a><a href="#collection">Collections</a><a href="#edit">The AURELLE edit</a></nav><div class="header-actions"><button id="searchOpen" aria-label="Search">⌕</button><button id="wishTop" aria-label="Wishlist">♡</button><button class="bag" id="bagOpen" aria-label="Shopping bag">♧ <b id="bagCount">0</b></button></div><button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button></header>
 <main id="home">
-<section class="hero"><div class="hero-copy reveal"><div class="eyebrow">A curated world of adornment</div><h1>Every piece<br>has a <em>little magic.</em></h1><p>Discover the jewellery you love — from everyday essentials to heirloom treasures, iconic houses and emerging designers.</p><a class="button-primary" href="#collection">Explore the collection <span>↗</span></a></div><div class="hero-visual reveal delay1"><div class="hero-photo"><img src="https://au.brother-and-sisters.com/cdn/shop/files/1_9b3bbd15-7377-4c61-8309-fbbc9179184f_1280x.jpg?v=1767949191" alt="Layered gold necklaces styled for a luxury jewellery campaign"></div><div class="glass-note note-top"><small>Curated with love</small><strong>Jewels for every you</strong></div><div class="glass-note note-bottom"><small>Discover the details</small><strong>Made to be treasured ✦</strong></div><div class="hero-stamp">FINE JEWELLERY<br>✦<br>EST. 2026</div></div></section>
+<section class="hero"><div class="hero-copy reveal"><div class="eyebrow">A curated world of adornment</div><h1>Every piece<br>has a <em>little magic.</em></h1><p>Discover the jewellery you love — from everyday essentials to heirloom treasures, iconic houses and emerging designers.</p><a class="button-primary" href="#collection">Explore the collection <span>↗</span></a></div><div class="hero-visual reveal delay1"><div class="hero-photo"><img src="https://cdn.dribbble.com/userupload/48583619/file/176a068590f5d58aeca0820b7b49cb49.png?crop=0x0-1448x1086&resize=640x480&vertical=center" alt="Layered gold necklaces styled for a luxury jewellery campaign"></div><div class="glass-note note-top"><small>Curated with love</small><strong>Jewels for every you</strong></div><div class="glass-note note-bottom"><small>Discover the details</small><strong>Made to be treasured ✦</strong></div><div class="hero-stamp">FINE JEWELLERY<br>✦<br>EST. 2026</div></div></section>
 <div class="trust-row"><span><b>✧</b> Fine craftsmanship</span><span><b>✧</b> Curated jewellery houses</span><span><b>✧</b> Every style, every story</span><span><b>✧</b> A little luxury, always</span></div>
 <section class="section reveal" id="categories"><div class="section-head"><div><div class="eyebrow">Find your favourite</div><h2>Explore by <em>jewellery type.</em></h2></div><p>From timeless classics to modern statements, find the piece that feels like you.</p></div><div class="category-grid">
 <div class="category-card active" data-category="All"><div class="cat-img"><img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=900&q=85" alt="Jewellery collection"></div><strong>All jewels</strong><small>Explore everything</small></div>
