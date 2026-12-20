@@ -236,12 +236,56 @@ header{background:rgba(255,250,255,.78);border-bottom-color:#fff;box-shadow:0 8p
 }
 @media(prefers-reduced-motion:reduce){.hero:before,.hero:after{animation:none!important}}
 
+
+/* Abstract silk-ribbon atmosphere — visual treatment only, no reference artwork used */
+body:before{
+ background:
+  radial-gradient(ellipse at 13% 17%,rgba(255,255,255,.98),transparent 28%),
+  radial-gradient(ellipse at 87% 19%,rgba(213,179,220,.42),transparent 31%),
+  radial-gradient(ellipse at 72% 82%,rgba(239,208,231,.5),transparent 28%),
+  linear-gradient(135deg,#fcf8fc 0%,#f0e3f1 48%,#fbf6fa 100%);
+}
+.hero{isolation:isolate;overflow:visible}
+.hero:before{
+ content:"";position:absolute;z-index:-1;pointer-events:none;
+ right:-1%;top:2%;width:58%;height:96%;
+ border-radius:48% 52% 40% 60%;
+ background:
+  radial-gradient(ellipse at 50% 50%,transparent 43%,rgba(255,255,255,.7) 44%,rgba(213,183,219,.62) 47%,rgba(255,255,255,.32) 50%,transparent 54%),
+  radial-gradient(ellipse at 60% 48%,transparent 56%,rgba(164,124,171,.16) 57%,rgba(255,255,255,.58) 60%,transparent 64%),
+  linear-gradient(135deg,rgba(232,211,235,.58),rgba(255,250,255,.16) 52%,rgba(199,160,205,.24));
+ filter:blur(.2px);transform:rotate(-10deg);
+}
+.hero:after{
+ content:"";position:absolute;z-index:-1;pointer-events:none;
+ right:0;top:9%;width:56%;height:83%;border:0;
+ border-radius:50%;
+ background:
+  radial-gradient(ellipse at 50% 50%,transparent 55%,rgba(255,255,255,.7) 56%,rgba(193,151,199,.32) 59%,transparent 63%);
+ transform:rotate(13deg);
+}
+.hero-visual{isolation:isolate}
+.hero-visual:before,.hero-visual:after{
+ content:"";position:absolute;z-index:-1;pointer-events:none;
+ width:125%;height:46%;left:-13%;border-radius:50%;
+ background:linear-gradient(105deg,transparent 12%,rgba(255,255,255,.82) 30%,rgba(214,181,221,.58) 48%,rgba(255,255,255,.78) 62%,transparent 83%);
+ filter:blur(1px);transform:rotate(-17deg);
+}
+.hero-visual:before{top:7%;box-shadow:0 18px 35px rgba(147,105,154,.08)}
+.hero-visual:after{bottom:2%;transform:rotate(14deg);opacity:.7}
+.hero-photo{z-index:1}
+@media(max-width:650px){
+ .hero:before{right:-4%;top:45%;width:108%;height:52%}
+ .hero:after{right:-2%;top:49%;width:103%;height:43%}
+ .hero-visual:before,.hero-visual:after{width:115%;height:35%}
+}
+
 </style></head>
 <body><div id="scrollProgress"></div><div id="ambientGlow"></div><div id="toast" role="status" aria-live="polite"></div><button id="backTop" aria-label="Back to top">↑</button><div class="ambient"></div><div class="flower one"></div><div class="flower two"></div><div class="flower three"></div>
 <div class="promo">A LITTLE EXTRA MAGIC <span>✦</span> Complimentary delivery on orders over ₹5,000</div>
 <header><a class="logo" href="#home">AURELLE<small>THE WORLD OF JEWELLERY</small></a><nav class="nav" id="nav"><a href="#categories">Shop by category</a><a href="#brands">Our brands</a><a href="#collection">Collections</a><a href="#edit">The AURELLE edit</a></nav><div class="header-actions"><button id="searchOpen" aria-label="Search">⌕</button><button id="wishTop" aria-label="Wishlist">♡</button><button class="bag" id="bagOpen" aria-label="Shopping bag">♧ <b id="bagCount">0</b></button></div><button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button></header>
 <main id="home">
-<section class="hero"><div class="hero-copy reveal"><div class="eyebrow">A curated world of adornment</div><h1>Every piece<br>has a <em>little magic.</em></h1><p>Discover the jewellery you love — from everyday essentials to heirloom treasures, iconic houses and emerging designers.</p><a class="button-primary" href="#collection">Explore the collection <span>↗</span></a></div><div class="hero-visual reveal delay1"><div class="hero-photo"><img src="https://cdn.dribbble.com/userupload/48583619/file/176a068590f5d58aeca0820b7b49cb49.png?crop=0x0-1448x1086&resize=640x480&vertical=center" alt="Layered gold necklaces styled for a luxury jewellery campaign"></div><div class="glass-note note-top"><small>Curated with love</small><strong>Jewels for every you</strong></div><div class="glass-note note-bottom"><small>Discover the details</small><strong>Made to be treasured ✦</strong></div><div class="hero-stamp">FINE JEWELLERY<br>✦<br>EST. 2026</div></div></section>
+<section class="hero"><div class="hero-copy reveal"><div class="eyebrow">A curated world of adornment</div><h1>Every piece<br>has a <em>little magic.</em></h1><p>Discover the jewellery you love — from everyday essentials to heirloom treasures, iconic houses and emerging designers.</p><a class="button-primary" href="#collection">Explore the collection <span>↗</span></a></div><div class="hero-visual reveal delay1"><div class="hero-photo"><img src="https://au.brother-and-sisters.com/cdn/shop/files/1_9b3bbd15-7377-4c61-8309-fbbc9179184f_1280x.jpg?v=1767949191" alt="Layered gold necklaces styled for a luxury jewellery campaign"></div><div class="glass-note note-top"><small>Curated with love</small><strong>Jewels for every you</strong></div><div class="glass-note note-bottom"><small>Discover the details</small><strong>Made to be treasured ✦</strong></div><div class="hero-stamp">FINE JEWELLERY<br>✦<br>EST. 2026</div></div></section>
 <div class="trust-row"><span><b>✧</b> Fine craftsmanship</span><span><b>✧</b> Curated jewellery houses</span><span><b>✧</b> Every style, every story</span><span><b>✧</b> A little luxury, always</span></div>
 <section class="section reveal" id="categories"><div class="section-head"><div><div class="eyebrow">Find your favourite</div><h2>Explore by <em>jewellery type.</em></h2></div><p>From timeless classics to modern statements, find the piece that feels like you.</p></div><div class="category-grid">
 <div class="category-card active" data-category="All"><div class="cat-img"><img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=900&q=85" alt="Jewellery collection"></div><strong>All jewels</strong><small>Explore everything</small></div>
