@@ -127,6 +127,50 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(-
  .footer-bottom{line-height:1.8}
 }
 
+
+/* Editorial campaign layer */
+.hero{isolation:isolate}
+.hero:before{content:'A';position:absolute;z-index:0;left:-.06em;bottom:-.34em;font:clamp(300px,42vw,650px)/1 var(--display);color:#ffffff08;pointer-events:none}
+.hero-copy>*{animation:copyRise .9s both}
+.hero-copy .kicker{animation-delay:.12s}.hero-copy h1{animation-delay:.22s}.hero-copy p{animation-delay:.34s}.hero-copy .outline-link{animation-delay:.46s}
+@keyframes copyRise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}
+.hero-visual{box-shadow:0 28px 80px #0003}
+.hero-caption{letter-spacing:.04em}
+.collection{position:relative}
+.collection:before{content:'THE OBJECTS';position:absolute;right:7%;top:72px;font-size:8px;letter-spacing:.25em;color:#9a927f;writing-mode:vertical-rl}
+.product{position:relative}
+.product:nth-child(2) .product-image{aspect-ratio:.78}
+.product:nth-child(3) .product-image{aspect-ratio:.9}
+.product-info{border-bottom:1px solid #b9ad9b80}
+.product-info h3{transition:color .3s}
+.product:hover .product-info h3{color:#92764f}
+.product-image:after{letter-spacing:.22em}
+.feature{position:relative}
+.feature:after{content:'AURELLE / CAMPAIGN 01';position:absolute;right:20px;top:18px;color:#f2eee6b5;font-size:8px;letter-spacing:.2em;writing-mode:vertical-rl}
+.edits .section-top{margin-bottom:48px}
+.edit-card{background:#c8bba8}
+.edit-card img{filter:saturate(.78) contrast(1.02)}
+.edit-card:before{content:'';position:absolute;inset:13px;border:1px solid #ffffff80;z-index:2;pointer-events:none;opacity:0;transition:opacity .5s}
+.edit-card:hover:before{opacity:1}
+.manifesto{background:linear-gradient(120deg,#e5ded2,#d7cebf)}
+.manifesto h2{letter-spacing:-.025em}
+.story-image{position:relative}
+.story-image:after{content:'CRAFT / CHARACTER / CONTINUITY';position:absolute;bottom:24px;left:26px;color:#fff;font-size:8px;letter-spacing:.22em}
+.newsletter{position:relative}
+.newsletter:before{content:'✳';display:block;color:var(--gold);font-size:24px;margin-bottom:18px}
+.newsletter .kicker{display:none}
+.newsletter form{transition:border-color .3s}
+.newsletter form:focus-within{border-color:var(--forest)}
+footer .footer-brand{transition:color .3s}
+footer .footer-brand:hover{color:var(--gold)}
+@media(max-width:620px){
+ .hero:before{font-size:340px;bottom:-.23em}
+ .collection:before{display:none}
+ .product:nth-child(2) .product-image,.product:nth-child(3) .product-image{aspect-ratio:.82}
+ .feature:after{right:12px;top:12px;font-size:7px}
+ .edit-card:before{inset:8px}
+}
+
 </style>
 </head>
 <body>
