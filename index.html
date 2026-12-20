@@ -351,7 +351,7 @@ function renderBag(){
  $('#bagItems').innerHTML=entries.map((item,index)=>'<div class="bag-item"><img src="'+item.image+'" alt="'+item.name+'"><div class="bag-item-info"><small>'+item.brand+'</small><strong>'+item.name+'</strong><span>'+item.priceLabel+'</span><div class="bag-qty"><button data-cart-action="minus" data-index="'+index+'" aria-label="Decrease quantity">−</button><b>'+item.qty+'</b><button data-cart-action="plus" data-index="'+index+'" aria-label="Increase quantity">+</button><button class="bag-remove" data-cart-action="remove" data-index="'+index+'">Remove</button></div></div><strong class="bag-line-total">'+money(item.price*item.qty)+'</strong></div>').join('');
  const subtotal=entries.reduce((sum,item)=>sum+item.price*item.qty,0);$('#bagSubtotal').textContent=money(subtotal);$('#bagSummary').hidden=!entries.length;
 }
-$('.add').forEach(b=>b.addEventListener('click',()=>{
+$$('.add').forEach(b=>b.addEventListener('click',()=>{
  const card=b.closest('.product-card'),name=card.dataset.name,priceLabel=card.querySelector('.price').textContent.trim(),price=Number(priceLabel.replace(/[^0-9.]/g,'')),image=card.querySelector('.product-image img').getAttribute('src'),brand=card.querySelector('.brand').textContent.trim();
  const existing=bagItems.get(name);if(existing)existing.qty++;else bagItems.set(name,{name,priceLabel,price,image,brand,qty:1});
  renderBag();b.textContent='Added ✓';setTimeout(()=>b.textContent='Add to bag +',1100);
@@ -371,14 +371,14 @@ const progress=$('#scrollProgress'),backTop=$('#backTop'),glow=$('#ambientGlow')
 function onScroll(){const max=document.documentElement.scrollHeight-innerHeight;progress.style.width=(max>0?scrollY/max*100:0)+'%';backTop.classList.toggle('show',scrollY>500)}
 addEventListener('scroll',onScroll,{passive:true});onScroll();
 backTop.addEventListener('click',()=>scrollTo({top:0,behavior:'smooth'}));
-if(matchMedia('(pointer:fine)').matches){addEventListener('pointermove',e=>{glow.style.left=e.clientX+'px';glow.style.top=e.clientY+'px'});$('.product-card,.occasion-card,.category-card').forEach(card=>{card.addEventListener('pointermove',e=>{const r=card.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;card.style.transform='perspective(900px) rotateX('+(-y*3)+'deg) rotateY('+(x*3)+'deg) translateY(-5px)' });card.addEventListener('pointerleave',()=>card.style.transform='')})}
+if(matchMedia('(pointer:fine)').matches){addEventListener('pointermove',e=>{glow.style.left=e.clientX+'px';glow.style.top=e.clientY+'px'});$$('.product-card,.occasion-card,.category-card').forEach(card=>{card.addEventListener('pointermove',e=>{const r=card.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;card.style.transform='perspective(900px) rotateX('+(-y*3)+'deg) rotateY('+(x*3)+'deg) translateY(-5px)' });card.addEventListener('pointerleave',()=>card.style.transform='')})}
 if(!matchMedia('(prefers-reduced-motion: reduce)').matches){for(let i=0;i<9;i++){const p=document.createElement('i');p.className='petal';p.style.left=(Math.random()*100)+'vw';p.style.animationDuration=(13+Math.random()*15)+'s';p.style.animationDelay=(-Math.random()*22)+'s';p.style.setProperty('--drift',(Math.random()*180-90)+'px');p.style.opacity=(.18+Math.random()*.35);document.body.appendChild(p)}}
-$('.add').forEach(b=>b.addEventListener('click',()=>toast('A little treasure added to your bag ✦')));
-$('.wish').forEach(b=>b.addEventListener('click',()=>toast(b.classList.contains('on')?'Saved to your wishlist ♡':'Removed from your wishlist')));
-$('.category-card').forEach(card=>card.setAttribute('role','button'));
-$('.category-card').forEach(card=>card.setAttribute('tabindex','0'));
-$('.category-card').forEach(card=>card.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();card.click()}}));
-$('.product-image img,.cat-img img,.occasion-card img,.hero-photo img,.banner-image img').forEach(img=>{img.addEventListener('error',()=>{img.style.display='none';img.parentElement.classList.add('image-fallback');img.alt='AURELLE jewellery image placeholder'})});
+$$('.add').forEach(b=>b.addEventListener('click',()=>toast('A little treasure added to your bag ✦')));
+$$('.wish').forEach(b=>b.addEventListener('click',()=>toast(b.classList.contains('on')?'Saved to your wishlist ♡':'Removed from your wishlist')));
+$$('.category-card').forEach(card=>card.setAttribute('role','button'));
+$$('.category-card').forEach(card=>card.setAttribute('tabindex','0'));
+$$('.category-card').forEach(card=>card.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();card.click()}}));
+$$('.product-image img,.cat-img img,.occasion-card img,.hero-photo img,.banner-image img').forEach(img=>{img.addEventListener('error',()=>{img.style.display='none';img.parentElement.classList.add('image-fallback');img.alt='AURELLE jewellery image placeholder'})});
 
 /* Gentle pointer depth on the hero artwork; disabled for touch/reduced-motion users. */
 (()=>{const hero=document.querySelector('.hero'),visual=document.querySelector('.hero-visual'),photo=document.querySelector('.hero-photo');if(!hero||!visual||!photo||!matchMedia('(pointer:fine)').matches||matchMedia('(prefers-reduced-motion: reduce)').matches)return;visual.addEventListener('pointermove',e=>{const r=visual.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;photo.style.transform='rotateY('+(x*5)+'deg) rotateX('+(-y*4)+'deg) translateY(-5px)'});visual.addEventListener('pointerleave',()=>photo.style.transform='')})();
