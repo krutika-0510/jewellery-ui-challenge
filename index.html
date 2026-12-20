@@ -661,6 +661,161 @@ button,input,select,textarea{font-family:var(--type-ui)}
 @keyframes orbDrift{0%,100%{translate:0 0}50%{translate:8px -12px}}
 @media(max-width:650px){.signature-stage{inset:0 -2% -2%}.stage-pedestal{width:76%;left:12%;bottom:0}.jewel-ring{right:1%;top:13%;width:82px;height:94px}.jewel-earring{left:0;bottom:12%;width:70px;height:80px}.orb-one{left:13%;top:13%}.orb-two{right:14%;bottom:18%}}
 @media(prefers-reduced-motion:reduce){.jewel-ring,.jewel-earring,.stage-orb{animation:none!important}}
+
+
+/* AURELLE layout repair + unified high-contrast lavender palette */
+:root{
+ --ink:#281b35;
+ --plum:#40264f;
+ --violet:#76518f;
+ --lilac:#c9b5df;
+ --pale:#f5f0f8;
+ --muted:#594d62;
+ --line:#d5c8df;
+ --type-display:'Playfair Display',Georgia,serif;
+ --type-body:'DM Sans',Arial,sans-serif;
+ --type-ui:'Manrope',Arial,sans-serif;
+}
+body{color:#30233b;background:#f5f0f8}
+.eyebrow{color:#624477}
+.hero h1,.section-head h2,.craft-heading h2,.aurelle-story h2{color:#30213d}
+.hero h1 em,.section-head h2 em{color:#76518f}
+.hero-copy p,.section-head p,.craft-heading p,.aurelle-story p{color:#51465a}
+.nav a,.header-actions button{color:#40314d}
+.logo,.logo small{color:#392747}
+.trust-row span{color:#40344b}
+.category-card strong,.product-meta h3{color:#352541}
+.category-card small,.product-meta .brand{color:#574861}
+.price{color:#392447}
+.text-link,.product-meta .detail-link{color:#54366f}
+.filter{color:#493853}
+.sort-box{color:#46364f}
+.sort-box select,.search-box input{color:#352442}
+.button-primary{background:linear-gradient(135deg,#50345f,#76518f 58%,#9875ae);border-color:#50345f}
+.add{color:#493257;border-color:#b8a4ca}
+.modal h3{color:#352541}
+.modal p,.detail-copy p{color:#51465b}
+.footer{background:linear-gradient(120deg,#34233f,#503858)}
+.footer p,.footer-col a{color:#f0e8f4}
+.footer-col strong{color:#ead3a4}
+.product-meta .brand,.category-card small{font-weight:700}
+.occasion-section .section-head h2,
+.occasion-section .section-head h2 em{color:#30213f!important}
+.occasion-section .section-head p{color:#493b56!important}
+
+/* Keep the navigation in its own clear columns at laptop and tablet widths. */
+@media (min-width:651px) and (max-width:1120px){
+ header{padding-left:24px;padding-right:24px;grid-template-columns:auto minmax(0,1fr) auto;column-gap:18px}
+ .nav{justify-content:center;gap:clamp(9px,1.35vw,16px);min-width:0}
+ .nav a{font-size:10px;white-space:nowrap;letter-spacing:0}
+ .header-actions{gap:2px}
+ .header-actions button{width:36px;height:36px;min-width:36px;min-height:36px}
+ .header-actions .bag{width:38px;height:38px;min-width:38px}
+ .logo{font-size:25px;letter-spacing:.08em}
+ .logo small{font-size:7px}
+}
+@media (min-width:651px) and (max-width:820px){
+ header{height:72px;grid-template-columns:auto minmax(0,1fr) auto;column-gap:10px;padding-left:16px;padding-right:16px}
+ .nav{gap:8px}
+ .nav a{font-size:9px}
+ .header-actions button{width:32px;height:34px;min-width:32px;min-height:34px}
+ .header-actions button svg{width:18px;height:18px}
+ .header-actions .bag{width:34px;height:35px;min-width:34px}
+}
+
+/* Product cards use a stable text rhythm; controls wrap instead of colliding. */
+.product-card{display:flex;flex-direction:column;min-width:0}
+.product-image{flex:0 0 auto}
+.product-meta{display:flex;flex:1;flex-direction:column;min-width:0}
+.product-meta h3{line-height:1.2;min-height:2.4em;overflow-wrap:anywhere}
+.product-meta .brand{line-height:1.45;min-height:1.45em}
+.product-meta .detail-link{display:inline-block;align-self:flex-start;line-height:1.4}
+.product-bottom{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;padding-top:7px}
+.product-bottom .price{white-space:nowrap}
+.product-bottom .add{min-height:34px;white-space:normal;line-height:1.2}
+.product-tag{max-width:calc(100% - 58px);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+
+/* Occasion captions are anchored in separate rows with enough room for long titles. */
+.occasion-card{min-height:230px;height:clamp(220px,22vw,285px)}
+.occasion-card span{top:15px;left:16px;right:14px;line-height:1.45}
+.occasion-card strong{left:16px;right:14px;bottom:53px;line-height:1.12;max-width:calc(100% - 30px);overflow-wrap:anywhere}
+.occasion-card i{left:17px;bottom:18px;line-height:1.3}
+.occasion-card:after{background:linear-gradient(0deg,rgba(35,23,45,.94) 0%,rgba(35,23,45,.62) 40%,rgba(35,23,45,.08) 100%)}
+@media(max-width:650px){
+ .occasion-card{height:205px;min-height:205px}
+ .occasion-card strong{left:12px;right:10px;bottom:48px;font-size:20px;line-height:1.12}
+ .occasion-card i{left:12px;bottom:15px;font-size:9px}
+ .occasion-card span{left:12px;right:10px;top:12px;font-size:8px}
+ .product-meta h3{min-height:2.4em}
+ .product-bottom{gap:6px}
+ .product-bottom .add{font-size:9px;padding:8px 9px}
+}
+
+/* Hero jewellery stays inside the visual stage and away from its copy. */
+.hero{gap:clamp(24px,3vw,48px)}
+.hero-copy{min-width:0;max-width:620px}
+.hero-visual{min-width:0;isolation:isolate}
+.signature-stage{inset:0;overflow:visible}
+.floating-jewel{max-width:28%;max-height:42%}
+.jewel-ring{right:2%;top:15%}
+.jewel-earring{left:2%;bottom:14%}
+.glass-note{max-width:46%;z-index:4}
+.note-top{left:0;top:48px}
+.note-bottom{right:0;bottom:30px}
+.hero-stamp{z-index:4}
+@media(max-width:980px){
+ .hero{grid-template-columns:1fr 1fr;gap:18px}
+ .hero-visual{height:370px}
+ .glass-note{padding:10px 12px}
+ .glass-note strong{font-size:16px}
+}
+@media(max-width:650px){
+ .hero{grid-template-columns:minmax(0,1fr);gap:10px}
+ .hero-visual{height:315px;max-width:440px}
+ .floating-jewel{max-width:none;max-height:none}
+ .jewel-ring{width:76px;height:86px;right:1%;top:12%}
+ .jewel-earring{width:66px;height:76px;left:1%;bottom:12%}
+ .glass-note{max-width:48%;padding:9px 10px}
+ .glass-note strong{font-size:14px}
+ .note-top{top:18px;left:0}
+ .note-bottom{right:0;bottom:16px}
+ .hero-stamp{top:10px;right:0;width:54px;height:54px;font-size:6px}
+}
+
+/* Filters/search/sort become separate rows on narrow screens, never squeezed together. */
+.filter-row{align-items:flex-start}
+.filters{min-width:0}
+.search-box{min-width:190px}
+.sort-box{min-height:42px}
+@media(max-width:760px){
+ .filter-row{display:grid;grid-template-columns:minmax(0,1fr) auto;row-gap:10px}
+ .filters{grid-column:1/-1}
+ .search-box{grid-column:1;min-width:0;width:100%}
+ .sort-box{grid-column:2;align-self:stretch}
+ .sort-box select{max-width:145px}
+}
+@media(max-width:430px){
+ .filter-row{grid-template-columns:minmax(0,1fr)}
+ .filters,.search-box,.sort-box{grid-column:1}
+ .sort-box{justify-content:flex-start}
+ .sort-box select{max-width:none;flex:1}
+}
+
+/* Stronger text contrast for small labels, secondary copy and controls. */
+.promo{background:#382545;color:#fff}
+.eyebrow,.text-link,.style-finder-trigger{color:#59396f}
+.category-card small,.product-meta .brand,.trust-row span,.footer-bottom{color:#4e4058}
+.product-tag{color:#4d355f}
+.glass-note small{color:#58436b}
+.glass-note strong{color:#382447}
+.search-box{color:#493454}
+.search-box input::placeholder{color:#766981;opacity:1}
+input::placeholder,textarea::placeholder{color:#766981;opacity:1}
+.filter{border-color:#cbbbd8}
+.filter:hover,.filter.active{background:#543765;border-color:#543765;color:#fff}
+.button-primary{color:#fff}
+:focus-visible{outline:3px solid #9b7ab7;outline-offset:3px}
+
 </style></head>
 <body><div id="scrollProgress"></div><div id="ambientGlow"></div><div id="toast" role="status" aria-live="polite"></div><button id="backTop" aria-label="Back to top">↑</button><div class="ambient"></div><div class="flower one rose" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><b></b><span class="leaf"></span><span class="leaf"></span></div>
 <div class="flower two aqua" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><b></b><span class="leaf"></span><span class="leaf"></span></div>
