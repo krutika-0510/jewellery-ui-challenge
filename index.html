@@ -1031,7 +1031,7 @@ $$('.wish').forEach(b=>b.addEventListener('click',()=>toast(b.classList.contains
 $$('.category-card').forEach(card=>card.setAttribute('role','button'));
 $$('.category-card').forEach(card=>card.setAttribute('tabindex','0'));
 $$('.category-card').forEach(card=>card.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();card.click()}}));
-$('img').forEach(img=>{img.addEventListener('error',()=>{img.hidden=true;img.parentElement?.classList.add('image-fallback')})});
+$$('img').forEach(img=>{img.addEventListener('error',()=>{img.hidden=true;img.parentElement?.classList.add('image-fallback')})});
 
 /* Hover, wishlist, category filters and the style finder provide lightweight interactions. */
 
