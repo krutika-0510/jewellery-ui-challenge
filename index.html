@@ -920,6 +920,24 @@ h1,h2,h3,h4,strong,b{color:inherit}
  .flower,.hero-stamp,.jewel-ring,.jewel-earring,.stage-orb{animation:none!important}
 }
 
+
+/* Occasion edit: keep all three captions legible, separated and within their cards. */
+#occasions .occasion-grid{align-items:stretch}
+#occasions .occasion-card{min-width:0;min-height:250px;height:clamp(220px,24vw,285px);padding:0 18px 18px;display:flex;flex-direction:column;justify-content:flex-end;gap:9px}
+#occasions .occasion-card::after{z-index:0;background:linear-gradient(180deg,rgba(35,24,48,.08) 0%,rgba(35,24,48,.18) 35%,rgba(35,24,48,.88) 100%)}
+#occasions .occasion-card img{z-index:-1;width:100%;height:100%;object-fit:cover;object-position:center}
+#occasions .occasion-card span,#occasions .occasion-card strong,#occasions .occasion-card i{position:relative;inset:auto;left:auto;right:auto;bottom:auto;top:auto;z-index:1;display:block;width:100%;max-width:100%;white-space:normal;overflow-wrap:anywhere;text-shadow:0 1px 8px rgba(25,15,35,.28)}
+#occasions .occasion-card span{font:800 9px/1.35 'Manrope',sans-serif;letter-spacing:.12em;color:#fff}
+#occasions .occasion-card strong{font:500 clamp(19px,2vw,27px)/1.12 'Cormorant Garamond',serif;color:#fff;letter-spacing:-.015em}
+#occasions .occasion-card i{font:700 10px/1.35 'Manrope',sans-serif;font-style:normal;letter-spacing:.07em;color:#f5eaff}
+@media(max-width:650px){
+ #occasions .occasion-card{height:205px;min-height:205px;padding:0 12px 13px;gap:7px}
+ #occasions .occasion-card span{font-size:7px;letter-spacing:.08em}
+ #occasions .occasion-card strong{font-size:clamp(17px,4.6vw,21px);line-height:1.08}
+ #occasions .occasion-card i{font-size:8px}
+ #occasions .occasion-card:last-child{grid-column:1/-1;width:calc(50% - 5px);justify-self:center}
+}
+
 </style></head>
 <body><div id="scrollProgress"></div><div id="ambientGlow"></div><div id="toast" role="status" aria-live="polite"></div><button id="backTop" aria-label="Back to top">↑</button><div class="ambient"></div><div class="flower one rose" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><b></b><span class="leaf"></span><span class="leaf"></span></div>
 <div class="flower two aqua" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><b></b><span class="leaf"></span><span class="leaf"></span></div>
