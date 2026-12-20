@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#eee7ff"><meta name="description" content="AURELLE — a curated world of fine jewellery, iconic houses and meaningful adornment."><title>AURELLE — A World of Jewellery</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 :root{--ink:#34264b;--plum:#594477;--violet:#9273c2;--lilac:#cbb8ef;--pale:#f5f0ff;--white:#fffaff;--gold:#b99a69;--muted:#766b83;--line:#d9cdec;--serif:'Playfair Display',Georgia,serif;--sans:'DM Sans',Arial,sans-serif;--shadow:0 18px 55px rgba(91,67,130,.12)}
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--pale);color:var(--ink);font-family:var(--sans);overflow-x:hidden}a{color:inherit;text-decoration:none}button,input{font:inherit}button{cursor:pointer}img{display:block;width:100%;height:100%;object-fit:cover}::selection{background:#c5aceb;color:#302143}
@@ -97,6 +97,53 @@ header{height:82px}
 @media(max-width:980px){.hero h1{font-size:clamp(58px,8vw,84px)}.product-image{height:220px}.section-head p{font-size:13px}}
 @media(max-width:650px){header{height:70px}.logo{font-size:26px}.header-actions button{font-size:21px;min-width:34px;min-height:34px}.hero{gap:18px}.hero h1{font-size:clamp(56px,13vw,78px)}.hero-copy p{font-size:14px}.section{padding-top:42px;padding-bottom:42px}.section-head h2{font-size:43px}.section-head p{font-size:12px}.category-card strong{font-size:16px}.category-card small{font-size:9px}.category-card .cat-img{height:90px}.brand-word{height:58px;font-size:14px}.product-image{height:clamp(150px,43vw,205px)}.product-meta h3{font-size:18px}.product-meta .brand{font-size:8px}.price{font-size:11px}.add{font-size:8px;padding:7px 9px}.wish{width:34px;height:34px;font-size:21px}.occasion-card{height:205px}.occasion-card strong{font-size:22px}.footer p,.footer-col a{font-size:11px}#backTop{right:14px;bottom:14px;width:43px;height:43px}}
 @media(prefers-reduced-motion:reduce){body:before,.petal,#ambientGlow{animation:none!important;display:none!important}}
+
+/* DEV HARBOUR-inspired motion + typography, translated into AURELLE's lavender identity */
+:root{--sans:'Manrope','DM Sans',sans-serif;--display:'Space Grotesk','Manrope',sans-serif}
+html{scroll-behavior:smooth;scroll-padding-top:105px}
+body{font-family:var(--sans);background:#f6f0ff}
+.logo,.footer-logo{font-family:var(--display);font-weight:700;letter-spacing:.17em}
+.nav a,.header-actions button,.eyebrow,.filter,.text-link,.button-primary,.product-tag{font-family:var(--display)}
+.hero{min-height:620px;grid-template-columns:.94fr 1.06fr;gap:clamp(25px,5vw,78px);padding-top:48px;padding-bottom:54px}
+.hero-copy{max-width:640px}
+.hero h1{font-family:var(--display);font-weight:500;letter-spacing:-.075em;line-height:.91;font-size:clamp(68px,8vw,118px);max-width:690px}
+.hero h1 em{font-family:var(--serif);font-weight:400;letter-spacing:-.055em}
+.hero-copy p{font-size:15px;max-width:420px}
+.hero-visual{height:clamp(420px,43vw,570px);perspective:1100px}
+.hero-photo{inset:0 8%;border-radius:46% 46% 14px 14px;transform:rotate(1.5deg);transition:transform .9s cubic-bezier(.2,.75,.2,1),box-shadow .9s}
+.hero:hover .hero-photo{transform:rotate(0) translateY(-7px);box-shadow:0 35px 85px #755a9b42}
+.glass-note{animation:noteFloat 6s ease-in-out infinite}
+.note-bottom{animation-delay:-3s}
+@keyframes noteFloat{0%,100%{translate:0 0}50%{translate:0 -10px}}
+.hero-stamp{animation:spin 28s linear infinite,stampPulse 4s ease-in-out infinite alternate}
+@keyframes stampPulse{from{box-shadow:0 0 0 #bda4df00}to{box-shadow:0 0 30px #bda4df55}}
+.section-head h2{font-family:var(--display);font-weight:500;letter-spacing:-.055em}
+.section-head h2 em{font-family:var(--serif);font-weight:400}
+.category-card,.product-card,.occasion-card,.brand-word{transform-style:preserve-3d;will-change:transform}
+.category-card,.product-card,.brand-word{transition:transform .55s cubic-bezier(.2,.75,.2,1),box-shadow .55s,border-color .4s,background .4s}
+.product-card{border-radius:16px}
+.product-card:before{content:"";position:absolute;inset:0;pointer-events:none;z-index:2;border-radius:inherit;background:linear-gradient(115deg,transparent 20%,#fff8 45%,transparent 68%);transform:translateX(-130%);transition:transform .9s ease}
+.product-card:hover:before{transform:translateX(130%)}
+.product-image{overflow:hidden}
+.product-image img{transition:transform 1s cubic-bezier(.16,1,.3,1),filter .7s}
+.product-card:hover .product-image img{transform:scale(1.075);filter:saturate(1.08)}
+.category-card:hover{transform:translateY(-8px) rotate(-.5deg)}
+.brand-word:hover{transform:translateY(-5px) scale(1.025)}
+.button-primary{position:relative;overflow:hidden;isolation:isolate}
+.button-primary:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(110deg,transparent 20%,#ffffff65 48%,transparent 72%);transform:translateX(-130%);transition:transform .75s}
+.button-primary:hover:before{transform:translateX(130%)}
+.reveal{opacity:0;filter:blur(8px);transform:translateY(34px) scale(.985);transition:opacity .85s ease,transform .95s cubic-bezier(.16,1,.3,1),filter .85s ease}
+.reveal.visible{opacity:1;filter:blur(0);transform:translateY(0) scale(1)}
+.product-card{animation:cardArrive .65s both;animation-timing-function:cubic-bezier(.16,1,.3,1)}
+.product-card:nth-child(4n+2){animation-delay:.06s}.product-card:nth-child(4n+3){animation-delay:.12s}.product-card:nth-child(4n+4){animation-delay:.18s}
+@keyframes cardArrive{from{opacity:.45;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
+#ambientGlow{width:440px;height:440px;border-radius:50%;position:fixed;z-index:-1;pointer-events:none;transform:translate(-50%,-50%);background:radial-gradient(circle,#cbb0f34a 0,rgba(240,224,255,.2) 38%,transparent 70%);filter:blur(12px);transition:left .18s ease-out,top .18s ease-out}
+.petal{position:fixed;top:-35px;z-index:0;width:10px;height:15px;border-radius:90% 0 90% 0;background:linear-gradient(145deg,#fff,#c5a5e8);pointer-events:none;animation:petalFall linear infinite}
+@keyframes petalFall{to{transform:translate3d(var(--drift),110vh,0) rotate(540deg)}}
+@media(max-width:980px){.hero{min-height:0;grid-template-columns:1fr 1fr;gap:24px}.hero h1{font-size:clamp(60px,8vw,88px)}.hero-visual{height:420px}}
+@media(max-width:650px){.hero{grid-template-columns:1fr;gap:10px;padding-top:30px}.hero h1{font-size:clamp(58px,13vw,82px)}.hero-visual{height:340px}.hero-copy p{font-size:13px}.section-head h2{letter-spacing:-.045em}.reveal{filter:none;transform:translateY(18px)}#ambientGlow{display:none}}
+@media(prefers-reduced-motion:reduce){.glass-note,.hero-stamp,.petal,.product-card{animation:none!important}.reveal{filter:none;opacity:1;transform:none}}
+
 </style></head>
 <body><div id="scrollProgress"></div><div id="ambientGlow"></div><div id="toast" role="status" aria-live="polite"></div><button id="backTop" aria-label="Back to top">↑</button><div class="ambient"></div><div class="flower one"></div><div class="flower two"></div><div class="flower three"></div>
 <div class="promo">A LITTLE EXTRA MAGIC <span>✦</span> Complimentary delivery on orders over ₹5,000</div>
@@ -179,4 +226,8 @@ $('.category-card').forEach(card=>card.setAttribute('role','button'));
 $('.category-card').forEach(card=>card.setAttribute('tabindex','0'));
 $('.category-card').forEach(card=>card.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();card.click()}}));
 $('.product-image img,.cat-img img,.occasion-card img,.hero-photo img,.banner-image img').forEach(img=>{img.addEventListener('error',()=>{img.style.opacity='.0';img.parentElement.classList.add('image-shimmer');img.alt='Jewellery image currently unavailable'})});
+
+/* Gentle pointer depth on the hero artwork; disabled for touch/reduced-motion users. */
+(()=>{const hero=document.querySelector('.hero'),visual=document.querySelector('.hero-visual'),photo=document.querySelector('.hero-photo');if(!hero||!visual||!photo||!matchMedia('(pointer:fine)').matches||matchMedia('(prefers-reduced-motion: reduce)').matches)return;visual.addEventListener('pointermove',e=>{const r=visual.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;photo.style.transform='rotateY('+(x*5)+'deg) rotateX('+(-y*4)+'deg) translateY(-5px)'});visual.addEventListener('pointerleave',()=>photo.style.transform='')})();
+
 </script></body></html>
