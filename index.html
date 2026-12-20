@@ -974,11 +974,11 @@ h1,h2,h3,h4,strong,b{color:inherit}
  #categories .category-card .cat-img img{width:100%;height:100%;object-fit:cover}
  #categories .category-card strong{display:block;margin-top:7px;font-size:11px;line-height:1.2;overflow-wrap:anywhere}
  #categories .category-card small{display:block;margin-top:3px;font-size:8px;line-height:1.25}
- #collection .collection-toolbar{gap:9px;align-items:flex-start;flex-wrap:wrap}
- #collection .filters{display:flex;flex-wrap:nowrap;max-width:100%;overflow-x:auto;padding:2px 1px 7px;scrollbar-width:none}
+ #collection .filter-row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:9px;align-items:center}
+ #collection .filters{grid-column:1/-1;display:flex;flex-wrap:nowrap;min-width:0;max-width:100%;overflow-x:auto;padding:2px 1px 7px;scrollbar-width:none}
  #collection .filters::-webkit-scrollbar{display:none}
  #collection .filter{flex:0 0 auto;font-size:10px;padding:8px 11px}
- #collection .sort-box{margin-left:auto;max-width:100%;font-size:10px;padding:7px 9px}
+ #collection .search-box{min-width:0;width:100%;padding:8px 10px;font-size:11px}\n #collection .search-box input{min-width:0;width:100%;font-size:11px}\n #collection .sort-box{justify-self:end;max-width:100%;font-size:10px;padding:7px 9px}
  #collection .sort-box select{max-width:125px;font-size:10px}
  #collection .product-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}
  #collection .product-card{min-width:0;padding:6px;border-radius:13px}
