@@ -526,20 +526,18 @@ if('IntersectionObserver'in window&&!matchMedia('(prefers-reduced-motion: reduce
 
 const cinemaIntro=$('#cinemaIntro');
 if(cinemaIntro){
+  document.body.classList.add('cinema-active');
   const dismissCinema=()=>{
     if(cinemaIntro.classList.contains('is-leaving'))return;
     cinemaIntro.classList.add('is-leaving');
     document.body.classList.remove('cinema-active');
-    try{sessionStorage.setItem('aurelle-intro-seen','1')}catch(e){}
     setTimeout(()=>cinemaIntro.remove(),1150);
   };
-  let seen=false;try{seen=sessionStorage.getItem('aurelle-intro-seen')==='1'}catch(e){}
-  if(seen)cinemaIntro.remove();
-  else{
-    document.body.classList.add('cinema-active');
-    $('#cinemaEnter').addEventListener('click',dismissCinema);
-    addEventListener('keydown',e=>{if(e.key==='Escape')dismissCinema();if(e.key==='Enter'&&cinemaIntro.isConnected)dismissCinema()});
-  }
+  $('#cinemaEnter').addEventListener('click',dismissCinema);
+  addEventListener('keydown',e=>{
+    if(e.key==='Escape'&&cinemaIntro.isConnected)dismissCinema();
+    if(e.key==='Enter'&&cinemaIntro.isConnected)dismissCinema();
+  });
 }
 renderBag();renderWishlist();
 </script>
