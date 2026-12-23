@@ -687,7 +687,7 @@ function renderCompare(){
 }
 cards.forEach(card=>{
  const trigger=document.createElement("button");trigger.type="button";trigger.className="compare-trigger";trigger.textContent="＋ Compare";trigger.setAttribute("aria-label","Compare "+card.dataset.name);
- trigger.addEventListener("click",()=>{
+ trigger.addEventListener("click",e=>{e.stopPropagation();
   const index=comparePieces.findIndex(x=>x.name===card.dataset.name);
   if(index>=0){comparePieces.splice(index,1);trigger.classList.remove("selected");trigger.textContent="＋ Compare"}
   else if(comparePieces.length>=3){toast("Compare up to three pieces at a time.");return}
