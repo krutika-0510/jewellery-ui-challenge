@@ -424,6 +424,54 @@ body.cinema-active{overflow:hidden}
 @media(max-width:760px){.intro-screen#cinemaIntro{padding:20px}.intro-screen#cinemaIntro .intro-topline,.intro-screen#cinemaIntro .intro-bottomline{font-size:7px;letter-spacing:.6px}.intro-screen#cinemaIntro .intro-scene{grid-template-columns:1fr;min-height:0;gap:0;align-content:center;padding:24px 0 8px}.intro-screen#cinemaIntro .intro-copy{align-items:center;text-align:center}.intro-screen#cinemaIntro .intro-eyebrow{font-size:8px;letter-spacing:1.6px;margin-bottom:18px}.intro-screen#cinemaIntro .intro-display{font-size:clamp(54px,14vw,84px);text-align:center}.intro-screen#cinemaIntro .intro-display em{margin-left:0}.intro-screen#cinemaIntro .intro-rule{margin:20px 0 14px;width:95px}.intro-screen#cinemaIntro .intro-line{text-align:center;font-size:17px}.intro-screen#cinemaIntro .intro-index{font-size:7px;margin-top:14px}.intro-screen#cinemaIntro .intro-character-wrap{min-height:235px;margin-top:0}.intro-screen#cinemaIntro .intro-character{height:250px;width:min(84vw,310px)}.intro-screen#cinemaIntro .intro-character-glow,.intro-screen#cinemaIntro .intro-character-orbit{width:70vw;bottom:0}.intro-screen#cinemaIntro .intro-character-note{right:0;top:40%;font-size:6px}.intro-screen#cinemaIntro .intro-bottomline{font-size:6px}.intro-screen#cinemaIntro .intro-edge-note{display:none}}
 @media(max-height:720px) and (min-width:761px){.intro-screen#cinemaIntro{padding-top:18px;padding-bottom:16px}.intro-screen#cinemaIntro .intro-scene{min-height:58vh}.intro-screen#cinemaIntro .intro-character-wrap{min-height:380px}.intro-screen#cinemaIntro .intro-character{height:380px}}
 @media(prefers-reduced-motion:reduce){.intro-screen#cinemaIntro .intro-particle,.intro-screen#cinemaIntro .intro-eyebrow,.intro-screen#cinemaIntro .intro-display span,.intro-screen#cinemaIntro .intro-display em,.intro-screen#cinemaIntro .intro-line,.intro-screen#cinemaIntro .intro-index,.intro-screen#cinemaIntro .intro-character,.intro-screen#cinemaIntro .intro-character-note,.intro-screen#cinemaIntro .intro-rule{animation:none!important;opacity:1!important;transform:none!important;filter:none!important}}
+
+/* AURELLE immersive feature suite */
+:root{--ease-luxe:cubic-bezier(.2,.72,.18,1)}
+html{scroll-behavior:smooth}
+body{background-image:radial-gradient(ellipse at 82% 18%,#fff8ef70,transparent 34%)}
+.header{transition:height .45s var(--ease-luxe),background .45s,box-shadow .45s}
+.nav a{position:relative}.nav a:after{content:"";position:absolute;left:0;right:100%;bottom:-8px;height:1px;background:var(--gold);transition:right .35s}.nav a:hover:after{right:0}
+.hero-art{perspective:1100px}.hero-main{transform:translateZ(0);transition:transform .8s var(--ease-luxe),box-shadow .8s}.hero-art:hover .hero-main{transform:rotateY(-2deg) rotateX(1deg);box-shadow:22px 28px 55px #211d1a18}
+.hero-seal{animation:sealFloat 7s ease-in-out infinite}@keyframes sealFloat{50%{transform:translateY(-10px) rotate(4deg)}}
+.feature-studio{background:#e9e1d6;padding:clamp(72px,9vw,125px) var(--gutter);position:relative;overflow:hidden}
+.feature-studio:before{content:"ATELIER";position:absolute;right:-.04em;top:-.2em;font:italic clamp(130px,24vw,350px)/1 var(--serif);color:#54263008;pointer-events:none}
+.feature-head{position:relative;display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:38px}
+.feature-head h2{font:400 clamp(45px,6vw,82px)/.96 var(--serif);letter-spacing:-.05em;margin:14px 0 0}.feature-head h2 em{color:var(--wine)}
+.feature-head p{max-width:310px;font-size:11px;line-height:1.9;color:var(--muted)}
+.feature-grid{display:grid;grid-template-columns:1.2fr .9fr .9fr;gap:16px;position:relative}
+.feature-tile{min-height:350px;position:relative;overflow:hidden;background:#d8cabc;color:white;cursor:pointer;isolation:isolate}
+.feature-tile img{position:absolute;inset:0;z-index:-2;transition:transform 1s var(--ease-luxe);filter:saturate(.76)}
+.feature-tile:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,#211d1ae8,transparent 74%)}
+.feature-tile:hover img{transform:scale(1.07)}
+.feature-tile-copy{position:absolute;left:25px;right:25px;bottom:25px}
+.feature-tile small{font-size:8px;letter-spacing:.2em;text-transform:uppercase;color:#e1c49c}
+.feature-tile h3{font:400 clamp(28px,3vw,42px)/1 var(--serif);margin:10px 0}
+.feature-tile p{font-size:10px;line-height:1.8;color:#eee0d3;max-width:270px}
+.feature-tile button{margin-top:9px;border:0;border-bottom:1px solid #d2b58d;padding:0 0 8px;background:none;color:#fff;font-size:8px;letter-spacing:.16em;text-transform:uppercase}
+.recent-section{padding:70px var(--gutter);background:#f6f2eb;display:none}.recent-section.has-items{display:block}
+.recent-row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.recent-item{display:grid;grid-template-columns:78px 1fr;gap:13px;align-items:center;cursor:pointer;border-bottom:1px solid var(--line);padding:10px 0}
+.recent-item img{height:86px;object-fit:contain;background:#eee8df;mix-blend-mode:multiply}.recent-item strong{font:400 17px var(--serif)}.recent-item small{display:block;margin-top:7px;font-size:9px;color:var(--muted)}
+.feature-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}
+.feature-actions button,.compare-trigger{border:1px solid #cfc2b4;background:transparent;color:var(--wine);padding:10px 13px;font-size:8px;letter-spacing:.1em;text-transform:uppercase;transition:.25s}
+.feature-actions button:hover,.compare-trigger:hover,.compare-trigger.selected{background:var(--wine);border-color:var(--wine);color:white}
+.compare-trigger{position:absolute;left:12px;bottom:12px;background:#f7f2e9ed;z-index:2}
+.compare-tray{position:fixed;z-index:75;left:50%;bottom:18px;transform:translate(-50%,140%);width:min(680px,calc(100% - 28px));background:#211d1a;color:#f7efe5;padding:13px 16px;display:flex;align-items:center;justify-content:space-between;gap:15px;box-shadow:0 16px 45px #0003;transition:transform .45s var(--ease-luxe)}
+.compare-tray.visible{transform:translate(-50%,0)}.compare-tray span{font-size:9px;letter-spacing:.12em}.compare-tray button{border:1px solid #bda078;background:transparent;color:#fff;padding:9px 12px;font-size:8px;letter-spacing:.12em;text-transform:uppercase}
+.detail-config{margin:18px 0;padding:16px;background:#f0eae1;border:1px solid var(--line)}
+.detail-config label,.field-label{display:block;font-size:8px;letter-spacing:.14em;text-transform:uppercase;color:#786b5f;margin:12px 0 6px}
+.detail-config select,.detail-config input,.feature-form input,.feature-form textarea{width:100%;padding:11px;border:1px solid #d3c6b7;background:#fffdf9;color:var(--ink);font:10px var(--sans)}
+.detail-config .config-row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.detail-preview{font:italic 13px var(--serif);color:var(--wine);margin-top:10px}
+.delivery-check{display:flex;gap:7px;margin:15px 0}.delivery-check input{min-width:0;flex:1;padding:11px;border:1px solid var(--line);background:#fff}.delivery-check button{border:1px solid var(--wine);background:var(--wine);color:white;padding:0 14px;font-size:8px;letter-spacing:.1em}
+.delivery-result{font-size:10px;color:var(--wine);min-height:18px}
+.feature-form{display:grid;gap:8px}.feature-form textarea{min-height:76px;resize:vertical}
+.compare-table{width:100%;border-collapse:collapse;margin-top:20px;font-size:10px}.compare-table th,.compare-table td{padding:12px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}.compare-table th{font:400 16px var(--serif);color:var(--wine)}
+.gift-choice{display:flex;align-items:center;gap:10px;padding:13px;background:#f1ebe2;margin:16px 0;font-size:10px;color:#574b40}.gift-choice input{accent-color:var(--wine)}
+@media(max-width:900px){.feature-grid{grid-template-columns:1fr 1fr}.feature-tile:first-child{grid-column:span 2;min-height:390px}.recent-row{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.feature-head{display:block}.feature-head p{margin-top:18px}.feature-grid{grid-template-columns:1fr}.feature-tile:first-child{grid-column:auto;min-height:360px}.feature-tile{min-height:300px}.recent-row{grid-template-columns:1fr}.compare-tray{align-items:flex-start}.compare-tray span{line-height:1.7}.detail-config .config-row{grid-template-columns:1fr}.recent-section{padding-top:55px;padding-bottom:55px}}
+@media(prefers-reduced-motion:reduce){.hero-seal{animation:none}.feature-tile img,.hero-main{transition:none}}
+
 </style>
 </head>
 <body>
@@ -440,7 +488,7 @@ body.cinema-active{overflow:hidden}
 <div class="announcement">Complimentary delivery on every AURELLE order <span>✦</span> A little luxury, thoughtfully chosen</div>
 <header class="header" id="header">
 <a class="wordmark" href="#top">AURELLE<small>THE ART OF ADORNMENT</small></a>
-<nav class="nav" id="nav"><a href="#collection">Shop all</a><a href="#categories">Collections</a><a href="#story">Our world</a><a href="#craft">The details</a></nav>
+<nav class="nav" id="nav"><a href="#collection">Shop all</a><a href="#categories">Collections</a><a href="#atelier">The atelier</a><a href="#story">Our world</a><a href="#craft">The details</a></nav>
 <div class="actions"><button id="searchOpen" aria-label="Search">Search</button><button id="wishOpen" aria-label="Wishlist">♡ <span id="wishCount"></span></button><button id="bagOpen" class="bag-button" aria-label="Shopping bag">Bag <span class="bag-count" id="bagCount">0</span></button></div>
 <button class="menu" id="menu" aria-label="Open navigation">☰</button>
 </header>
@@ -505,6 +553,17 @@ body.cinema-active{overflow:hidden}
 <article class="product-card" data-type="Pearl" data-category="Hair jewellery" data-name="Pearl Blossom Hair Pin"><div class="product-image"><img loading="lazy" src="https://petiteleoniebijoux.com/cdn/shop/files/IMG-20241113_143216_1024x1024%402x.jpg?v=1731505246" alt="Pearl hair pin"><button class="wish" aria-label="Add Pearl Blossom to wishlist">♡</button></div><div class="product-meta"><div class="product-brand">AURELLE / FINE JEWELLERY</div><h3>Pearl Blossom Hair Pin</h3><button class="detail-link">Discover details ↗</button><div class="product-bottom"><span class="price">₹ 1,850</span><button class="add">Add to bag +</button></div></div></article>
 </div><div class="empty-state" id="emptyState">No pieces found. Try another filter.</div>
 </section>
+
+<section class="feature-studio" id="atelier">
+ <div class="feature-head"><div><div class="kicker">Beyond the beautiful</div><h2>Your own <em>private atelier.</em></h2></div><p>Make a piece your own, find a little inspiration, or let us help you choose something meaningful.</p></div>
+ <div class="feature-grid">
+  <article class="feature-tile" id="customiseTile"><img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=1300&q=85" alt="Fine jewellery ring detail"><div class="feature-tile-copy"><small>01 / MAKE IT YOURS</small><h3>The personal touch.</h3><p>Explore metal finishes, ring sizes and engraving ideas before choosing your piece.</p><button type="button">Personalise a piece ↗</button></div></article>
+  <article class="feature-tile" id="consultTile"><img src="https://images.unsplash.com/photo-1617038220319-276d3cfab638?auto=format&fit=crop&w=900&q=85" alt="Jewellery styling consultation"><div class="feature-tile-copy"><small>02 / A MOMENT TO YOURSELF</small><h3>Private styling.</h3><p>A considered conversation to help you find the piece that feels like you.</p><button type="button">Request a consultation ↗</button></div></article>
+  <article class="feature-tile" id="giftTile"><img src="https://images.unsplash.com/photo-1513201099705-a9746e1e201f?auto=format&fit=crop&w=900&q=85" alt="Elegant gift wrapping"><div class="feature-tile-copy"><small>03 / GIVE A MEMORY</small><h3>The gifting ritual.</h3><p>Add a thoughtful note and a little extra care to a special gift.</p><button type="button">Explore gifting ↗</button></div></article>
+ </div>
+</section>
+<section class="recent-section" id="recentSection"><div class="section-top"><div><div class="kicker">A second look</div><h2>Recently <em>admired.</em></h2></div><p>Your recently explored pieces, gathered here so you can return whenever you like.</p></div><div class="recent-row" id="recentRow"></div></section>
+
 <section class="craft" id="craft"><div class="craft-inner"><div><div class="kicker">The details matter</div><h2>Designed to be<br><em>remembered.</em></h2><p class="craft-intro">Jewellery is never only an object. It is a memory you can wear, a promise you can hold, a small expression of everything that makes you yourself.</p></div><div class="craft-list"><div class="craft-item"><span>01</span><div><strong>Thoughtful by design</strong><p>Considered shapes, textures and finishes with a feeling all their own.</p></div></div><div class="craft-item"><span>02</span><div><strong>For every version of you</strong><p>From everyday rituals to the moments you will remember forever.</p></div></div><div class="craft-item"><span>03</span><div><strong>Yours, in every detail</strong><p>Discover combinations that express your taste, not someone else's rules.</p></div></div></div></div></section>
 <section class="section" id="occasions"><div class="section-top"><div><div class="kicker">A piece for every chapter</div><h2>For every <em>chapter.</em></h2></div><p>From the everyday to the once-in-a-lifetime. Find a piece for every version of you.</p></div><div class="occasion-grid">
 <a class="occasion-card" href="#collection"><img loading="lazy" src="https://cdn.shopify.com/s/files/1/0761/1215/files/Antique_Design_22ct_Gold_Necklace_and_Earrings_Set_with_Cubic_Zirconia_400x400.jpg?v=1756555260" alt="Gold bridal necklace and earrings set"><span>01 / THE CELEBRATION EDIT</span><strong>Wedding & bridal</strong><i>Explore the edit ↗</i></a>
@@ -517,10 +576,13 @@ body.cinema-active{overflow:hidden}
 <div class="overlay" id="searchModal"><div class="modal"><div class="modal-head"><span>Find your piece</span><button class="close" data-close="searchModal">×</button></div><h3>What are you looking for?</h3><p>Search the AURELLE collection by name, style or category.</p><input id="modalSearch" type="search" placeholder="Try rings, pearl, gold..."><button class="modal-action" id="searchGo">Search collection</button></div></div>
 <div class="overlay" id="bagModal"><div class="modal"><div class="modal-head"><span>Your AURELLE bag</span><button class="close" data-close="bagModal">×</button></div><h3>A little list of lovely things.</h3><p id="bagMessage">Your bag is waiting for something lovely.</p><div class="bag-items" id="bagItems"></div><div class="bag-total" id="bagTotal" hidden><span>Subtotal</span><strong id="bagSubtotal">₹ 0</strong></div><button class="modal-action" id="checkoutOpen">Continue to checkout preview</button></div></div>
 <div class="overlay" id="wishlistModal"><div class="modal"><div class="modal-head"><span>Your saved pieces</span><button class="close" data-close="wishlistModal">×</button></div><h3>A few favourites.</h3><div id="wishlistItems"></div></div></div>
-<div class="overlay" id="detailModal"><div class="modal wide"><div class="modal-head"><span>Discover AURELLE</span><button class="close" data-close="detailModal">×</button></div><div class="detail-layout"><img id="detailImage" src="" alt=""><div><div class="detail-kicker" id="detailCategory">AURELLE / FINE JEWELLERY</div><h3 id="detailTitle">AURELLE piece</h3><strong id="detailPrice"></strong><p id="detailDescription">A considered piece to make every moment feel distinctly yours.</p><button class="modal-action" id="detailAdd">Add to bag</button></div></div></div></div>
+<div class="overlay" id="detailModal"><div class="modal wide"><div class="modal-head"><span>Discover AURELLE</span><button class="close" data-close="detailModal">×</button></div><div class="detail-layout"><img id="detailImage" src="" alt=""><div><div class="detail-kicker" id="detailCategory">AURELLE / FINE JEWELLERY</div><h3 id="detailTitle">AURELLE piece</h3><strong id="detailPrice"></strong><p id="detailDescription">A considered piece to make every moment feel distinctly yours.</p><div class="detail-config"><div class="config-row"><div><label for="metalChoice">Metal finish</label><select id="metalChoice"><option>Yellow gold</option><option>White gold</option><option>Rose gold</option><option>Sterling silver</option></select></div><div><label for="sizeChoice">Size / fit</label><select id="sizeChoice"><option>Standard</option><option>Small</option><option>Medium</option><option>Large</option><option>Size 6</option><option>Size 7</option><option>Size 8</option></select></div></div><label for="engravingChoice">Engraving (optional)</label><input id="engravingChoice" maxlength="18" placeholder="Add up to 18 characters"><div class="detail-preview" id="customPreview">A personal detail, chosen by you.</div></div><div class="delivery-check"><input id="deliveryPin" inputmode="numeric" maxlength="6" placeholder="Enter 6-digit PIN code" aria-label="Delivery PIN code"><button id="deliveryCheck" type="button">Check delivery</button></div><div class="delivery-result" id="deliveryResult" aria-live="polite"></div><button class="modal-action" id="detailAdd">Add to bag</button></div></div></div></div>
 <div class="overlay" id="stylistModal"><div class="modal"><div class="modal-head"><span>The AURELLE edit</span><button class="close" data-close="stylistModal">×</button></div><h3>Find your kind of beautiful.</h3><p>Choose a mood and we will bring a few pieces into focus.</p><div class="style-options"><button class="style-option" data-style="Gold">Warm & golden</button><button class="style-option" data-style="Diamond">Quiet sparkle</button><button class="style-option" data-style="Pearl">Soft & timeless</button><button class="style-option" data-style="Bridal">A little statement</button></div><button class="modal-action" id="styleApply" disabled>Show my edit</button></div></div>
-<div class="overlay" id="checkoutModal"><div class="modal"><div class="modal-head"><span>Checkout preview</span><button class="close" data-close="checkoutModal">×</button></div><h3>A lovely choice.</h3><p>This is a design preview only. No payment or order will be placed.</p><div class="bag-total"><span>Order subtotal</span><strong id="checkoutTotal">₹ 0</strong></div><button class="modal-action" id="confirmDemo">Complete preview</button></div></div>
-<div class="toast" id="toast"></div><button class="back-top" id="backTop" aria-label="Back to top">↑</button>
+<div class="overlay" id="checkoutModal"><div class="modal"><div class="modal-head"><span>Checkout preview</span><button class="close" data-close="checkoutModal">×</button></div><h3>A lovely choice.</h3><p>This is a design preview only. No payment or order will be placed.</p><label class="gift-choice"><input type="checkbox" id="giftWrap"> Add signature gift wrap and a handwritten message card (+ ₹ 250)</label><label class="field-label" for="giftMessage">Gift message (optional)</label><input id="giftMessage" maxlength="120" placeholder="Write a little note..."><div class="bag-total"><span>Order subtotal</span><strong id="checkoutTotal">₹ 0</strong></div><button class="modal-action" id="confirmDemo">Complete preview</button></div></div>
+
+<div class="overlay" id="consultModal"><div class="modal"><div class="modal-head"><span>Private styling / AURELLE</span><button class="close" data-close="consultModal">×</button></div><h3>A moment, just for you.</h3><p>Leave a few details and our styling team concept will prepare a personal consultation request. This demo does not send data to a server.</p><form class="feature-form" id="consultForm"><label class="field-label">Your name</label><input required name="name" placeholder="Name"><label class="field-label">Email address</label><input required type="email" name="email" placeholder="you@example.com"><label class="field-label">What are you exploring?</label><select name="interest"><option>Everyday fine jewellery</option><option>Engagement / bridal</option><option>A meaningful gift</option><option>A personal styling edit</option></select><label class="field-label">A note (optional)</label><textarea name="note" placeholder="Tell us what you have in mind..."></textarea><button class="modal-action" type="submit">Preview consultation request</button></form></div></div>
+<div class="overlay" id="compareModal"><div class="modal wide"><div class="modal-head"><span>The AURELLE comparison</span><button class="close" data-close="compareModal">×</button></div><h3>Considered side by side.</h3><div id="compareContent"></div></div></div>
+<div class="compare-tray" id="compareTray"><span id="compareCount">0 pieces selected</span><button id="compareOpen" type="button">Compare pieces ↗</button><button id="compareClear" type="button">Clear</button></div><div class="toast" id="toast"></div><button class="back-top" id="backTop" aria-label="Back to top">↑</button>
 <script>
 const $=s=>document.querySelector(s),$$=s=>Array.from(document.querySelectorAll(s));
 const cards=$$('.product-card'),filters=$$('.filter'),categoryCards=$$('.category-card'),search=$('#productSearch'),bag=new Map();
@@ -577,5 +639,78 @@ if(cinemaIntro){
   });
 }
 renderBag();renderWishlist();
+
+/* AURELLE immersive shopping interactions */
+const recentPieces=[];
+const comparePieces=[];
+function safeText(value){return String(value??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+function renderRecent(){
+ const row=$("#recentRow"),section=$("#recentSection");if(!row||!section)return;
+ row.innerHTML=recentPieces.slice(0,4).map((p,i)=>'<article class="recent-item" data-recent="'+i+'"><img src="'+p.image+'" alt=""><div><strong>'+safeText(p.name)+'</strong><small>'+safeText(p.price)+'</small></div></article>').join("");
+ section.classList.toggle("has-items",recentPieces.length>0);
+}
+$("#recentRow")?.addEventListener("click",e=>{const el=e.target.closest("[data-recent]");if(!el)return;const p=recentPieces[Number(el.dataset.recent)];const c=cards.find(x=>x.dataset.name===p.name);if(c)showDetails(c)});
+const originalShowDetails=showDetails;
+showDetails=function(card){
+ const image=card.querySelector(".product-image img");
+ recentPieces.unshift({name:card.dataset.name,image:image.currentSrc||image.src,price:card.querySelector(".price").textContent.trim()});
+ const seen=new Set();for(let i=recentPieces.length-1;i>=0;i--){if(seen.has(recentPieces[i].name))recentPieces.splice(i,1);else seen.add(recentPieces[i].name)}
+ recentPieces.splice(4);renderRecent();originalShowDetails(card);
+ const metal=$("#metalChoice"),size=$("#sizeChoice"),engraving=$("#engravingChoice");
+ if(metal)metal.value="Yellow gold";if(size)size.selectedIndex=0;if(engraving)engraving.value="";
+ updateCustomPreview();
+};
+function updateCustomPreview(){
+ const el=$("#customPreview");if(!el)return;
+ const metal=$("#metalChoice")?.value||"Yellow gold",size=$("#sizeChoice")?.value||"Standard",engraving=$("#engravingChoice")?.value.trim();
+ el.textContent=metal+" · "+size+(engraving?" · Engraving: “"+engraving+"”":" · A personal detail, chosen by you.");
+}
+["metalChoice","sizeChoice","engravingChoice"].forEach(id=>$("#"+id)?.addEventListener("input",updateCustomPreview));
+$("#deliveryCheck")?.addEventListener("click",()=>{
+ const pin=$("#deliveryPin").value.trim(),out=$("#deliveryResult");
+ if(!/^\d{6}$/.test(pin)){out.textContent="Please enter a valid 6-digit PIN code.";return}
+ out.textContent="Delivery estimate for "+pin+": 4–7 working days (illustrative demo estimate).";
+});
+$("#detailAdd")?.addEventListener("click",()=>{
+ if(!activeDetail)return;
+ const detail={metal:$("#metalChoice")?.value||"Yellow gold",size:$("#sizeChoice")?.value||"Standard",engraving:$("#engravingChoice")?.value.trim()||""};
+ const name=activeDetail.dataset.name;
+ const item=bag.get(name);if(item){item.customisation=detail}else if(bag.size){const added=Array.from(bag.values()).find(x=>x.name===name);if(added)added.customisation=detail}
+ renderBag();
+});
+function renderCompare(){
+ const tray=$("#compareTray");if(!tray)return;
+ $("#compareCount").textContent=comparePieces.length+" of 3 pieces selected";
+ tray.classList.toggle("visible",comparePieces.length>0);
+ $("#compareOpen").disabled=comparePieces.length<2;
+ $("#compareOpen").style.opacity=comparePieces.length<2?".45":"1";
+}
+cards.forEach(card=>{
+ const trigger=document.createElement("button");trigger.type="button";trigger.className="compare-trigger";trigger.textContent="＋ Compare";trigger.setAttribute("aria-label","Compare "+card.dataset.name);
+ trigger.addEventListener("click",()=>{
+  const index=comparePieces.findIndex(x=>x.name===card.dataset.name);
+  if(index>=0){comparePieces.splice(index,1);trigger.classList.remove("selected");trigger.textContent="＋ Compare"}
+  else if(comparePieces.length>=3){toast("Compare up to three pieces at a time.");return}
+  else{const img=card.querySelector("img");comparePieces.push({name:card.dataset.name,type:card.dataset.type,category:card.dataset.category,price:card.querySelector(".price").textContent.trim(),image:img.currentSrc||img.src});trigger.classList.add("selected");trigger.textContent="✓ Added"}
+  renderCompare();
+ });card.querySelector(".product-image")?.appendChild(trigger);
+});
+$("#compareOpen")?.addEventListener("click",()=>{
+ if(comparePieces.length<2)return;
+ $("#compareContent").innerHTML='<table class="compare-table"><thead><tr><th>Details</th>'+comparePieces.map(p=>'<th>'+safeText(p.name)+'</th>').join("")+'</tr></thead><tbody><tr><td>Preview</td>'+comparePieces.map(p=>'<td><img src="'+p.image+'" alt="" style="width:100%;height:115px;object-fit:contain;background:#eee8df"></td>').join("")+'</tr><tr><td>Collection</td>'+comparePieces.map(p=>'<td>'+safeText(p.category)+'</td>').join("")+'</tr><tr><td>Style</td>'+comparePieces.map(p=>'<td>'+safeText(p.type)+'</td>').join("")+'</tr><tr><td>Displayed price</td>'+comparePieces.map(p=>'<td>'+safeText(p.price)+'</td>').join("")+'</tr></tbody></table><p>Compare preview only. Product specifications and material details should be confirmed before purchase.</p>';
+ openModal("compareModal");
+});
+$("#compareClear")?.addEventListener("click",()=>{comparePieces.splice(0);$(".compare-trigger").forEach(b=>{b.classList.remove("selected");b.textContent="＋ Compare"});renderCompare()});
+$("#consultTile")?.addEventListener("click",()=>openModal("consultModal"));
+$("#consultForm")?.addEventListener("submit",e=>{e.preventDefault();closeModal("consultModal");toast("Consultation request preview created — nothing was sent.")});
+$("#customiseTile")?.addEventListener("click",()=>{const first=cards[0];if(first)showDetails(first);$("#detailModal")?.scrollIntoView?.({block:"center"})});
+$("#giftTile")?.addEventListener("click",()=>{openModal("checkoutModal");$("#giftWrap").checked=true;renderBag()});
+$("#giftWrap")?.addEventListener("change",()=>{const subtotal=Array.from(bag.values()).reduce((n,x)=>n+x.price*x.qty,0);$("#checkoutTotal").textContent=money(subtotal+($("#giftWrap").checked?250:0))});
+$("#checkoutOpen")?.addEventListener("click",()=>{setTimeout(()=>{$("#giftWrap").checked=false;$("#giftMessage").value="";$("#checkoutTotal").textContent=money(Array.from(bag.values()).reduce((n,x)=>n+x.price*x.qty,0))},0)});
+$("#confirmDemo")?.addEventListener("click",()=>{if($("#giftWrap")?.checked)toast("Gift preview complete — no order or payment was placed.")});
+const featureObserver=("IntersectionObserver"in window)&&!matchMedia("(prefers-reduced-motion: reduce)").matches?new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.style.setProperty("--feature-visible","1");featureObserver.unobserve(entry.target)}}),{threshold:.14}):null;
+if(featureObserver)$(".feature-tile,.recent-item").forEach(el=>featureObserver.observe(el));
+renderCompare();renderRecent();
+
 </script>
 </body></html>
