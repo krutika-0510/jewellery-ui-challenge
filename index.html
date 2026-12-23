@@ -472,6 +472,159 @@ body{background-image:radial-gradient(ellipse at 82% 18%,#fff8ef70,transparent 3
 @media(max-width:600px){.feature-head{display:block}.feature-head p{margin-top:18px}.feature-grid{grid-template-columns:1fr}.feature-tile:first-child{grid-column:auto;min-height:360px}.feature-tile{min-height:300px}.recent-row{grid-template-columns:1fr}.compare-tray{align-items:flex-start}.compare-tray span{line-height:1.7}.detail-config .config-row{grid-template-columns:1fr}.recent-section{padding-top:55px;padding-bottom:55px}}
 @media(prefers-reduced-motion:reduce){.hero-seal{animation:none}.feature-tile img,.hero-main{transition:none}}
 
+
+/* AURELLE / COMPLETE CINEMATIC ART DIRECTION */
+:root{--paper:#f4efe7;--paper2:#e9dfd2;--ink:#201b19;--muted:#776b60;--wine:#48232b;--wine2:#70414a;--gold:#b18c5c;--line:#d5c8b8;--white:#fbf8f2;--gutter:clamp(20px,7vw,112px)}
+body{background:#f4efe7}
+.announcement{height:29px;background:#281d1c;letter-spacing:.24em;font-size:8px}
+.header{height:88px;background:rgba(244,239,231,.91);border-bottom-color:#48232b22;grid-template-columns:1fr auto 1fr}
+.wordmark{font-size:29px;letter-spacing:.3em}
+.nav{gap:clamp(15px,2.3vw,35px)}
+.nav a,.actions button{font-size:8px;letter-spacing:.17em}
+.hero{min-height:calc(100svh - 117px);padding-top:36px;padding-bottom:42px;grid-template-columns:.82fr 1.18fr;gap:3vw}
+.hero:before{content:"A";right:4%;top:-.16em;color:#48232b07;font-size:clamp(300px,50vw,760px)}
+.hero-copy{padding:35px 0 20px}
+.hero-index{margin-bottom:48px;letter-spacing:.25em}
+.hero h1{font-size:clamp(76px,9.4vw,145px);line-height:.82;letter-spacing:-.075em;margin:30px 0}
+.hero h1 em{color:#8b5b52}
+.hero-copy p{font-size:12px;max-width:330px;line-height:2.1}
+.cta{padding:17px 21px;letter-spacing:.19em}
+.hero-art{height:clamp(520px,61vw,790px);margin-right:calc(var(--gutter)*-1);overflow:hidden}
+.hero-main{inset:0 0 0 8%;background:#cfc0ad}
+.hero-main img{object-position:center 48%;filter:saturate(.72) contrast(1.02)}
+.hero-main:after{inset:19px;border-color:#f8f0e2a0}
+.hero-inset{left:0;bottom:9%;width:27%;height:34%;border-width:9px}
+.hero-caption{right:4%;color:#f5eee3;text-shadow:0 1px 8px #0005;top:12%}
+.hero-seal{right:7%;bottom:8%;width:112px;height:112px;background:#f1e8da;color:#48232b;box-shadow:0 14px 40px #211d1a28}
+.marquee{background:#2b2220;border-color:#2b2220;padding:19px 0}
+.marquee span{color:#e9dfd2;font-size:19px}.marquee b{color:#c4a477}
+.section{padding-top:clamp(88px,10vw,150px);padding-bottom:clamp(88px,10vw,150px)}
+.section-top{margin-bottom:52px}
+.section-top h2{font-size:clamp(50px,6.8vw,96px);letter-spacing:-.06em}
+.category-grid{grid-template-columns:repeat(12,minmax(0,1fr));gap:42px 18px}
+.category-card{grid-column:span 3}
+.category-card:nth-child(1),.category-card:nth-child(5){grid-column:span 4}
+.category-card:nth-child(2),.category-card:nth-child(6){grid-column:span 2}
+.category-card:nth-child(3),.category-card:nth-child(7){grid-column:span 3}
+.category-card:nth-child(4),.category-card:nth-child(8){grid-column:span 3}
+.category-card:nth-child(even){transform:none}
+.category-image{height:clamp(220px,27vw,380px);background:#e4d9cb}
+.category-card:nth-child(2n) .category-image{height:clamp(190px,22vw,310px)}
+.category-card strong{font-size:27px;margin-top:18px}
+.category-card small{font-size:8px;letter-spacing:.19em}
+.story{min-height:700px;padding-top:120px;padding-bottom:120px;background:#392128}
+.story h2{font-size:clamp(64px,8.5vw,124px);letter-spacing:-.07em}
+.story-visual{height:clamp(390px,45vw,600px)}
+.story-visual img{filter:saturate(.66);object-position:center}
+.collection{background:#e9e0d5}
+.collection-tools{border-top:1px solid #cdbfae;border-bottom:1px solid #cdbfae;padding:18px 0}
+.filters{gap:8px}
+.filter{border-radius:0;padding:11px 14px;letter-spacing:.15em}
+.product-grid{grid-template-columns:repeat(12,minmax(0,1fr));gap:48px 18px}
+.product-card{grid-column:span 3}
+.product-card:nth-child(4n+2),.product-card:nth-child(4n+4){transform:translateY(42px)}
+.product-image{height:clamp(245px,31vw,430px);background:#f5f0e8}
+.product-image img{padding:20px;transition:transform 1.1s cubic-bezier(.2,.72,.18,1),filter .8s}
+.product-card:hover .product-image img{transform:scale(1.075) rotate(-1deg);filter:saturate(1.08)}
+.product-meta{padding:15px 1px 0}
+.product-brand{letter-spacing:.2em;font-size:7px}
+.product-meta h3{font-size:23px;line-height:1.1}
+.detail-link{font-size:8px;letter-spacing:.16em}
+.product-bottom{border-top:1px solid #cfc2b4;margin-top:16px;padding-top:12px}
+.price{font-size:12px}
+.add{font-size:8px;letter-spacing:.15em}
+.feature-studio{padding-top:clamp(95px,11vw,160px);padding-bottom:clamp(95px,11vw,160px);background:#d9cbbb}
+.feature-head h2{font-size:clamp(56px,7vw,100px)}
+.feature-grid{grid-template-columns:1.1fr .9fr .9fr;gap:13px}
+.feature-tile{min-height:clamp(390px,43vw,590px)}
+.feature-tile:first-child{min-height:clamp(430px,47vw,640px)}
+.feature-tile img{filter:saturate(.68) contrast(1.03)}
+.feature-tile-copy{left:30px;right:30px;bottom:30px}
+.feature-tile h3{font-size:clamp(32px,3.4vw,48px)}
+.feature-tile p{font-size:11px;line-height:1.9}
+.recent-section{background:#f4efe7}
+.craft{background:#f4efe7}
+.occasion-grid{gap:15px}
+.occasion-card{overflow:hidden}
+.occasion-card img{transition:transform 1s cubic-bezier(.2,.72,.18,1)}
+.occasion-card:hover img{transform:scale(1.06)}
+.campaign{background:#2c2020;color:#f4ece1}
+.campaign h2{font-size:clamp(56px,7vw,100px)}
+.footer{background:#211b1a;color:#eee5da}
+.footer a{color:#eee5da}
+.reveal{opacity:0;transform:translateY(36px);filter:blur(3px);transition:opacity 1s cubic-bezier(.2,.72,.18,1),transform 1s cubic-bezier(.2,.72,.18,1),filter 1s}
+.reveal.in{opacity:1;transform:none;filter:none}
+.category-card.reveal:nth-child(3n+2),.product-card.reveal:nth-child(4n+2){transition-delay:.08s}
+.category-card.reveal:nth-child(3n+3),.product-card.reveal:nth-child(4n+3){transition-delay:.16s}
+.category-card.reveal:nth-child(4n),.product-card.reveal:nth-child(4n){transition-delay:.22s}
+.modal{border:1px solid #c7b59e;box-shadow:0 35px 100px #17100f40}
+.modal-head{letter-spacing:.18em}
+.modal h3{font-size:clamp(32px,4vw,48px)}
+.toast{background:#2c2020}
+.back-top{background:#48232b;border:1px solid #b18c5c}
+.feature-tile:focus-within,.category-card:focus-within{outline:1px solid var(--gold);outline-offset:4px}
+@media(max-width:900px){
+ .header{height:76px;grid-template-columns:1fr auto}.nav{display:none}.actions{gap:12px}
+ .hero{grid-template-columns:.9fr 1.1fr;min-height:680px}
+ .hero-art{height:560px}
+ .category-grid{grid-template-columns:repeat(6,minmax(0,1fr))}
+ .category-card,.category-card:nth-child(n){grid-column:span 3}
+ .category-card:nth-child(3n+2) .category-image{height:230px}
+ .product-grid{grid-template-columns:repeat(6,minmax(0,1fr))}
+ .product-card{grid-column:span 3}
+ .product-card:nth-child(n){transform:none}
+ .feature-grid{grid-template-columns:1fr 1fr}
+ .feature-tile:first-child{grid-column:span 2;min-height:470px}
+}
+@media(max-width:600px){
+ .announcement{font-size:7px;letter-spacing:.12em;padding:0 8px;text-align:center}
+ .header{height:68px;padding:0 18px}.wordmark{font-size:23px}.actions{gap:8px}.actions button{font-size:7px}
+ .hero{display:flex;flex-direction:column;align-items:stretch;padding:38px 20px 0;gap:25px;min-height:0}
+ .hero-copy{padding:10px 0 0}.hero-index{margin-bottom:28px;font-size:8px}
+ .hero h1{font-size:clamp(67px,18vw,100px);margin:23px 0}
+ .hero-copy p{font-size:11px;max-width:290px}
+ .hero-foot{margin-top:34px;font-size:7px}
+ .hero-art{height:480px;margin:0 -20px 0 12px}
+ .hero-main{inset:0 0 0 4%}.hero-inset{width:30%;height:32%;left:0}
+ .hero-seal{width:88px;height:88px;font-size:13px;right:7%}
+ .hero-caption{right:3%;font-size:7px}
+ .marquee{padding:15px 0}.marquee span{font-size:16px}
+ .section{padding:76px 20px}
+ .section-top{display:block;margin-bottom:30px}.section-top h2{font-size:clamp(44px,13vw,66px)}
+ .section-top p{margin-top:18px;font-size:10px}
+ .category-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 12px}
+ .category-card,.category-card:nth-child(n){grid-column:span 1}
+ .category-image,.category-card:nth-child(2n) .category-image{height:clamp(175px,55vw,245px)}
+ .category-card strong{font-size:22px}
+ .story{display:flex;flex-direction:column;align-items:stretch;gap:35px;padding:80px 20px}
+ .story h2{font-size:clamp(57px,16vw,82px)}
+ .story-visual{height:390px}
+ .collection-tools{align-items:flex-start}.filters{width:100%;overflow-x:auto;flex-wrap:nowrap;padding-bottom:8px}
+ .filter{white-space:nowrap}
+ .tools-right{width:100%;justify-content:space-between}.search-field input{width:110px}
+ .product-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:34px 12px}
+ .product-card{grid-column:span 1}
+ .product-image{height:clamp(190px,60vw,290px)}
+ .product-meta h3{font-size:19px}
+ .product-bottom{gap:5px;align-items:center}.add{font-size:7px}
+ .feature-studio{padding:78px 20px}
+ .feature-head{display:block;margin-bottom:28px}.feature-head h2{font-size:clamp(48px,14vw,72px)}
+ .feature-grid{grid-template-columns:1fr;gap:12px}
+ .feature-tile:first-child{grid-column:auto;min-height:420px}
+ .feature-tile{min-height:340px}
+ .feature-tile-copy{left:22px;right:22px;bottom:22px}
+ .recent-section{padding:65px 20px}
+ .recent-row{grid-template-columns:1fr}
+ .campaign{padding-left:20px;padding-right:20px}
+ .footer{padding-left:20px;padding-right:20px}
+ .compare-tray{bottom:10px}
+}
+@media(prefers-reduced-motion:reduce){
+ .reveal{opacity:1;transform:none;filter:none;transition:none}
+ .marquee-track{animation:none}
+ .hero-main img,.product-image img,.feature-tile img,.occasion-card img{transition:none}
+}
+
 </style>
 </head>
 <body>
@@ -482,7 +635,7 @@ body{background-image:radial-gradient(ellipse at 82% 18%,#fff8ef70,transparent 3
 <span class="intro-particle particle-a"></span><span class="intro-particle particle-b"></span><span class="intro-particle particle-c"></span><span class="intro-particle particle-d"></span><span class="intro-particle particle-e"></span><span class="intro-particle particle-f"></span><span class="intro-particle particle-g"></span><span class="intro-particle particle-h"></span>
 <div class="intro-topline"><span>THE HOUSE OF AURELLE <i>✳</i></span><span>FINE JEWELLERY / 2026</span></div>
 <div class="intro-scene"><div class="intro-copy"><span class="intro-eyebrow">A STUDY IN FORM. A FEELING THAT LASTS.</span><h1 class="intro-display"><span>Beauty &</span><em>brilliance.</em></h1><div class="intro-rule"></div><p class="intro-line">AURELLE —<br><em>the art of adornment.</em></p><span class="intro-index">FINE JEWELLERY · CRAFTED WITH INTENTION · 001</span></div>
-<div class="intro-character-wrap"><div class="intro-character-orbit"></div><div class="intro-character-glow"></div><img class="intro-character" src="https://au.brother-and-sisters.com/cdn/shop/files/1_9b3bbd15-7377-4c61-8309-fbbc9179184f_1280x.jpg?v=1767949191" alt="AURELLE fine jewellery campaign" fetchpriority="high"><span class="intro-character-note">CRAFT · CHARACTER · DETAIL</span><span class="intro-coordinate intro-coordinate-a">18° 31' N / 73° 51' E</span><span class="intro-coordinate intro-coordinate-b">A / 001 — 2026</span></div></div>
+<div class="intro-character-wrap"><div class="intro-character-orbit"></div><div class="intro-character-glow"></div><img class="intro-character" src="https://images.unsplash.com/photo-1617038220319-276d3cfab638?auto=format&fit=crop&w=1200&q=85" alt="AURELLE fine jewellery campaign" fetchpriority="high"><span class="intro-character-note">CRAFT · CHARACTER · DETAIL</span><span class="intro-coordinate intro-coordinate-a">18° 31' N / 73° 51' E</span><span class="intro-coordinate intro-coordinate-b">A / 001 — 2026</span></div></div>
 <div class="intro-bottomline"><span>MADE TO BE REMEMBERED</span><span>WELCOME TO THE HOUSE <b>↓</b></span></div><div class="intro-edge-note">AURELLE / THE ART OF ADORNMENT</div></div>
 <div class="progress" id="progress"></div>
 <div class="announcement">Complimentary delivery on every AURELLE order <span>✦</span> A little luxury, thoughtfully chosen</div>
@@ -495,17 +648,17 @@ body{background-image:radial-gradient(ellipse at 82% 18%,#fff8ef70,transparent 3
 <main id="top">
 <section class="hero">
 <div class="hero-copy">
-<div class="hero-index">01 — A HOUSE OF FINE JEWELLERY</div>
-<div class="kicker">For the moments that become part of you</div>
-<h1>Jewellery<br>with a <em>soul.</em></h1>
-<p>Sculptural forms. Luminous details. A considered expression of the things you hold close.</p>
-<a class="cta" href="#collection">Discover the collection <span>↗</span></a>
-<div class="hero-foot">AURELLE / EST. 2026 / MADE TO BE YOURS</div>
+<div class="hero-index">01 — THE AURELLE HOUSE / FINE JEWELLERY</div>
+<div class="kicker">An heirloom feeling, made for now</div>
+<h1>Wear your<br><em>own light.</em></h1>
+<p>Jewellery that holds a little meaning. Sculptural silhouettes, luminous stones and thoughtful details made to become part of your story.</p>
+<a class="cta" href="#collection">Explore the collection <span>↗</span></a>
+<div class="hero-foot">AURELLE / OBJECTS TO TREASURE / EST. 2026</div>
 </div>
 <div class="hero-art">
-<div class="hero-main"><img src="https://au.brother-and-sisters.com/cdn/shop/files/1_9b3bbd15-7377-4c61-8309-fbbc9179184f_1280x.jpg?v=1767949191" alt="Layered gold necklaces in an editorial jewellery campaign" fetchpriority="high"></div>
-<div class="hero-inset"><img src="https://www.reeds.com/media/catalog/product/cache/38c3c1b8e53ef11aa9803a5390245afc/2/0/20613402_1.jpg" alt="Amethyst gemstone ring"></div>
-<div class="hero-caption">Objects of affection · AURELLE collection</div>
+<div class="hero-main"><img src="https://images.unsplash.com/photo-1617038220319-276d3cfab638?auto=format&fit=crop&w=1800&q=90" alt="Sculptural gold and pearl fine jewellery editorial" fetchpriority="high"></div>
+<div class="hero-inset"><img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=700&q=85" alt="Close detail of a fine gemstone ring"></div>
+<div class="hero-caption">A study in light · AURELLE fine jewellery</div>
 <div class="hero-seal">Made<br>to keep<small>✦ AURELLE ✦</small></div>
 </div>
 </section>
@@ -538,7 +691,7 @@ body{background-image:radial-gradient(ellipse at 82% 18%,#fff8ef70,transparent 3
 <article class="product-card" data-type="Gold" data-category="Earrings" data-name="Sol Hoop Earrings"><div class="product-image"><img loading="lazy" src="https://shop.ginzatanaka.co.jp/img/goods/L/65MK6283PO000000.jpg" alt="Gold hoop earrings"><button class="wish" aria-label="Add Sol to wishlist">♡</button></div><div class="product-meta"><div class="product-brand">AURELLE / FINE JEWELLERY</div><h3>Sol Hoop Earrings</h3><button class="detail-link">Discover details ↗</button><div class="product-bottom"><span class="price">₹ 6,750</span><button class="add">Add to bag +</button></div></div></article>
 <article class="product-card" data-type="Pearl" data-category="Necklaces" data-name="Pearl Reverie Necklace"><div class="product-image"><img loading="lazy" src="https://images.unsplash.com/photo-1617038220319-276d3cfab638?auto=format&fit=crop&w=900&q=85" alt="Pearl necklace"><span class="product-tag">Timeless</span><button class="wish" aria-label="Add Pearl Reverie to wishlist">♡</button></div><div class="product-meta"><div class="product-brand">AURELLE / FINE JEWELLERY</div><h3>Pearl Reverie Necklace</h3><button class="detail-link">Discover details ↗</button><div class="product-bottom"><span class="price">₹ 5,200</span><button class="add">Add to bag +</button></div></div></article>
 <article class="product-card" data-type="Silver" data-category="Bracelets" data-name="Luna Silver Cuff"><div class="product-image"><img loading="lazy" src="https://www.charmingstore.co.za/cdn/shop/files/Edit1_404b7908-fb44-4760-b1c6-e130854950fd.jpg?v=1758798575" alt="Silver chain bracelet"><button class="wish" aria-label="Add Luna to wishlist">♡</button></div><div class="product-meta"><div class="product-brand">AURELLE / FINE JEWELLERY</div><h3>Luna Silver Cuff</h3><button class="detail-link">Discover details ↗</button><div class="product-bottom"><span class="price">₹ 3,450</span><button class="add">Add to bag +</button></div></div></article>
-<article class="product-card" data-type="Gemstone" data-category="Rings" data-name="Amethyst Bloom Ring"><div class="product-image"><img loading="lazy" src="https://www.reeds.com/media/catalog/product/cache/38c3c1b8e53ef11aa9803a5390245afc/2/0/20613402_1.jpg" alt="Amethyst gemstone ring"><span class="product-tag">Editor’s pick</span><button class="wish" aria-label="Add Amethyst Bloom to wishlist">♡</button></div><div class="product-meta"><div class="product-brand">AURELLE / FINE JEWELLERY</div><h3>Amethyst Bloom Ring</h3><button class="detail-link">Discover details ↗</button><div class="product-bottom"><span class="price">₹ 12,800</span><button class="add">Add to bag +</button></div></div></article>
+<article class="product-card" data-type="Gemstone" data-category="Rings" data-name="Amethyst Bloom Ring"><div class="product-image"><img loading="lazy" src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=800&q=85" alt="Amethyst gemstone ring"><span class="product-tag">Editor’s pick</span><button class="wish" aria-label="Add Amethyst Bloom to wishlist">♡</button></div><div class="product-meta"><div class="product-brand">AURELLE / FINE JEWELLERY</div><h3>Amethyst Bloom Ring</h3><button class="detail-link">Discover details ↗</button><div class="product-bottom"><span class="price">₹ 12,800</span><button class="add">Add to bag +</button></div></div></article>
 <article class="product-card" data-type="Bridal" data-category="Bridal" data-name="Meher Polki Choker"><div class="product-image"><img loading="lazy" src="https://tyaani.com/cdn/shop/products/JDN80022MODEL_438d0593-f443-4947-bb8d-3bb246b9c7ea.jpg?v=1745916167&width=1500" alt="Gold polki choker with emerald bead drops"><span class="product-tag">Bridal edit</span><button class="wish" aria-label="Add Meher to wishlist">♡</button></div><div class="product-meta"><div class="product-brand">AURELLE / FINE JEWELLERY</div><h3>Meher Polki Choker</h3><button class="detail-link">Discover details ↗</button><div class="product-bottom"><span class="price">₹ 68,000</span><button class="add">Add to bag +</button></div></div></article>
 <article class="product-card" data-type="Diamond" data-category="Earrings" data-name="Aurora Diamond Drops"><div class="product-image"><img loading="lazy" src="https://images.unsplash.com/photo-1758995115682-1452a1a9e35b?auto=format&fit=crop&w=900&q=85" alt="Diamond drop earrings"><button class="wish" aria-label="Add Aurora to wishlist">♡</button></div><div class="product-meta"><div class="product-brand">AURELLE / FINE JEWELLERY</div><h3>Aurora Diamond Drops</h3><button class="detail-link">Discover details ↗</button><div class="product-bottom"><span class="price">₹ 9,900</span><button class="add">Add to bag +</button></div></div></article>
 <article class="product-card" data-type="Gold" data-category="Bracelets" data-name="Daisy Gold Bangle"><div class="product-image"><img loading="lazy" src="https://i.etsystatic.com/10204022/c/2678/2678/160/56/il/5527db/4318949917/il_600x600.4318949917_iyyv.jpg" alt="Gold bangle bracelet"><button class="wish" aria-label="Add Daisy to wishlist">♡</button></div><div class="product-meta"><div class="product-brand">AURELLE / FINE JEWELLERY</div><h3>Daisy Gold Bangle</h3><button class="detail-link">Discover details ↗</button><div class="product-bottom"><span class="price">₹ 18,600</span><button class="add">Add to bag +</button></div></div></article>
