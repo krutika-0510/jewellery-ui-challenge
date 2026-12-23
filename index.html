@@ -1413,6 +1413,134 @@ body.cinema-scrolled header{background:rgba(248,244,237,.97);box-shadow:0 10px 3
  .category-card,.product-card,.occasion-card{transition:none}
 }
 
+
+/* AURELLE — final development pass: editorial hierarchy, heirloom details */
+:root{
+ --ink:#29201d;--plum:#54232c;--violet:#7b303b;--lilac:#c9ad91;
+ --pale:#f2ece3;--white:#fbf8f2;--gold:#ad8750;--muted:#786d63;--line:#d9cbbb;
+ --serif:'Bodoni Moda',Georgia,serif;--sans:'Manrope',Arial,sans-serif;
+ --shadow:0 24px 65px rgba(52,35,28,.11);
+}
+html{scroll-behavior:smooth;scroll-padding-top:92px}
+body{background:#f4eee6;color:var(--ink);font-family:var(--sans)}
+main{overflow:clip}
+.promo{min-height:30px;display:flex;align-items:center;justify-content:center}
+header{min-height:76px}
+.logo{font-size:25px;letter-spacing:.28em}
+.logo small{font-size:8px;letter-spacing:.32em}
+.nav{gap:clamp(18px,2.3vw,34px)}
+.nav a{font-size:10px;letter-spacing:.12em;text-transform:uppercase}
+.hero{min-height:min(740px,calc(100svh - 100px));padding-top:clamp(42px,6vw,84px);padding-bottom:clamp(44px,6vw,80px);align-items:center}
+.hero-copy{max-width:590px}
+.hero-copy .eyebrow{font-size:10px}
+.hero h1{font-size:clamp(64px,8vw,116px);line-height:.88;max-width:650px}
+.hero-copy p{font-size:14px;line-height:2;max-width:430px}
+.hero-visual{height:clamp(430px,48vw,620px);max-width:780px}
+.hero-photo{inset:2% 7% 2% 13%;overflow:hidden}
+.hero-photo img{object-fit:cover;object-position:center 42%;width:100%;height:100%}
+.signature-stage{opacity:.92;transform:scale(.94);transform-origin:center}
+.hero-stamp{width:106px;height:106px;font-size:8px;line-height:1.65;letter-spacing:.14em;display:grid;place-content:center;text-align:center}
+.glass-note{padding:15px 18px;backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
+.glass-note small{font-size:8px;letter-spacing:.18em;text-transform:uppercase}
+.glass-note strong{font:500 17px var(--serif)}
+.trust-row{max-width:1300px;margin:0 auto 22px;padding:18px 24px;display:flex;justify-content:space-around;gap:18px;flex-wrap:wrap}
+.trust-row span{font-size:9px;letter-spacing:.12em;text-transform:uppercase}
+.heirloom-marquee{overflow:hidden;border-top:1px solid #d9cbbb;border-bottom:1px solid #d9cbbb;padding:15px 0;background:#eee5d9}
+.heirloom-marquee-track{width:max-content;display:flex;align-items:center;gap:34px;animation:heirloomTravel 34s linear infinite}
+.heirloom-marquee span{font-size:9px;letter-spacing:.24em;color:#66554a;white-space:nowrap}
+.heirloom-marquee i{font-style:normal;color:#a77b45;font-size:15px}
+@keyframes heirloomTravel{to{transform:translateX(-50%)}}
+.section{padding-top:clamp(68px,8vw,112px);padding-bottom:clamp(68px,8vw,112px)}
+.section-head{margin-bottom:34px;align-items:end}
+.section-head .eyebrow{font-size:9px;letter-spacing:.22em}
+.section-head h2{font-size:clamp(43px,5.4vw,76px);line-height:.98}
+.section-head p{max-width:330px;font-size:12px;line-height:1.9}
+.category-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:28px 18px}
+.category-card{position:relative;text-align:left}
+.category-card .cat-img{height:clamp(170px,19vw,250px);margin-bottom:17px;background:#e7ddd1}
+.category-card .cat-img img{width:100%;height:100%;object-fit:cover}
+.category-card strong{display:block;font-size:22px;line-height:1.15}
+.category-card small{display:block;margin-top:6px}
+.category-card:after{content:"↗";position:absolute;right:2px;bottom:17px;color:#9a744a;font-size:15px;opacity:0;transform:translate(-5px,5px);transition:.35s}
+.category-card:hover:after{opacity:1;transform:translate(0,0)}
+.aurelle-story{min-height:430px;display:flex;flex-direction:column;justify-content:center}
+.aurelle-story .eyebrow{font-size:9px;letter-spacing:.22em}
+.aurelle-story h2{font-size:clamp(48px,6.5vw,88px);max-width:850px}
+.aurelle-story p{font-size:13px;line-height:2;max-width:590px}
+.story-signature{margin-top:35px;font-size:9px;letter-spacing:.25em}
+.product-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:38px 22px}
+.product-card{min-width:0}
+.product-image{height:clamp(220px,26vw,350px);position:relative;overflow:hidden;background:#e9e0d5}
+.product-image img{width:100%;height:100%;object-fit:contain;padding:14px;mix-blend-mode:multiply}
+.product-tag{font-size:8px;padding:8px 10px;top:12px;left:12px}
+.product-meta{padding:17px 2px 20px}
+.product-meta .brand{font-size:8px;margin-bottom:8px}
+.product-meta h3{font-size:clamp(19px,1.7vw,24px);line-height:1.15;min-height:2.3em}
+.product-bottom{margin-top:12px}
+.price{font-size:13px}
+.add{font-size:8px;padding:10px 12px}
+.filter-row{gap:14px;margin-bottom:24px}
+.filters{gap:7px;flex-wrap:wrap}
+.filter{font-size:9px;padding:9px 13px}
+.search-box,.sort-box{font-size:9px}
+.craft-section{padding:clamp(80px,10vw,140px) 0}
+.craft-inner{max-width:1320px}
+.craft-heading h2{font-size:clamp(50px,6.5vw,86px)}
+.craft-heading>p,.craft-points p{font-size:12px;line-height:1.9}
+.craft-points article{padding:24px 0}
+.craft-points strong{font:500 22px var(--serif)}
+.occasion-grid{gap:18px}
+.occasion-card{min-height:420px;overflow:hidden}
+.occasion-card img{width:100%;height:100%;object-fit:cover;transition:transform 1.1s cubic-bezier(.19,1,.22,1)}
+.occasion-card:hover img{transform:scale(1.055)}
+.occasion-card span{font-size:8px;letter-spacing:.18em}
+.occasion-card strong{font:500 clamp(26px,2.5vw,36px) var(--serif)}
+.editorial-banner{padding-top:30px}
+.banner-inner{min-height:420px}
+.banner-copy h2{font-size:clamp(48px,6vw,78px)}
+.banner-image img{width:100%;height:100%;object-fit:cover}
+.footer{padding-top:80px}
+.footer-logo{font:500 38px var(--serif);letter-spacing:.2em}
+.footer-col strong{font-size:9px;letter-spacing:.2em;text-transform:uppercase}
+.footer-col a,.footer p{font-size:11px;line-height:1.9}
+.footer-bottom{font-size:8px;letter-spacing:.13em}
+.cinema-reveal{will-change:transform,opacity}
+.product-card,.category-card,.occasion-card,.text-link,.button-primary{transition-timing-function:cubic-bezier(.19,1,.22,1)}
+@media(max-width:980px){
+ .hero{min-height:0}
+ .category-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:20px 12px}
+ .product-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 16px}
+ .product-image{height:clamp(190px,28vw,270px)}
+ .occasion-card{min-height:340px}
+}
+@media(max-width:650px){
+ header{min-height:64px}
+ .logo{font-size:21px}
+ .hero{padding:35px 20px 42px;min-height:0}
+ .hero-copy p{font-size:12px}
+ .hero-visual{height:360px}
+ .trust-row{margin:0 14px 18px;padding:14px 8px;gap:12px}
+ .trust-row span{font-size:7px}
+ .heirloom-marquee{padding:12px 0}
+ .heirloom-marquee span{font-size:8px}
+ .section{padding:54px 20px}
+ .section-head{align-items:flex-start;gap:14px}
+ .section-head h2{font-size:clamp(40px,11vw,52px)}
+ .category-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 12px}
+ .category-card .cat-img{height:clamp(150px,44vw,210px)}
+ .category-card strong{font-size:19px}
+ .product-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 12px}
+ .product-image{height:clamp(170px,52vw,235px)}
+ .product-meta h3{font-size:18px;min-height:0}
+ .product-bottom{gap:10px}
+ .add{font-size:8px}
+ .occasion-card{min-height:310px}
+ .heirloom-marquee-track{animation-duration:28s}
+}
+@media(prefers-reduced-motion:reduce){
+ .heirloom-marquee-track{animation:none;transform:none}
+}
+
 </style></head>
 <body><div id="scrollProgress"></div><div id="ambientGlow"></div><div id="toast" role="status" aria-live="polite"></div><button id="backTop" aria-label="Back to top">↑</button><div class="ambient"></div><div class="flower one rose" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><b></b><span class="leaf"></span><span class="leaf"></span></div>
 <div class="flower two aqua" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><b></b><span class="leaf"></span><span class="leaf"></span></div>
@@ -1422,8 +1550,11 @@ body.cinema-scrolled header{background:rgba(248,244,237,.97);box-shadow:0 10px 3
 <div class="promo">A LITTLE EXTRA MAGIC <span>✦</span> Complimentary delivery on orders over ₹5,000</div>
 <header><a class="logo" href="#home">AURELLE<small>THE WORLD OF JEWELLERY</small></a><nav class="nav" id="nav"><a href="#categories">Shop by category</a><a href="#brands">The AURELLE story</a><a href="#collection">Collections</a><a href="#edit">The AURELLE edit</a></nav><div class="header-actions"><button id="searchOpen" aria-label="Search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.6"/><path d="m16 16 4.2 4.2"/></svg></button><button id="wishTop" aria-label="Wishlist"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.4 8.8c0 5-8.4 10.1-8.4 10.1S3.6 13.8 3.6 8.8a4.2 4.2 0 0 1 7.2-2.9l.2.3.2-.3a4.2 4.2 0 0 1 7.2 2.9Z"/></svg></button><button id="accountOpen" aria-label="AURELLE profile"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.4"/><path d="M5.2 20c.5-3.5 3.1-5.4 6.8-5.4s6.3 1.9 6.8 5.4"/></svg></button><button class="bag" id="bagOpen" aria-label="Shopping bag"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8.5h14l1 12H4l1-12Z"/><path d="M9 9V6a3 3 0 0 1 6 0v3"/></svg><b id="bagCount">0</b></button></div><button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button></header>
 <main id="home">
-<section class="hero"><div class="hero-copy reveal"><div class="eyebrow">A curated world of adornment</div><h1>Every piece<br>has a <em>little magic.</em></h1><p>Discover pieces made to celebrate every side of you — from everyday little luxuries to heirloom-worthy treasures.</p><a class="button-primary" href="#collection">Explore the collection <span>↗</span></a><button class="style-finder-trigger" id="styleFinderOpen" type="button">Find jewellery that feels like you <span>✦</span></button></div><div class="hero-visual reveal delay1"><div class="signature-stage" aria-hidden="true"><div class="stage-halo"></div><div class="stage-pedestal"></div><div class="floating-jewel jewel-ring"><img src="https://www.mkt-jcpenney.com/prod/mkt/images/engagement-rings-solitaire-rings-ae4c7da6-cff0-4e78-a6b2-2f325f8be5aa.jpeg" alt=""></div><div class="floating-jewel jewel-earring"><img src="https://shop.ginzatanaka.co.jp/img/goods/L/65MK6283PO000000.jpg" alt=""></div><span class="stage-orb orb-one"></span><span class="stage-orb orb-two"></span></div><div class="hero-photo"><img fetchpriority="high" decoding="async" src="https://au.brother-and-sisters.com/cdn/shop/files/1_9b3bbd15-7377-4c61-8309-fbbc9179184f_1280x.jpg?v=1767949191" alt="Layered gold necklaces styled for a luxury jewellery campaign"></div><div class="glass-note note-top"><small>Curated with love</small><strong>Jewels for every you</strong></div><div class="glass-note note-bottom"><small>Discover the details</small><strong>Made to be treasured ✦</strong></div><div class="hero-stamp">FINE JEWELLERY<br>✦<br>EST. 2026</div></div></section>
+<section class="hero"><div class="hero-copy reveal"><div class="eyebrow">A modern heirloom, made personal</div><h1>Every piece<br>has a <em>little magic.</em></h1><p>Discover modern heirlooms and everyday signatures, selected to make every moment feel distinctly yours.</p><a class="button-primary" href="#collection">Explore the collection <span>↗</span></a><button class="style-finder-trigger" id="styleFinderOpen" type="button">Find jewellery that feels like you <span>✦</span></button></div><div class="hero-visual reveal delay1"><div class="signature-stage" aria-hidden="true"><div class="stage-halo"></div><div class="stage-pedestal"></div><div class="floating-jewel jewel-ring"><img src="https://www.mkt-jcpenney.com/prod/mkt/images/engagement-rings-solitaire-rings-ae4c7da6-cff0-4e78-a6b2-2f325f8be5aa.jpeg" alt=""></div><div class="floating-jewel jewel-earring"><img src="https://shop.ginzatanaka.co.jp/img/goods/L/65MK6283PO000000.jpg" alt=""></div><span class="stage-orb orb-one"></span><span class="stage-orb orb-two"></span></div><div class="hero-photo"><img fetchpriority="high" decoding="async" src="https://au.brother-and-sisters.com/cdn/shop/files/1_9b3bbd15-7377-4c61-8309-fbbc9179184f_1280x.jpg?v=1767949191" alt="Layered gold necklaces styled for a luxury jewellery campaign"></div><div class="glass-note note-top"><small>Curated with love</small><strong>Jewels for every you</strong></div><div class="glass-note note-bottom"><small>Discover the details</small><strong>Made to be treasured ✦</strong></div><div class="hero-stamp">FINE JEWELLERY<br>✦<br>EST. 2026</div></div></section>
 <div class="trust-row"><span><b>✧</b> Fine craftsmanship</span><span><b>✧</b> The AURELLE signature</span><span><b>✧</b> Every style, every story</span><span><b>✧</b> A little luxury, always</span></div>
+<div class="heirloom-marquee" aria-label="AURELLE: jewellery for the moments that become memories">
+ <div class="heirloom-marquee-track"><span>JEWELLERY WITH A POINT OF VIEW</span><i>✦</i><span>MADE TO BE KEPT</span><i>✦</i><span>YOUR STORY, IN EVERY DETAIL</span><i>✦</i><span>JEWELLERY WITH A POINT OF VIEW</span><i>✦</i><span>MADE TO BE KEPT</span><i>✦</i><span>YOUR STORY, IN EVERY DETAIL</span><i>✦</i></div>
+</div>
 <section class="section reveal" id="categories"><div class="section-head"><div><div class="eyebrow">Find your favourite</div><h2>Explore by <em>jewellery type.</em></h2></div><p>From timeless classics to modern statements, find the piece that feels like you.</p></div><div class="category-grid">
 <div class="category-card active" data-category="All"><div class="cat-img"><img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=900&q=85" alt="Jewellery collection"></div><strong>All jewels</strong><small>Explore everything</small></div>
 <div class="category-card" data-category="Necklaces"><div class="cat-img"><img src="https://au.brother-and-sisters.com/cdn/shop/files/1_9b3bbd15-7377-4c61-8309-fbbc9179184f_1280x.jpg?v=1767949191" alt="Layered gold chain necklaces"></div><strong>Necklaces</strong><small>Chains & pendants</small></div>
@@ -1440,7 +1571,7 @@ body.cinema-scrolled header{background:rgba(248,244,237,.97);box-shadow:0 10px 3
 <div class="category-card" data-category="Brooches"><div class="cat-img"><img style="object-fit:contain;background:#fff" src="https://cdn02.plentymarkets.com/803v7nzns6xn/item/images/12943/full/Brosche-Suesswasser-Perle-585-Gold.jpg" alt="Gold pearl brooch"></div><strong>Brooches</strong><small>Finishing touches</small></div>
 <div class="category-card" data-category="Hair jewellery"><div class="cat-img"><img style="object-fit:contain;background:#fff" src="https://petiteleoniebijoux.com/cdn/shop/files/IMG-20241113_143216_1024x1024%402x.jpg?v=1731505246" alt="Pearl hair pin"></div><strong>Hair jewellery</strong><small>Adorn every detail</small></div></div></section>
 <section class="section brands reveal" id="brands"><div class="aurelle-story"><div class="story-flower" aria-hidden="true">✿</div><div class="eyebrow">A world that carries your name</div><h2>Not made to fit in.<br><em>Made to feel like you.</em></h2><p>AURELLE is our own house of adornment — a considered collection for every version of you. Quiet mornings, bold beginnings, celebrations, and all the beautiful in-between. Find the piece that feels like it was always yours.</p><a class="text-link" href="#collection">Discover the AURELLE collection <span>↗</span></a><div class="story-signature">AURELLE <span>✦</span> YOURS, ALWAYS</div></div></section>
-<section class="section products reveal" id="collection"><div class="section-head"><div><div class="eyebrow">The AURELLE edit</div><h2>Pieces to <em>fall for.</em></h2></div><p>Thoughtfully selected styles across metals, stones and occasions.</p></div>
+<section class="section products reveal" id="collection"><div class="section-head"><div><div class="eyebrow">The AURELLE edit</div><h2>Pieces to <em>fall for.</em></h2></div><p>A considered collection of fine details, luminous stones and enduring silhouettes.</p></div>
 <div class="filter-row"><div class="filters"><button class="filter active" data-filter="All">All pieces</button><button class="filter" data-filter="Gold">Gold</button><button class="filter" data-filter="Diamond">Diamond</button><button class="filter" data-filter="Silver">Silver</button><button class="filter" data-filter="Pearl">Pearl</button><button class="filter" data-filter="Gemstone">Gemstone</button><button class="filter" data-filter="Bridal">Bridal</button></div><label class="search-box">⌕ <input id="productSearch" type="search" placeholder="Find your next favourite..." aria-label="Search jewellery"></label><label class="sort-box">Sort <select id="productSort" aria-label="Sort products"><option value="featured">Featured</option><option value="price-low">Price: low to high</option><option value="price-high">Price: high to low</option><option value="name">Name: A–Z</option></select></label></div>
 <div class="product-grid" id="productGrid">
 <article class="product-card" data-type="Gold" data-category="Necklaces" data-name="Celeste Layered Necklace"><div class="product-image"><img loading="lazy" src="https://au.brother-and-sisters.com/cdn/shop/files/1_9b3bbd15-7377-4c61-8309-fbbc9179184f_1280x.jpg?v=1767949191" alt="Layered gold chain necklace"><span class="product-tag">Bestseller</span><button class="wish" aria-label="Add Celeste to wishlist">♡</button></div><div class="product-meta"><div class="brand">AURELLE · FINE JEWELLERY</div><h3>Celeste Layered Necklace</h3><div class="product-bottom"><span class="price">₹ 8,900</span><button class="add">Add to bag +</button></div></div></article>
@@ -1465,9 +1596,9 @@ body.cinema-scrolled header{background:rgba(248,244,237,.97);box-shadow:0 10px 3
 
 <section class="craft-section" id="craft"><div class="craft-inner"><div class="craft-heading"><div class="eyebrow">The details make the difference</div><h2>Made with meaning.<br><em>Worn your way.</em></h2><p>Jewellery is more than an ornament. It can hold a memory, mark a beginning, or remind you of the person you are becoming.</p></div><div class="craft-points"><article><span>01</span><div><strong>Thoughtful details</strong><p>Considered shapes, colour and finishes for pieces that feel personal.</p></div></article><article><span>02</span><div><strong>For every chapter</strong><p>From everyday rituals to the moments you will remember forever.</p></div></article><article><span>03</span><div><strong>Your own signature</strong><p>Discover combinations that express your taste, not someone else's rules.</p></div></article></div></div></section>
 <section class="section occasion-section reveal" id="occasions"><div class="section-head"><div><div class="eyebrow">Jewellery for every chapter</div><h2>Made for your <em>moments.</em></h2></div><p>From the everyday to the once-in-a-lifetime. Find a piece for every version of you.</p></div><div class="occasion-grid"><a class="occasion-card" href="#collection"><img loading="lazy" src="https://cdn.shopify.com/s/files/1/0761/1215/files/Antique_Design_22ct_Gold_Necklace_and_Earrings_Set_with_Cubic_Zirconia_400x400.jpg?v=1756555260" alt="Gold bridal necklace and earrings set"><span>01 / THE CELEBRATION EDIT</span><strong>Wedding & bridal</strong><i>Discover the edit ↗</i></a><a class="occasion-card" href="#collection"><img loading="lazy" src="https://shop.ginzatanaka.co.jp/img/goods/L/65MK6283PO000000.jpg" alt="Gold hoop earrings for everyday wear"><span>02 / EVERYDAY ELEGANCE</span><strong>Little daily luxuries</strong><i>Discover the edit ↗</i></a><a class="occasion-card" href="#collection"><img loading="lazy" src="https://www.mkt-jcpenney.com/prod/mkt/images/engagement-rings-solitaire-rings-ae4c7da6-cff0-4e78-a6b2-2f325f8be5aa.jpeg" alt="Solitaire diamond ring"><span>03 / FOREVER PIECES</span><strong>Gifts & milestones</strong><i>Discover the edit ↗</i></a></div></section>
-<section class="editorial-banner reveal" id="edit"><div class="banner-inner"><div class="banner-copy"><div class="eyebrow">A little something special</div><h2>The lavender<br>garden edit.</h2><p>Gemstones, delicate florals and pieces that bring a little colour to every day.</p><a href="#collection">DISCOVER THE EDIT ↗</a></div><div class="banner-image"><img loading="lazy" src="https://i.etsystatic.com/18172628/r/il/685db7/7576773688/il_fullxfull.7576773688_oa5n.jpg" alt="Amethyst pendant necklace on a soft neutral display"></div></div></section>
+<section class="editorial-banner reveal" id="edit"><div class="banner-inner"><div class="banner-copy"><div class="eyebrow">A little something special</div><h2>The art of<br>being <em>unforgettable.</em></h2><p>A considered edit of coloured stones, sculptural gold and pieces with a story of their own.</p><a href="#collection">DISCOVER THE EDIT ↗</a></div><div class="banner-image"><img loading="lazy" src="https://i.etsystatic.com/18172628/r/il/685db7/7576773688/il_fullxfull.7576773688_oa5n.jpg" alt="Amethyst pendant necklace on a soft neutral display"></div></div></section>
 </main>
-<footer class="footer"><div class="footer-top"><div><a href="#home" class="footer-logo">AURELLE</a><p>An independent house of jewellery, created for your many moods, meaningful moments and unmistakable sense of self.</p></div><div class="footer-col"><strong>Explore</strong><a href="#categories">Jewellery types</a><a href="#collection">The collection</a><a href="#brands">Our philosophy</a></div><div class="footer-col"><strong>Discover</strong><a href="#edit">The lavender edit</a><a href="#occasions">Occasion edits</a><a href="#edit">The lavender garden edit</a></div><div class="footer-col"><strong>The AURELLE note</strong><a href="#home">Our story</a><a href="mailto:hello@aurelle.example">Get in touch</a><a href="#home">Back to top ↑</a></div></div><div class="footer-bottom"><span>© 2026 AURELLE — CONCEPT EXPERIENCE</span><span>Designed with a little magic ✦</span><span>Privacy · Terms</span></div></footer>
+<footer class="footer"><div class="footer-top"><div><a href="#home" class="footer-logo">AURELLE</a><p>An independent house of jewellery, created for your many moods, meaningful moments and unmistakable sense of self.</p></div><div class="footer-col"><strong>Explore</strong><a href="#categories">Jewellery types</a><a href="#collection">The collection</a><a href="#brands">Our philosophy</a></div><div class="footer-col"><strong>Discover</strong><a href="#edit">The gemstone edit</a><a href="#occasions">Occasion edits</a><a href="#edit">The gemstone edit</a></div><div class="footer-col"><strong>The AURELLE note</strong><a href="#home">Our story</a><a href="mailto:hello@aurelle.example">Get in touch</a><a href="#home">Back to top ↑</a></div></div><div class="footer-bottom"><span>© 2026 AURELLE — CONCEPT EXPERIENCE</span><span>Designed with a little magic ✦</span><span>Privacy · Terms</span></div></footer>
 <div class="overlay" id="styleFinderModal" role="dialog" aria-modal="true" aria-labelledby="styleFinderTitle"><div class="modal style-modal"><div class="modal-top"><span class="eyebrow">Your personal jewellery edit</span><button class="close" data-close="styleFinderModal" aria-label="Close style finder">×</button></div><h3 id="styleFinderTitle">What feels most like you?</h3><p>There is no right answer. Choose the mood you love and we’ll curate a little edit to get you started.</p><div class="style-choices"><button type="button" data-style="Silver"><span>✧</span><strong>Quietly elegant</strong><small>Clean lines, everyday favourites</small></button><button type="button" data-style="Diamond"><span>✦</span><strong>A little sparkle</strong><small>Light-catching, timeless details</small></button><button type="button" data-style="Bridal"><span>❀</span><strong>Make an entrance</strong><small>Statement pieces for big moments</small></button><button type="button" data-style="Gemstone"><span>✿</span><strong>Colour me expressive</strong><small>Gemstones with personality</small></button></div><button class="button-primary" id="showMyEdit" type="button" disabled>Show my edit <span>↗</span></button><p class="style-note" id="styleNote">Your style, your rules. Change your mind whenever you like.</p></div></div><div class="overlay" id="searchModal"><div class="modal"><div class="modal-top"><span class="eyebrow">Find something beautiful</span><button class="close" data-close="searchModal">×</button></div><h3>What are you looking for?</h3><p>Search by jewellery type, material or collection.</p><input id="modalSearch" type="search" placeholder="Try “diamond ring” or “pearl”"><button class="button-primary" id="searchGo">Search the collection <span>↗</span></button></div></div>
 <div class="overlay" id="bagModal"><div class="modal bag-modal"><div class="modal-top"><span class="eyebrow">Your little treasure box</span><button class="close" data-close="bagModal" aria-label="Close bag">×</button></div><h3>Your bag <span class="bag-modal-count" id="bagModalCount">0</span></h3><p id="bagMessage">Your bag is waiting for something lovely.</p><div class="bag-items" id="bagItems"></div><div class="bag-summary" id="bagSummary" hidden><div><span>Subtotal</span><strong id="bagSubtotal">₹ 0</strong></div><small>Shipping and taxes are calculated at checkout.</small></div><div class="bag-actions"><button class="button-secondary" data-close="bagModal">Continue exploring</button><button class="button-primary" id="checkoutOpen" type="button">Continue to checkout <span>↗</span></button></div><p class="bag-demo-note">Concept preview · No payment is taken and no order is placed.</p></div></div>
 
