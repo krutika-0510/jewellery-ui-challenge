@@ -1276,6 +1276,113 @@ body{font-size:14px}
  .occasion-card{height:320px}
  .occasion-card:first-child{grid-column:auto}
 }
+
+/* AURELLE — final layout correction: restore intentional editorial composition */
+.intro-screen#cinemaIntro{display:flex;justify-content:space-between;gap:24px;padding:24px clamp(24px,5vw,76px) 20px}
+.intro-topline,.intro-bottomline{position:relative;z-index:8;flex:0 0 auto}
+.intro-stage{position:relative;inset:auto;width:min(1280px,100%);height:auto;min-height:0;flex:1;display:grid;grid-template-columns:minmax(0,.88fr) minmax(0,1.12fr);align-items:center;gap:clamp(24px,5vw,76px);margin:0 auto}
+.intro-copy{position:relative;inset:auto;left:auto;top:auto;transform:none;width:100%;max-width:520px;padding:0;z-index:5}
+.intro-display{font-size:clamp(54px,7.2vw,104px);line-height:.91;letter-spacing:-.075em;margin:20px 0 24px}
+.intro-line{font-size:clamp(17px,1.65vw,22px);line-height:1.35}
+.intro-art{position:relative;inset:auto;width:100%;height:min(64vh,610px);min-height:360px;display:block;perspective:none}
+.intro-art-backdrop{display:block;inset:3% 0 0 9%}
+.intro-art-image{inset:6% 7% 6% 15%;box-shadow:0 24px 70px #0006}
+.intro-art-image img{object-position:center 45%}
+.intro-art-reflection{inset:6% 7% 6% 15%}
+.intro-art-orbit{inset:0 0 0 5%}
+.intro-art-stamp{display:flex}
+.intro-art-index,.intro-art-caption{display:block}
+.intro-copy .intro-enter{margin-top:26px}
+.hero{display:grid;grid-template-columns:minmax(0,.86fr) minmax(0,1.14fr);align-items:center;gap:clamp(28px,5vw,76px);min-height:min(760px,calc(100svh - 104px));padding:clamp(54px,7vw,96px) var(--gutter);background:#eee8df;color:#211916}
+.hero:before{display:block}
+.hero-copy{position:relative;z-index:2;max-width:480px;padding:0;color:#211916}
+.hero-index{color:#8b745b}
+.hero-copy .kicker{color:#9d7a50}
+.hero-copy .kicker:before{background:#9d7a50}
+.hero h1{font-size:clamp(54px,6.1vw,88px);line-height:.96;letter-spacing:-.065em;color:#211916;margin:20px 0 22px}
+.hero h1 em{color:#98784f}
+.hero-copy p{font-size:12px;line-height:1.9;color:#665a50;max-width:360px}
+.hero .cta{background:#2a1c20;border-color:#2a1c20;color:#f4ece2}
+.hero .cta:hover{background:transparent;color:#2a1c20}
+.hero-foot{color:#81766b}
+.hero-art{position:relative;inset:auto;width:100%;height:clamp(390px,43vw,570px);max-height:68vh;z-index:1;margin:0;overflow:visible}
+.hero-main{position:absolute;inset:0 7% 0 8%;overflow:hidden;background:#ded3c7}
+.hero-main img{width:100%;height:100%;object-fit:cover;object-position:center 45%;filter:saturate(.78) contrast(1.02);transform:none}
+.hero-main:after{inset:14px;border:1px solid #f7f0e7a0;background:transparent}
+.hero-inset{display:block;left:0;bottom:7%;width:26%;height:32%;border:6px solid #eee8df}
+.hero-seal{display:flex;width:78px;height:78px;font-size:12px}
+.hero-caption{top:8%;right:0;bottom:auto;color:#766d64}
+.section-top{max-width:1280px;margin-left:auto;margin-right:auto}
+.category-grid,.product-grid,.feature-grid,.occasion-grid,.runway-gallery{max-width:1440px;margin-left:auto;margin-right:auto}
+.category-image{height:clamp(170px,19vw,270px)}
+.category-card strong{font-size:clamp(17px,1.7vw,22px)}
+.product-card:nth-child(4n+2),.product-card:nth-child(4n+4){transform:none}
+.product-grid{gap:38px 20px}
+.product-image{height:clamp(210px,23vw,320px)}
+.product-meta h3{font-size:clamp(16px,1.35vw,19px)}
+.story{min-height:0;padding-top:clamp(76px,9vw,120px);padding-bottom:clamp(76px,9vw,120px)}
+.story h2{font-size:clamp(52px,6.5vw,92px)}
+.story-visual{height:clamp(340px,43vw,560px)}
+.film-copy h2{font-size:clamp(58px,7.5vw,108px)}
+.runway-heading h2{font-size:clamp(48px,6.5vw,88px)}
+.campaign-inner{min-height:0}
+.campaign-image{min-height:560px}
+@media(max-width:900px){
+ .intro-stage{grid-template-columns:.9fr 1.1fr;gap:24px}
+ .intro-art{height:52vh;min-height:320px}
+ .intro-display{font-size:clamp(48px,7.8vw,76px)}
+ .hero{grid-template-columns:.9fr 1.1fr;gap:24px;min-height:640px}
+ .hero-art{height:clamp(360px,48vw,480px)}
+ .hero h1{font-size:clamp(48px,6vw,68px)}
+ .hero-inset,.hero-seal{display:none}
+ .product-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media(max-width:760px){
+ .intro-screen#cinemaIntro{padding:18px 22px 16px;gap:12px}
+ .intro-stage{grid-template-columns:.95fr 1.05fr;gap:12px}
+ .intro-copy{max-width:none}
+ .intro-display{font-size:clamp(42px,8vw,62px);margin:14px 0}
+ .intro-eyebrow{font-size:6px;margin-bottom:12px}
+ .intro-line{font-size:14px}
+ .intro-art{height:42vh;min-height:260px}
+ .intro-art-image{inset:7% 3% 7% 10%}
+ .intro-art-stamp{display:none}
+ .intro-art-caption,.intro-art-index{font-size:6px}
+ .intro-enter{font-size:7px;margin-top:14px!important;padding:10px 12px}
+ .hero{grid-template-columns:1fr;min-height:0;padding:48px var(--gutter) 52px;gap:24px}
+ .hero-copy{max-width:560px}
+ .hero h1{font-size:clamp(48px,9vw,68px)}
+ .hero-art{height:clamp(320px,75vw,480px);max-height:none}
+ .hero-main{inset:0 5% 0 7%}
+ .hero-caption{right:0;top:5%}
+ .product-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:30px 12px}
+ .product-image{height:clamp(190px,58vw,290px)}
+ .product-card:nth-child(n){transform:none}
+ .category-image{height:clamp(150px,44vw,220px)}
+ .story{grid-template-columns:1fr;gap:30px}
+ .story-visual{height:clamp(280px,72vw,420px)}
+ .campaign-inner{grid-template-columns:1fr}
+ .campaign-image{min-height:0;height:58vw}
+}
+@media(max-width:480px){
+ .intro-screen#cinemaIntro{padding:16px 18px 14px}
+ .intro-stage{grid-template-columns:1fr;align-content:center;gap:14px}
+ .intro-copy{max-width:340px}
+ .intro-display{font-size:clamp(46px,12vw,62px)}
+ .intro-art{height:27vh;min-height:150px;max-height:210px}
+ .intro-art-image{inset:0 8% 0 12%}
+ .intro-art-reflection{inset:0 8% 0 12%}
+ .intro-art-orbit,.intro-art-index,.intro-art-caption{display:none}
+ .intro-bottomline span:last-child{display:none}
+ .hero-art{height:clamp(280px,86vw,390px)}
+ .hero-caption{display:none}
+ .hero h1{font-size:clamp(46px,12vw,60px)}
+ .hero-copy p{font-size:11px}
+}
+@media(prefers-reduced-motion:reduce){
+ .intro-art-image img,.hero-main img{animation:none!important;transition:none!important}
+}
+
 </style>
 </head>
 <body>
