@@ -1933,6 +1933,8 @@ a,button{-webkit-tap-highlight-color:transparent}
  .marquee-track{animation:none}
 }
 
+.film-image video{width:100%;height:100%;display:block;object-fit:cover;object-position:center;}
+@media(prefers-reduced-motion:reduce){.film-image video{display:none}}
 </style>
 </head>
 <body>
@@ -2001,7 +2003,7 @@ a,button{-webkit-tap-highlight-color:transparent}
 </section>
 <section class="film-chapter" id="film" aria-label="AURELLE visual story">
   <div class="film-sticky">
-    <div class="film-image"><img src="https://cdn.shopify.com/s/files/1/0259/9437/files/ORELIASHOOT_12761.webp?v=1729768320" alt="Modern everyday fashion jewellery styling" loading="lazy"></div>
+    <div class="film-image"><video autoplay muted loop playsinline preload="metadata" poster="./assets/aurelle-everyday-style.jpg" aria-label="AURELLE pendant necklace styling video"><source src="./assets/aurelle-film.mp4" type="video/mp4"></video></div>
     <div class="film-vignette"></div>
     <div class="film-topline"><span>CHAPTER 02 / THE AURELLE HOUSE</span><span>FORM FOLLOWS FEELING</span></div>
     <div class="film-copy"><span class="film-kicker">THE AURELLE STYLE NOTE</span><h2>A little detail.<br><em>A whole mood.</em></h2><p>Easy layers, playful shapes and understated shine. Jewellery that moves with your day and makes every outfit feel more you.</p><a href="#collection">Shop the everyday edit <b>↗</b></a></div>
