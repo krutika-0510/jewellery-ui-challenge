@@ -1307,7 +1307,66 @@ body{font-size:14px}
  .intro-art-image img,.hero-main img{animation:none!important;transition:none!important}
  .reveal{opacity:1;transform:none;filter:none}
  .motion-scene{opacity:1;transform:none;filter:none;clip-path:none}
-}</style>
+}
+/* AURELLE MOTION 02 — choreographed, restrained, responsive */
+html.aurelle-motion-ready{scroll-behavior:smooth;scroll-padding-top:86px}
+.aurelle-motion-ready .intro-screen#cinemaIntro{will-change:clip-path,opacity}
+.aurelle-motion-ready .intro-screen#cinemaIntro .intro-topline,
+.aurelle-motion-ready .intro-screen#cinemaIntro .intro-bottomline{animation:auIntroMeta .9s .12s both cubic-bezier(.2,.7,.2,1)}
+.aurelle-motion-ready .intro-screen#cinemaIntro .intro-copy>*{opacity:0;animation:auIntroText .9s both cubic-bezier(.2,.7,.2,1)}
+.aurelle-motion-ready .intro-screen#cinemaIntro .intro-eyebrow{animation-delay:.25s}
+.aurelle-motion-ready .intro-screen#cinemaIntro .intro-display{animation-delay:.42s}
+.aurelle-motion-ready .intro-screen#cinemaIntro .intro-rule{animation-delay:.58s}
+.aurelle-motion-ready .intro-screen#cinemaIntro .intro-line{animation-delay:.68s}
+.aurelle-motion-ready .intro-screen#cinemaIntro .intro-index{animation-delay:.82s}
+.aurelle-motion-ready .intro-screen#cinemaIntro .intro-enter{animation:auIntroButton .9s .98s both cubic-bezier(.2,.7,.2,1)}
+.aurelle-motion-ready .intro-screen#cinemaIntro .intro-art{animation:auIntroArt 1.5s .28s both cubic-bezier(.16,1,.3,1)}
+.aurelle-motion-ready .intro-screen#cinemaIntro .intro-art-image img{transform:scale(1.13);animation:auIntroImage 2.2s .25s both cubic-bezier(.16,1,.3,1)}
+.aurelle-motion-ready .intro-screen#cinemaIntro .intro-art-orbit{animation:auOrbit 24s linear infinite}
+.aurelle-motion-ready .intro-screen#cinemaIntro.is-leaving{clip-path:inset(0 0 100% 0);opacity:0;pointer-events:none}
+.aurelle-motion-ready .motion-scene{opacity:0;transform:translate3d(0,34px,0);filter:blur(3px);transition:opacity .8s ease,transform 1s cubic-bezier(.2,.72,.2,1),filter .8s ease;transition-delay:calc(var(--scene-order,0)*75ms);will-change:opacity,transform}
+.aurelle-motion-ready .motion-scene.is-visible{opacity:1;transform:none;filter:none}
+.aurelle-motion-ready .hero .hero-copy>*{opacity:0;transform:translate3d(0,20px,0);filter:blur(3px);transition:opacity .8s ease,transform .95s cubic-bezier(.2,.72,.2,1),filter .8s}
+.aurelle-motion-ready .hero.hero-awake .hero-copy>*{opacity:1;transform:none;filter:none}
+.aurelle-motion-ready .hero.hero-awake .hero-copy>*:nth-child(1){transition-delay:.08s}
+.aurelle-motion-ready .hero.hero-awake .hero-copy>*:nth-child(2){transition-delay:.18s}
+.aurelle-motion-ready .hero.hero-awake .hero-copy>*:nth-child(3){transition-delay:.3s}
+.aurelle-motion-ready .hero.hero-awake .hero-copy>*:nth-child(4){transition-delay:.42s}
+.aurelle-motion-ready .hero.hero-awake .hero-copy>*:nth-child(5){transition-delay:.54s}
+.aurelle-motion-ready .hero-main{overflow:hidden}
+.aurelle-motion-ready .hero-main img{transform:scale(1.12) translate3d(0,var(--hero-drift,0),0);transition:transform 1.7s cubic-bezier(.16,1,.3,1);will-change:transform}
+.aurelle-motion-ready .hero.hero-awake .hero-main img{transform:scale(1.035) translate3d(0,var(--hero-drift,0),0)}
+.aurelle-motion-ready .film-image img{transform:scale(var(--film-scale,1.08)) translate3d(0,var(--film-y,0),0);will-change:transform}
+.aurelle-motion-ready .story-visual img,.aurelle-motion-ready .campaign-image img,.aurelle-motion-ready .runway-gallery figure img,.aurelle-motion-ready .intro-art-image img{transform:scale(1.045) translate3d(0,var(--image-drift,0),0);will-change:transform}
+.aurelle-motion-ready .product-card{transition:opacity .7s ease,transform .85s cubic-bezier(.2,.72,.2,1),filter .7s}
+.aurelle-motion-ready .product-card .product-image img{transition:transform 1s cubic-bezier(.2,.72,.2,1),filter .8s}
+.aurelle-motion-ready .product-card:hover .product-image img,.aurelle-motion-ready .category-card:hover .category-image img{transform:scale(1.055)}
+.aurelle-motion-ready .category-card,.aurelle-motion-ready .feature-tile,.aurelle-motion-ready .occasion-card{transition:transform .7s cubic-bezier(.2,.72,.2,1),filter .7s}
+.aurelle-motion-ready .category-card:hover,.aurelle-motion-ready .feature-tile:hover,.aurelle-motion-ready .occasion-card:hover{transform:translate3d(0,-5px,0)}
+.aurelle-motion-ready .runway-gallery figure figcaption{opacity:0;transform:translateY(12px);transition:opacity .65s .18s,transform .75s .18s cubic-bezier(.2,.72,.2,1)}
+.aurelle-motion-ready .runway-gallery figure.is-visible figcaption{opacity:1;transform:none}
+.aurelle-motion-ready .motion-control{transition:color .3s ease,background-color .3s ease,border-color .3s ease,transform .3s ease,opacity .3s ease}
+.aurelle-motion-ready .motion-control:hover{transform:translateY(-2px)}
+.aurelle-motion-ready .marquee-track{animation-duration:48s}
+.aurelle-motion-ready .header{transition:height .45s cubic-bezier(.2,.72,.2,1),background-color .4s,box-shadow .4s}
+.aurelle-motion-ready .progress{transition:width .12s linear}
+@keyframes auIntroMeta{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@keyframes auIntroText{from{opacity:0;transform:translateY(24px);filter:blur(5px)}to{opacity:1;transform:none;filter:blur(0)}}
+@keyframes auIntroButton{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:none}}
+@keyframes auIntroArt{from{opacity:0;transform:translate3d(0,28px,0) scale(.97);filter:blur(5px)}to{opacity:1;transform:none;filter:none}}
+@keyframes auIntroImage{from{transform:scale(1.13)}to{transform:scale(1.025)}}
+@keyframes auOrbit{to{transform:rotate(360deg)}}
+@media(max-width:760px){
+ .aurelle-motion-ready .motion-scene{transform:translate3d(0,22px,0);filter:blur(2px)}
+ .aurelle-motion-ready .intro-screen#cinemaIntro .intro-art{animation-duration:1.1s}
+ .aurelle-motion-ready .hero-main img{transform:scale(1.06)}
+}
+@media(prefers-reduced-motion:reduce){
+ .aurelle-motion-ready *, .aurelle-motion-ready *:before,.aurelle-motion-ready *:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+ .aurelle-motion-ready .motion-scene,.aurelle-motion-ready .hero .hero-copy>*{opacity:1!important;transform:none!important;filter:none!important}
+ .aurelle-motion-ready .hero-main img,.aurelle-motion-ready .film-image img,.aurelle-motion-ready .story-visual img,.aurelle-motion-ready .campaign-image img,.aurelle-motion-ready .runway-gallery figure img{transform:none!important}
+}
+</style>
 </head>
 <body>
 
@@ -1489,8 +1548,6 @@ $$('.nav a').forEach(a=>a.addEventListener('click',()=>{$('#nav').classList.remo
 let ticking=false;function onScroll(){if(ticking)return;ticking=true;requestAnimationFrame(()=>{const max=document.documentElement.scrollHeight-innerHeight;$('#progress').style.width=(max?scrollY/max*100:0)+'%';$('#header').classList.toggle('scrolled',scrollY>40);$('#backTop').classList.toggle('show',scrollY>500);ticking=false})}addEventListener('scroll',onScroll,{passive:true});onScroll();
 $('#backTop').addEventListener('click',()=>scrollTo({top:0,behavior:'smooth'}));
 $$('img').forEach(img=>img.addEventListener('error',()=>{img.style.opacity='0';img.parentElement.style.background='#ded3c6';img.parentElement.classList.add('image-unavailable')}));
-if('IntersectionObserver'in window&&!matchMedia('(prefers-reduced-motion: reduce)').matches){const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');observer.unobserve(e.target)}}),{threshold:.12});$$('.section-top,.category-card,.story-copy,.story-visual,.product-card,.craft-item,.occasion-card,.campaign-copy,.campaign-image').forEach(el=>{el.classList.add('reveal');observer.observe(el)})}
-
 const cinemaIntro=$('#cinemaIntro');
 if(cinemaIntro){
   document.body.classList.add('cinema-active');
@@ -1500,7 +1557,7 @@ if(cinemaIntro){
     document.body.classList.remove('cinema-active');
     setTimeout(()=>cinemaIntro.remove(),1300);
   };
-  setTimeout(dismissCinema,9000);
+  setTimeout(dismissCinema,6200);
   document.querySelector("#introEnter")?.addEventListener("click",dismissCinema);
   addEventListener('keydown',e=>{
     if((e.key==='Escape'||e.key==='Enter')&&cinemaIntro.isConnected)dismissCinema();
@@ -1581,39 +1638,64 @@ if(featureObserver)$(".feature-tile,.recent-item").forEach(el=>featureObserver.o
 renderCompare();renderRecent();
 
 
-/* AURELLE — one motion director; commerce logic above remains untouched */
+/* AURELLE — unified cinematic motion direction */
 (function(){
- const root=document.documentElement;
- const reduce=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
- if(reduce)return;
+ const root=document.documentElement,reduce=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+ const intro=document.querySelector("#cinemaIntro"),hero=document.querySelector(".hero"),enter=document.querySelector("#introEnter");
+ if(reduce){hero?.classList.add("hero-awake");return}
  root.classList.add("aurelle-motion-ready");
- const intro=document.querySelector("#cinemaIntro");
- const hero=document.querySelector(".hero");
- const enter=document.querySelector("#introEnter");
- enter?.addEventListener("click",()=>{window.setTimeout(()=>hero?.classList.add("hero-awake"),intro?.isConnected?250:0)},{once:true});
- if(intro&&hero){
-  const introWatch=new MutationObserver(()=>{if(!intro.isConnected){hero.classList.add("hero-awake");introWatch.disconnect()}});
-  introWatch.observe(intro.parentNode,{childList:true});
+ let introDone=!intro;
+ const awaken=()=>{if(introDone)return;introDone=true;window.setTimeout(()=>hero?.classList.add("hero-awake"),260)};
+ if(intro){
+  intro.classList.add("intro-playing");
+  const watch=new MutationObserver(()=>{if(!intro.isConnected){awaken();watch.disconnect()}});
+  watch.observe(intro.parentNode,{childList:true});
+  enter?.addEventListener("click",()=>{intro.classList.add("intro-user-enter");},{once:true});
  }else hero?.classList.add("hero-awake");
- const selector=".section-top,.category-card,.story-copy,.story-visual,.film-copy,.runway-heading,.runway-gallery figure,.feature-head,.feature-tile,.craft-inner,.occasion-card,.campaign-copy,.campaign-image,.footer-top";
- const revealObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add("is-visible");revealObserver.unobserve(entry.target)}}),{threshold:.13,rootMargin:"0px 0px -6% 0px"});
- document.querySelectorAll(selector).forEach((el,i)=>{el.classList.add("motion-scene");el.dataset.motionOrder=String(i%4);revealObserver.observe(el)});
+ const sceneSelector=".announcement,.header,.marquee,.section-top,.category-card,.story-copy,.story-visual,.film-copy,.runway-heading,.runway-gallery figure,.feature-head,.feature-tile,.craft-inner,.craft-item,.occasion-card,.campaign-copy,.campaign-image,.footer-top";
+ const reveal=new IntersectionObserver(entries=>entries.forEach(entry=>{
+  if(entry.isIntersecting){entry.target.classList.add("is-visible");reveal.unobserve(entry.target)}
+ }),{threshold:.12,rootMargin:"0px 0px -7% 0px"});
+ document.querySelectorAll(sceneSelector).forEach((el,i)=>{
+  el.classList.add("motion-scene");
+  el.style.setProperty("--scene-order",String(i%5));
+  reveal.observe(el);
+ });
  const grid=document.querySelector("#productGrid");
- const observeProducts=()=>grid?.querySelectorAll(".product-card:not([data-motion-bound])").forEach((card,i)=>{card.dataset.motionBound="1";card.classList.add("motion-scene");card.dataset.motionOrder=String(i%4);revealObserver.observe(card)});
- observeProducts();
- if(grid)new MutationObserver(observeProducts).observe(grid,{childList:true});
- const film=document.querySelector("#film"),filmImage=document.querySelector(".film-image img"),heroImage=document.querySelector(".hero-main img");
- const parallax=[...document.querySelectorAll(".story-visual,.campaign-image,.runway-gallery figure")];
- let ticking=false;
- const clamp=(v,min,max)=>Math.max(min,Math.min(max,v));
- const paint=()=>{
-  if(hero&&heroImage){const r=hero.getBoundingClientRect(),p=clamp((innerHeight-r.top)/(innerHeight+r.height),0,1);heroImage.style.transform="scale("+(1.12-p*.085)+") translate3d(0,"+(p*1.1)+"%,0)"}
-  if(film&&filmImage){const r=film.getBoundingClientRect(),travel=Math.max(1,film.offsetHeight-innerHeight),p=clamp(-r.top/travel,0,1);film.style.setProperty("--film-progress",p.toFixed(3));filmImage.style.setProperty("--film-scale",(1.1+p*.19).toFixed(3));filmImage.style.setProperty("--film-y",(-p*3.5).toFixed(2)+"%")}
-  parallax.forEach((el,i)=>{const r=el.getBoundingClientRect();if(r.bottom<0||r.top>innerHeight)return;const p=(innerHeight-r.top)/(innerHeight+r.height);el.querySelector("img")?.style.setProperty("--image-drift",((p-.5)*(i%2?7:-7)).toFixed(2)+"%")});
-  ticking=false;
+ const bindProducts=()=>{
+  grid?.querySelectorAll(".product-card:not([data-motion-bound])").forEach((card,i)=>{
+   card.dataset.motionBound="1";card.classList.add("motion-scene","product-scene");
+   card.style.setProperty("--scene-order",String(i%4));reveal.observe(card);
+  });
  };
- const requestPaint=()=>{if(!ticking){ticking=true;requestAnimationFrame(paint)}};
+ bindProducts();
+ if(grid)new MutationObserver(bindProducts).observe(grid,{childList:true});
+ const film=document.querySelector("#film"),filmImage=document.querySelector(".film-image img");
+ const heroImage=document.querySelector(".hero-main img");
+ const parallax=[...document.querySelectorAll(".story-visual,.campaign-image,.runway-gallery figure,.intro-art-image")];
+ const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));let queued=false;
+ const paint=()=>{
+  if(hero&&heroImage&&hero.classList.contains("hero-awake")){
+   const r=hero.getBoundingClientRect(),p=clamp((innerHeight-r.top)/(innerHeight+r.height),0,1);
+   heroImage.style.setProperty("--hero-drift",(p*1.5).toFixed(2)+"%");
+  }
+  if(film&&filmImage){
+   const r=film.getBoundingClientRect(),span=Math.max(1,film.offsetHeight-innerHeight),p=clamp(-r.top/span,0,1);
+   filmImage.style.setProperty("--film-scale",(1.08+p*.16).toFixed(3));
+   filmImage.style.setProperty("--film-y",(-p*4).toFixed(2)+"%");
+   film.style.setProperty("--film-progress",p.toFixed(3));
+  }
+  parallax.forEach((el,i)=>{
+   const r=el.getBoundingClientRect();if(r.bottom<0||r.top>innerHeight)return;
+   const p=clamp((innerHeight-r.top)/(innerHeight+r.height),0,1);
+   el.style.setProperty("--image-drift",((p-.5)*(i%2?4:-4)).toFixed(2)+"%");
+  });
+  queued=false;
+ };
+ const requestPaint=()=>{if(!queued){queued=true;requestAnimationFrame(paint)}};
  addEventListener("scroll",requestPaint,{passive:true});addEventListener("resize",requestPaint,{passive:true});paint();
+ document.querySelectorAll(".nav a,.cta,.text-link,.intro-enter,.filter,.add,.wish,.compare-trigger").forEach(el=>el.classList.add("motion-control"));
+ document.querySelectorAll(".product-image,.category-image,.feature-tile,.occasion-card").forEach(el=>el.classList.add("motion-surface"));
 })();
 </script>
 </body></html>
