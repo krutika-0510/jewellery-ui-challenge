@@ -2299,7 +2299,7 @@ body{font-size:var(--type-body);line-height:1.65}
 </section>
 <section class="film-chapter" id="film" aria-label="AURELLE visual story">
   <div class="film-sticky">
-    <div class="film-image"><video autoplay muted loop playsinline preload="metadata" poster="./assets/aurelle-everyday-style.jpg" aria-label="AURELLE pendant necklace styling video"><source src="./assets/aurelle-film.mp4" type="video/mp4"></video></div>
+    <div class="film-image"><img src="./assets/aurelle-everyday-style.jpg" alt="AURELLE jewellery styling, supplied visual" loading="lazy"></div>
     <div class="film-vignette"></div>
     <div class="film-topline"><span>CHAPTER 02 / THE AURELLE HOUSE</span><span>FORM FOLLOWS FEELING</span></div>
     <div class="film-copy"><span class="film-kicker">THE AURELLE STYLE NOTE</span><h2>A little detail.<br><em>A whole mood.</em></h2><p>Easy layers, playful shapes and understated shine. Jewellery that moves with your day and makes every outfit feel more you.</p><a href="#collection">Shop the everyday edit <b>↗</b></a></div>
@@ -2560,4 +2560,20 @@ renderCompare();renderRecent();
  document.querySelectorAll(".product-image,.category-image,.feature-tile,.occasion-card").forEach(el=>el.classList.add("motion-surface"));
 })();
 </script>
+
+<script>
+/* Keep remote catalogue photography from leaving empty frames when a host blocks hotlinking. */
+(function(){
+  const localFallbacks=['./assets/aurelle-necklace.jpg','./assets/aurelle-everyday-style.jpg'];
+  let fallbackIndex=0;
+  document.querySelectorAll('main img, .intro-screen img').forEach(function(img){
+    img.addEventListener('error',function(){
+      if(img.dataset.localFallback==='used') return;
+      img.dataset.localFallback='used';
+      img.src=localFallbacks[fallbackIndex++ % localFallbacks.length];
+    },{once:true});
+  });
+})();
+</script>
+
 </body></html>
