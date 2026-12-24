@@ -2844,6 +2844,18 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{ou
 }
 </style>
 
+
+<style id="aurelle-client-film-integration">
+/* Use the supplied AURELLE film in the editorial chapter */
+#film .film-image{position:absolute;inset:0;overflow:hidden}
+#film .film-video{display:block;width:100%;height:100%;object-fit:cover;object-position:center}
+#film .film-vignette{pointer-events:none}
+@media(prefers-reduced-motion:reduce){
+  #film .film-video{visibility:hidden}
+  #film .film-image{background:url("./assets/aurelle-everyday-style.jpg") center/cover no-repeat}
+}
+</style>
+
 </head>
 <body>
 
@@ -2911,7 +2923,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{ou
 </section>
 <section class="film-chapter" id="film" aria-label="AURELLE visual story">
   <div class="film-sticky">
-    <div class="film-image"><img src="./assets/aurelle-everyday-style.jpg" alt="AURELLE jewellery styling, supplied visual" loading="lazy"></div>
+    <div class="film-image"><video class="film-video" autoplay muted loop playsinline preload="metadata" poster="./assets/aurelle-everyday-style.jpg" aria-label="AURELLE jewellery visual film"><source src="./assets/aurelle-film.mp4" type="video/mp4">Your browser does not support the video element.</video></div>
     <div class="film-vignette"></div>
     <div class="film-topline"><span>CHAPTER 02 / THE AURELLE HOUSE</span><span>FORM FOLLOWS FEELING</span></div>
     <div class="film-copy"><span class="film-kicker">THE AURELLE STYLE NOTE</span><h2>A little detail.<br><em>A whole mood.</em></h2><p>Easy layers, playful shapes and understated shine. Jewellery that moves with your day and makes every outfit feel more you.</p><a href="#collection">Shop the everyday edit <b>↗</b></a></div>
