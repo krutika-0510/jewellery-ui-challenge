@@ -1641,7 +1641,7 @@ img{max-width:100%}
 <script>
 const $=s=>document.querySelector(s),$$=s=>Array.from(document.querySelectorAll(s));
 const cards=$$('.product-card'),filters=$$('.filter'),categoryCards=$$('.category-card'),search=$('#productSearch'),bag=new Map();
-let activeFilter='Gold',activeDetail=null,selectedStyle='';
+let activeFilter='Everyday',activeDetail=null,selectedStyle='';
 const money=n=>'₹ '+n.toLocaleString('en-IN');
 function toast(message){const el=$('#toast');el.textContent=message;el.classList.add('show');clearTimeout(window.toastTimer);window.toastTimer=setTimeout(()=>el.classList.remove('show'),2200)}
 function openModal(id){$('#'+id).classList.add('open');document.body.classList.add('lock')}
