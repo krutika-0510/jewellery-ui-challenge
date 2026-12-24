@@ -2473,6 +2473,81 @@ body{font-size:15px;line-height:1.65;letter-spacing:0}
  .intro-screen#cinemaIntro,.intro-screen#cinemaIntro *{animation:none!important;transition:none!important}
 }
 
+
+/* AURELLE layout refinement — balanced editorial grids */
+:root{--gutter:clamp(22px,5.2vw,88px)}
+main{width:100%;overflow:clip}
+.section,.collection,.craft{width:100%}
+.section-top{align-items:flex-end;max-width:1500px;margin-left:auto;margin-right:auto}
+.category-grid,.product-grid{width:100%;max-width:1500px;margin-inline:auto;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));column-gap:clamp(14px,2vw,28px);row-gap:clamp(28px,3.2vw,48px);align-items:start}
+.category-card,.product-card{min-width:0;width:100%;max-width:none}
+.category-card:nth-child(even),.category-card:nth-child(even):hover{transform:translateY(22px)}
+.category-image{height:clamp(210px,24vw,340px);aspect-ratio:4/5}
+.product-image{height:auto;aspect-ratio:4/5;min-height:0}
+.product-image img{width:100%;height:100%;object-fit:contain}
+.product-meta{min-width:0}
+.product-meta h3{font-size:clamp(17px,1.45vw,22px);line-height:1.2;min-height:2.4em}
+.story{grid-template-columns:minmax(0,1.08fr) minmax(300px,.92fr);gap:clamp(36px,7vw,110px)}
+.story-visual{min-width:0;height:clamp(340px,40vw,520px)}
+.occasion-grid{grid-template-columns:1.12fr .94fr .94fr;gap:clamp(12px,1.5vw,22px)}
+.occasion-card{min-width:0;height:clamp(330px,38vw,520px)}
+.campaign-inner{grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr)}
+.campaign-copy{min-width:0}
+.campaign-image{min-width:0;min-height:500px}
+.feature-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;align-items:stretch}
+.feature-tile{min-width:0;min-height:260px}
+.runway-gallery{display:grid;grid-template-columns:1.2fr .8fr .8fr;gap:16px;align-items:stretch}
+.runway-gallery figure{min-width:0;min-height:300px;overflow:hidden}
+.runway-gallery img{width:100%;height:100%;object-fit:cover}
+.recent-row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.recent-item{min-width:0;display:grid;grid-template-columns:76px minmax(0,1fr);align-items:center;gap:12px}
+.recent-item img{width:76px;height:82px;object-fit:cover}
+.footer-top{grid-template-columns:1.45fr repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,44px)}
+.compare-table{width:100%;border-collapse:collapse;table-layout:fixed}
+.compare-table th,.compare-table td{padding:12px 10px;border-bottom:1px solid var(--line);text-align:left;overflow-wrap:anywhere}
+.compare-table th:first-child,.compare-table td:first-child{width:18%}
+@media(max-width:1050px){
+ .category-grid,.product-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .feature-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .runway-gallery{grid-template-columns:1fr 1fr}
+ .runway-gallery .runway-wide{grid-column:1/-1}
+ .recent-row{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:760px){
+ :root{--gutter:20px}
+ .category-grid,.product-grid{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:12px;row-gap:30px}
+ .category-card:nth-child(even),.category-card:nth-child(even):hover{transform:none}
+ .category-image{height:auto;aspect-ratio:4/5}
+ .product-image{height:auto;aspect-ratio:4/5}
+ .product-image img{padding:8px}
+ .product-meta h3{font-size:18px;min-height:0}
+ .story{grid-template-columns:1fr;gap:30px}
+ .story-visual{height:clamp(280px,78vw,390px)}
+ .occasion-grid{grid-template-columns:1fr 1fr;gap:12px}
+ .occasion-card:first-child{grid-column:1/-1;height:clamp(300px,75vw,430px)}
+ .occasion-card:not(:first-child){height:clamp(250px,65vw,340px)}
+ .campaign-inner{grid-template-columns:1fr}
+ .campaign-image{min-height:0;height:clamp(300px,82vw,430px)}
+ .feature-grid{grid-template-columns:1fr 1fr;gap:12px}
+ .runway-gallery{grid-template-columns:1fr 1fr;gap:10px}
+ .runway-gallery figure{min-height:220px}
+ .recent-row{grid-template-columns:1fr 1fr;gap:12px}
+ .recent-item{grid-template-columns:60px minmax(0,1fr);gap:9px}
+ .recent-item img{width:60px;height:66px}
+ .footer-top{grid-template-columns:1fr 1fr;gap:28px 20px}
+ .footer-intro{grid-column:1/-1}
+}
+@media(max-width:390px){
+ .category-grid,.product-grid{column-gap:9px}
+ .product-meta h3{font-size:16px}
+ .product-bottom{align-items:flex-start;flex-direction:column}
+ .feature-grid{grid-template-columns:1fr}
+ .recent-row{grid-template-columns:1fr}
+}
+@media(prefers-reduced-motion:reduce){
+ .category-card,.product-card,.category-image img,.product-image img{transition:none!important;animation:none!important}
+}
+
 </style>
 </head>
 <body>
