@@ -2330,6 +2330,33 @@ img{display:block;max-width:100%;height:100%;object-fit:cover;object-position:ce
  .product-meta h3{font-size:15px}
 }
 
+
+/* Fast, polished opening — 3 second automatic reveal */
+.intro-screen#cinemaIntro{transition:opacity .68s ease,clip-path .68s cubic-bezier(.65,0,.25,1),visibility .68s ease}
+.intro-screen#cinemaIntro.is-leaving{opacity:0;visibility:hidden;clip-path:inset(0 0 100% 0);pointer-events:none}
+.intro-screen#cinemaIntro.is-leaving .intro-stage,
+.intro-screen#cinemaIntro.is-leaving .intro-topline,
+.intro-screen#cinemaIntro.is-leaving .intro-bottomline{opacity:0;transform:translateY(-12px);transition:opacity .35s ease,transform .45s ease}
+.intro-screen#cinemaIntro .intro-display span,
+.intro-screen#cinemaIntro .intro-display em,
+.intro-screen#cinemaIntro .intro-eyebrow,
+.intro-screen#cinemaIntro .intro-line,
+.intro-screen#cinemaIntro .intro-index,
+.intro-screen#cinemaIntro .intro-art{animation-duration:.65s!important;animation-delay:.08s!important}
+.intro-screen#cinemaIntro .intro-art-image img{width:100%;height:100%;object-fit:cover;object-position:center}
+.intro-screen#cinemaIntro .intro-enter{animation-delay:.3s}
+body.cinema-active{overflow:hidden}
+@media(max-width:700px){
+ .intro-screen#cinemaIntro{padding:22px 20px 18px}
+ .intro-stage{gap:14px}
+ .intro-display{font-size:clamp(50px,13vw,74px)}
+ .intro-art{max-height:42vh}
+ .intro-topline,.intro-bottomline{font-size:8px;letter-spacing:.12em}
+}
+@media(prefers-reduced-motion:reduce){
+ .intro-screen#cinemaIntro,.intro-screen#cinemaIntro *{animation:none!important;transition:none!important}
+}
+
 </style>
 </head>
 <body>
@@ -2516,9 +2543,9 @@ if(cinemaIntro){
     if(cinemaIntro.classList.contains('is-leaving'))return;
     cinemaIntro.classList.add('is-leaving');
     document.body.classList.remove('cinema-active');
-    setTimeout(()=>cinemaIntro.remove(),1300);
+    setTimeout(()=>cinemaIntro.remove(),720);
   };
-  setTimeout(dismissCinema,6200);
+  setTimeout(dismissCinema,3000);
   document.querySelector("#introEnter")?.addEventListener("click",dismissCinema);
   addEventListener('keydown',e=>{
     if((e.key==='Escape'||e.key==='Enter')&&cinemaIntro.isConnected)dismissCinema();
