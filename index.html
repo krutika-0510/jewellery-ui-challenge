@@ -1609,6 +1609,54 @@ section,.section,.collection,.editorial-runway,.feature-studio,.craft,.story,.ca
  .category-card,.product-card,.product-image img{transition:none!important}
 }
 
+
+/* AURELLE — reduce visual image footprint across the full page */
+.hero{grid-template-columns:minmax(0,.92fr) minmax(0,1fr);gap:clamp(24px,3vw,42px);align-items:center}
+.hero-art{height:clamp(250px,29vw,360px)!important;max-height:360px!important;width:100%;max-width:560px;justify-self:end}
+.hero-main img{object-fit:contain!important;background:#eee8df}
+.hero-inset{width:clamp(82px,10vw,120px)!important;height:clamp(100px,12vw,145px)!important}
+.hero-seal{width:48px;height:48px;font-size:7px}
+.intro-art{width:min(64%,340px)!important;height:min(68%,350px)!important}
+.intro-art-image{overflow:hidden}
+.intro-art-image img{width:100%;height:100%;object-fit:contain!important}
+.category-grid{grid-template-columns:repeat(5,minmax(0,1fr))!important;gap:18px 12px}
+.category-image{aspect-ratio:1/1.08!important;max-height:230px}
+.category-image img{object-fit:contain!important;padding:12px;background:#eee8df}
+.product-grid{grid-template-columns:repeat(5,minmax(0,1fr))!important;gap:22px 12px}
+.product-image{aspect-ratio:1/1.08!important;max-height:250px}
+.product-image img{padding:16px!important}
+.story{grid-template-columns:1fr .82fr;gap:clamp(24px,4vw,56px)}
+.story-visual{height:clamp(220px,25vw,310px)!important;max-height:310px}
+.story-visual img,.campaign-image img,.runway-gallery img,.occasion-card img,.feature-tile img{object-fit:contain!important;background:#eee8df}
+.runway-gallery{grid-template-rows:minmax(190px,23vw) minmax(140px,17vw)!important;max-height:500px}
+.occasion-card{height:clamp(200px,22vw,280px)!important}
+.campaign-image{height:clamp(230px,27vw,330px)!important;max-height:330px}
+.feature-tile{min-height:220px!important;max-height:280px}
+@media(max-width:900px){
+ .category-grid{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+ .product-grid{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+ .hero-art{height:clamp(230px,34vw,300px)!important}
+ .story-visual{height:260px!important}
+}
+@media(max-width:760px){
+ .category-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+ .product-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+ .category-image{max-height:210px}
+ .product-image{max-height:230px}
+ .hero-art{height:clamp(210px,62vw,280px)!important}
+ .story{grid-template-columns:1fr}
+ .story-visual{height:clamp(190px,58vw,260px)!important}
+ .runway-gallery{grid-template-rows:190px 135px!important}
+ .occasion-card{height:210px!important}
+ .campaign-image{height:230px!important}
+}
+@media(max-width:480px){
+ .hero-art{height:220px!important}
+ .intro-art{width:min(76%,280px)!important;height:150px!important}
+ .category-image{max-height:190px}
+ .product-image{max-height:205px}
+ .runway-gallery{grid-template-rows:165px 115px!important}
+}
 </style>
 </head>
 <body>
