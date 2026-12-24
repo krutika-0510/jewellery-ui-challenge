@@ -1499,6 +1499,116 @@ img{max-width:100%}
  .campaign-image{height:64vw}
 }
 
+
+/* AURELLE — compact layout and strict image containment */
+html,body{max-width:100%;overflow-x:hidden}
+*,*::before,*::after{box-sizing:border-box}
+img,svg,video{max-width:100%}
+img{display:block}
+section,.section,.collection,.editorial-runway,.feature-studio,.craft,.story,.campaign{min-width:0}
+.section,.collection,.editorial-runway,.feature-studio,.craft{padding-top:clamp(48px,5.2vw,76px);padding-bottom:clamp(48px,5.2vw,76px)}
+.section-top{gap:18px;margin-bottom:24px}
+.section-top h2{font-size:clamp(32px,3.8vw,52px);line-height:1.02}
+.section-top p{font-size:10px;max-width:250px}
+.category-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:22px 14px}
+.category-card{transform:none!important;min-width:0}
+.category-image{height:auto;aspect-ratio:4/5;overflow:hidden;position:relative}
+.category-image img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center}
+.category-card strong{font-size:clamp(15px,1.25vw,18px);margin-top:9px}
+.category-card small{font-size:8px;letter-spacing:.1em}
+.product-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:28px 14px;align-items:start}
+.product-card,.product-card:nth-child(4n+2),.product-card:nth-child(4n+4){transform:none!important;min-width:0}
+.product-image{height:auto!important;aspect-ratio:4/5;min-height:0;max-height:none;overflow:hidden;position:relative;background:#eee8df}
+.product-image img{position:absolute;inset:0;width:100%;height:100%;max-width:100%;max-height:100%;padding:10px!important;object-fit:contain!important;object-position:center;mix-blend-mode:multiply;transform:none}
+.product-card:hover .product-image img{transform:scale(1.025)}
+.product-tag{top:9px;left:9px;max-width:calc(100% - 58px);padding:5px 7px;font-size:6px}
+.wish{width:29px;height:29px;right:8px;top:8px}
+.product-meta{padding-top:10px;min-width:0}
+.product-meta h3{font-size:clamp(14px,1.25vw,17px);min-height:0;line-height:1.2;margin:5px 0 9px;overflow-wrap:anywhere}
+.product-brand{font-size:6px;letter-spacing:.12em}
+.product-bottom{gap:6px;padding-top:8px}
+.price,.product-bottom .add{font-size:8px}
+.hero{gap:clamp(22px,3vw,42px);padding-top:54px;padding-bottom:58px}
+.hero h1{font-size:clamp(44px,4.8vw,66px)}
+.hero-art{height:clamp(300px,36vw,450px);max-height:450px;min-width:0}
+.hero-main{overflow:hidden}
+.hero-main img,.hero-inset img{width:100%;height:100%;object-fit:cover}
+.hero-seal{width:60px;height:60px;font-size:9px}
+.hero-inset{border-width:5px}
+.intro-stage{max-width:1040px;gap:28px}
+.intro-display{font-size:clamp(44px,5vw,68px)}
+.intro-art-wrap{width:min(38vw,480px);height:min(58vh,500px);min-height:0}
+.intro-art{width:80%;height:86%;max-width:100%;object-fit:cover}
+.story{min-height:0;padding-top:64px;padding-bottom:64px}
+.story h2{font-size:clamp(44px,5.3vw,70px)}
+.story-visual{height:clamp(270px,34vw,410px);min-width:0;overflow:hidden}
+.story-visual img{width:100%;height:100%;object-fit:cover}
+.film-chapter{height:120vh}
+.film-copy h2{font-size:clamp(44px,5.8vw,76px)}
+.runway-heading{margin-bottom:30px;gap:20px}
+.runway-heading h2{font-size:clamp(40px,5vw,66px)}
+.runway-gallery{grid-template-rows:minmax(250px,30vw) minmax(180px,22vw);gap:12px}
+.runway-gallery figure{min-width:0;min-height:0;overflow:hidden}
+.runway-gallery img{width:100%;height:100%;object-fit:cover}
+.occasion-grid{gap:12px}
+.occasion-card{height:clamp(250px,28vw,350px);min-width:0;overflow:hidden}
+.occasion-card img{width:100%;height:100%;object-fit:cover}
+.campaign{padding-top:20px;padding-bottom:64px}
+.campaign-inner{min-height:0}
+.campaign-copy{padding:clamp(32px,4vw,58px)}
+.campaign-copy h2{font-size:clamp(40px,4.8vw,64px)}
+.campaign-image{height:clamp(300px,36vw,430px);min-height:0;overflow:hidden}
+.campaign-image img{width:100%;height:100%;object-fit:cover}
+.feature-tile{min-height:clamp(220px,25vw,320px);overflow:hidden}
+.feature-tile img{width:100%;height:100%;object-fit:cover}
+.footer{padding-top:46px}
+@media(max-width:900px){
+ .category-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .product-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .hero-art{height:clamp(280px,40vw,370px)}
+ .intro-art-wrap{height:clamp(260px,40vh,370px)}
+ .occasion-card{height:290px}
+}
+@media(max-width:760px){
+ .section,.collection,.editorial-runway,.feature-studio,.craft{padding-top:48px;padding-bottom:48px}
+ .section-top{align-items:flex-start;flex-direction:column;gap:10px}
+ .section-top p{max-width:360px}
+ .category-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 12px}
+ .category-image{aspect-ratio:1/1.12}
+ .product-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 11px}
+ .product-image{aspect-ratio:4/5}
+ .product-meta h3{font-size:14px}
+ .hero{padding-top:38px;padding-bottom:42px}
+ .hero-art{height:clamp(250px,72vw,350px)}
+ .intro-stage{grid-template-columns:1fr 1fr;gap:12px}
+ .intro-art-wrap{width:100%;height:clamp(210px,36vh,280px)}
+ .story{padding-top:48px;padding-bottom:48px}
+ .story-visual{height:clamp(240px,65vw,330px)}
+ .runway-gallery{grid-template-rows:minmax(210px,60vw) minmax(160px,42vw);gap:9px}
+ .occasion-grid{grid-template-columns:1fr 1fr}
+ .occasion-card{height:250px}
+ .occasion-card:first-child{grid-column:span 2}
+ .campaign-inner{grid-template-columns:1fr}
+ .campaign-image{height:clamp(230px,62vw,330px)}
+}
+@media(max-width:480px){
+ .intro-stage{grid-template-columns:1fr;gap:8px}
+ .intro-art-wrap{height:160px;width:min(100%,260px)}
+ .hero-art{height:clamp(230px,70vw,300px)}
+ .category-grid{gap:18px 10px}
+ .category-card strong{font-size:15px}
+ .product-image{aspect-ratio:1/1.12}
+ .product-meta h3{font-size:13px}
+ .product-bottom{align-items:flex-start;flex-wrap:wrap}
+ .occasion-grid{grid-template-columns:1fr}
+ .occasion-card,.occasion-card:first-child{grid-column:auto;height:260px}
+ .runway-gallery{grid-template-columns:1fr 1fr;grid-template-rows:230px 150px}
+ .runway-gallery .runway-large{grid-row:span 2}
+}
+@media(prefers-reduced-motion:reduce){
+ .category-card,.product-card,.product-image img{transition:none!important}
+}
+
 </style>
 </head>
 <body>
