@@ -2865,93 +2865,119 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{ou
 
 
 <style id="aurelle-opening-refinement">
-/* Opening screen: one clear editorial composition, with the supplied jewellery photo fully visible. */
+/* AURELLE opening — restrained editorial composition */
 #cinemaIntro.intro-screen{
-  padding:26px clamp(24px,6vw,88px) 22px;
-  background:linear-gradient(115deg,#f4eef4 0%,#eee5ef 54%,#e7dce9 100%);
-  color:#302536;
+  position:fixed;inset:0;z-index:110;padding:24px clamp(28px,6vw,92px) 20px;
+  display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;
+  background:#f2eee9;color:#292321;
 }
-#cinemaIntro.intro-screen:before{inset:16px;border:1px solid #8d718c55}
+#cinemaIntro.intro-screen:before{
+  content:"";position:absolute;inset:18px;border:1px solid #b9a99b;
+  pointer-events:none;opacity:.72;
+}
 #cinemaIntro.intro-screen:after{
-  background:radial-gradient(ellipse at 78% 48%,#fff9 0%,transparent 47%),
-             linear-gradient(90deg,#f4eef4 0%,#f4eef4 38%,#f4eef400 78%);
+  content:"";position:absolute;inset:0;pointer-events:none;z-index:0;
+  background:radial-gradient(ellipse at 76% 48%,#d9c9bb66 0%,transparent 48%);
 }
-#cinemaIntro .intro-topline,
-#cinemaIntro .intro-bottomline{color:#6f5d70;font-size:8px;letter-spacing:.18em}
-#cinemaIntro .intro-topline i,
-#cinemaIntro .intro-bottomline b{color:#9b785e}
+#cinemaIntro .intro-grain,#cinemaIntro .intro-light,#cinemaIntro .intro-frame-lines{display:none}
+#cinemaIntro .intro-topline,#cinemaIntro .intro-bottomline{
+  position:relative;z-index:3;color:#756a62;font:600 8px var(--sans);
+  letter-spacing:.18em;text-transform:uppercase;
+}
+#cinemaIntro .intro-topline i,#cinemaIntro .intro-bottomline b{color:#98765b}
 #cinemaIntro .intro-stage{
-  width:min(1240px,100%);height:min(72vh,690px);min-height:430px;
-  grid-template-columns:minmax(0,.88fr) minmax(0,1.12fr);
-  gap:clamp(24px,4vw,64px);align-items:center;
+  position:relative;z-index:2;width:min(1280px,100%);height:min(73vh,720px);
+  min-height:420px;margin:auto;display:grid;
+  grid-template-columns:minmax(0,.86fr) minmax(0,1.14fr);
+  gap:clamp(30px,5vw,78px);align-items:center;
 }
-#cinemaIntro .intro-copy{max-width:500px;padding:0 0 0 clamp(0px,2vw,28px)}
-#cinemaIntro .intro-eyebrow{color:#96775f;font-size:9px;letter-spacing:.2em;margin-bottom:25px}
+#cinemaIntro .intro-copy{
+  width:100%;max-width:520px;padding:0 0 0 clamp(0px,2.5vw,34px);
+}
+#cinemaIntro .intro-eyebrow{
+  display:block;margin:0 0 26px;color:#8e7059;
+  font:600 9px var(--sans);letter-spacing:.2em;opacity:1;animation:none;
+}
 #cinemaIntro .intro-display{
-  color:#302536;font:400 clamp(58px,7.2vw,104px)/.94 var(--serif);
-  letter-spacing:-.055em;max-width:560px;overflow:visible;
+  margin:0;color:#2c2522;font:400 clamp(62px,7.5vw,108px)/.96 var(--serif);
+  letter-spacing:-.065em;max-width:540px;
 }
-#cinemaIntro .intro-display span{font-weight:400}
-#cinemaIntro .intro-display em{color:#765b79;font:italic 400 1em/.98 var(--serif);letter-spacing:-.06em;margin-left:0}
-#cinemaIntro .intro-line{color:#554b55;font:400 clamp(17px,1.7vw,21px)/1.5 var(--serif);letter-spacing:0}
-#cinemaIntro .intro-line em{color:#96775f}
-#cinemaIntro .intro-index{color:#857587;font-size:8px;letter-spacing:.16em}
-#cinemaIntro .intro-rule{background:linear-gradient(90deg,#a8876b,transparent);margin:27px 0 20px}
+#cinemaIntro .intro-display span,#cinemaIntro .intro-display em{
+  display:block;opacity:1;animation:none;transform:none;
+}
+#cinemaIntro .intro-display em{
+  margin:0;color:#785a50;font-style:italic;font-weight:400;letter-spacing:-.07em;
+}
+#cinemaIntro .intro-rule{
+  width:94px;height:1px;margin:27px 0 20px;
+  background:#a98769;transform:none;animation:none;
+}
+#cinemaIntro .intro-line{
+  margin:0;color:#655a53;font:400 clamp(17px,1.65vw,21px)/1.55 var(--serif);
+  opacity:1;animation:none;
+}
+#cinemaIntro .intro-line em{color:#98765b}
+#cinemaIntro .intro-index{
+  display:block;margin-top:25px;color:#8b7d72;
+  font:600 8px var(--sans);letter-spacing:.17em;opacity:1;animation:none;
+}
 #cinemaIntro .intro-enter{
-  margin-top:28px;padding:0 0 11px;border:0;border-bottom:1px solid #98785f;
-  color:#49384c;font-size:9px;letter-spacing:.17em;gap:28px;
+  display:inline-flex;align-items:center;gap:34px;margin-top:32px;padding:0 0 12px;
+  border:0;border-bottom:1px solid #9a7a61;background:transparent;color:#342b27;
+  font:600 9px var(--sans);letter-spacing:.16em;text-transform:uppercase;
+  opacity:1;animation:none;transition:gap .25s ease,color .25s ease;
 }
-#cinemaIntro .intro-enter span{font:600 9px var(--sans)}
-#cinemaIntro .intro-enter b{color:#98785f;font-size:17px}
-#cinemaIntro .intro-art{height:min(66vh,590px);min-height:360px;max-width:620px;width:100%;justify-self:end}
+#cinemaIntro .intro-enter:hover{gap:43px;color:#8a644a}
+#cinemaIntro .intro-enter b{color:#98765b;font:400 18px var(--sans)}
+#cinemaIntro .intro-art{
+  position:relative;width:100%;height:min(66vh,610px);min-height:350px;
+  max-width:690px;justify-self:end;display:grid;place-items:center;perspective:none;
+}
 #cinemaIntro .intro-art-backdrop{
-  inset:4% 1% 3% 10%;clip-path:none;transform:none;opacity:1;
-  background:linear-gradient(145deg,#e2d4e2,#d3c1d5 58%,#c7b4ca);
-  border:1px solid #fff9;
+  position:absolute;inset:3% 2% 3% 8%;clip-path:none;transform:none;opacity:1;
+  background:#e5ddd4;border:1px solid #d4c7ba;animation:none;
 }
 #cinemaIntro .intro-art-image{
-  inset:7% 8% 7% 16%;clip-path:none;animation:none;opacity:1;
-  background:#eee6ef;box-shadow:0 22px 55px #49364b22;
-  display:grid;place-items:center;
+  position:absolute;inset:7% 8% 7% 14%;display:grid;place-items:center;
+  overflow:hidden;clip-path:none;opacity:1;animation:none;
+  background:#eee9e3;box-shadow:0 20px 48px #352a2418;
 }
 #cinemaIntro .intro-art-image img{
-  width:100%;height:100%;object-fit:contain;object-position:center;
-  padding:clamp(8px,2vw,24px);filter:none;transform:none;animation:none;
+  display:block;width:100%;height:100%;padding:clamp(12px,2.2vw,28px);
+  object-fit:contain;object-position:center;filter:none;transform:none;animation:none;
 }
-#cinemaIntro .intro-art-reflection{display:none}
-#cinemaIntro .intro-art-orbit{inset:0 0 0 4%;border-color:#96799a70;transform:rotate(-12deg) scaleY(.78)}
-#cinemaIntro .intro-art-index,#cinemaIntro .intro-art-caption{color:#65566a;font-size:7px}
-#cinemaIntro .intro-art-stamp{
-  width:78px;height:78px;right:1%;bottom:5%;background:#f6eff6eF;
-  border-color:#9d8067;color:#59445c;box-shadow:0 12px 30px #49364b20;
-}
+#cinemaIntro .intro-art-reflection,#cinemaIntro .intro-art-orbit,
+#cinemaIntro .intro-art-index,#cinemaIntro .intro-art-caption,
+#cinemaIntro .intro-art-stamp{display:none}
+#cinemaIntro.intro-screen.is-leaving{clip-path:inset(0 0 100% 0);transition:clip-path .75s cubic-bezier(.7,0,.2,1)}
 @media(max-width:760px){
   #cinemaIntro.intro-screen{padding:20px 22px 18px}
+  #cinemaIntro.intro-screen:before{inset:10px}
+  #cinemaIntro .intro-topline,#cinemaIntro .intro-bottomline{font-size:6px;letter-spacing:.1em}
   #cinemaIntro .intro-stage{
     height:auto;min-height:0;display:flex;flex-direction:column-reverse;
-    justify-content:center;gap:12px;padding:12px 0;width:100%;
+    justify-content:center;gap:20px;padding:12px 0;
   }
-  #cinemaIntro .intro-art{height:clamp(210px,34vh,300px);min-height:0;width:min(100%,430px);max-width:none}
-  #cinemaIntro .intro-art-image{inset:4% 8%}
-  #cinemaIntro .intro-art-backdrop{inset:2% 4% 2% 12%}
-  #cinemaIntro .intro-art-image img{padding:7px}
-  #cinemaIntro .intro-copy{width:100%;max-width:100%;padding:0 4px;text-align:center;align-items:center}
-  #cinemaIntro .intro-eyebrow{font-size:7px;letter-spacing:.15em;margin-bottom:12px}
-  #cinemaIntro .intro-display{font-size:clamp(46px,10vw,68px);line-height:.98;text-align:center}
-  #cinemaIntro .intro-display em{margin:0}
-  #cinemaIntro .intro-rule{margin:13px 0 10px;width:82px}
-  #cinemaIntro .intro-line{font-size:15px;text-align:center}
+  #cinemaIntro .intro-art{height:clamp(210px,34vh,290px);min-height:0;width:min(100%,440px);max-width:none}
+  #cinemaIntro .intro-art-backdrop{inset:2% 2% 2% 8%}
+  #cinemaIntro .intro-art-image{inset:5% 7%}
+  #cinemaIntro .intro-art-image img{padding:8px}
+  #cinemaIntro .intro-copy{max-width:440px;padding:0 4px;text-align:center}
+  #cinemaIntro .intro-eyebrow{font-size:7px;margin-bottom:12px;letter-spacing:.15em}
+  #cinemaIntro .intro-display{font-size:clamp(45px,10vw,66px);line-height:1}
+  #cinemaIntro .intro-rule{width:66px;margin:12px auto}
+  #cinemaIntro .intro-line{font-size:15px;line-height:1.4}
   #cinemaIntro .intro-index{font-size:6px;margin-top:10px}
-  #cinemaIntro .intro-enter{margin-top:14px;font-size:8px}
-  #cinemaIntro .intro-art-stamp{width:58px;height:58px;font-size:10px;right:0}
-  #cinemaIntro .intro-art-stamp small{font-size:5px}
-  #cinemaIntro .intro-art-caption,#cinemaIntro .intro-art-index{display:none}
-  #cinemaIntro .intro-topline,#cinemaIntro .intro-bottomline{font-size:6px;letter-spacing:.08em}
+  #cinemaIntro .intro-enter{margin-top:14px;font-size:8px;gap:20px;padding-bottom:8px}
 }
-@media(max-height:700px) and (min-width:761px){
-  #cinemaIntro .intro-stage{height:64vh;min-height:360px}
-  #cinemaIntro .intro-art{height:58vh;min-height:320px}
-  #cinemaIntro .intro-display{font-size:clamp(54px,6.4vw,88px)}
+@media(max-height:680px) and (min-width:761px){
+  #cinemaIntro .intro-stage{height:66vh;min-height:340px}
+  #cinemaIntro .intro-art{height:58vh;min-height:300px}
+  #cinemaIntro .intro-display{font-size:clamp(54px,6.3vw,84px)}
+  #cinemaIntro .intro-eyebrow{margin-bottom:16px}
+  #cinemaIntro .intro-rule{margin:18px 0 14px}
+  #cinemaIntro .intro-index{margin-top:16px}
+  #cinemaIntro .intro-enter{margin-top:20px}
 }
 </style>
 
