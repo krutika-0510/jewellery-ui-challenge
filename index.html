@@ -1366,6 +1366,139 @@ html.aurelle-motion-ready{scroll-behavior:smooth;scroll-padding-top:86px}
  .aurelle-motion-ready .motion-scene,.aurelle-motion-ready .hero .hero-copy>*{opacity:1!important;transform:none!important;filter:none!important}
  .aurelle-motion-ready .hero-main img,.aurelle-motion-ready .film-image img,.aurelle-motion-ready .story-visual img,.aurelle-motion-ready .campaign-image img,.aurelle-motion-ready .runway-gallery figure img{transform:none!important}
 }
+
+/* AURELLE — proportion correction: quiet luxury, controlled scale */
+:root{--gutter:clamp(24px,5vw,72px)}
+body{font-size:13px;overflow-x:hidden}
+img{max-width:100%}
+.intro-screen#cinemaIntro{padding:24px var(--gutter) 20px}
+.intro-stage{width:min(1120px,100%);grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);gap:clamp(28px,4vw,60px)}
+.intro-copy{max-width:430px}
+.intro-display{font-size:clamp(48px,5.5vw,76px);line-height:.94;letter-spacing:-.065em}
+.intro-line{font-size:clamp(14px,1.25vw,18px);line-height:1.5}
+.intro-art{height:clamp(300px,54vh,500px);min-height:0;max-width:560px}
+.intro-art-image{inset:7% 8% 7% 14%}
+.intro-art-stamp{width:66px;height:66px;font-size:10px}
+.hero{width:100%;min-height:0;grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);gap:clamp(28px,4vw,60px);padding:clamp(54px,6vw,82px) var(--gutter)}
+.hero-copy{max-width:440px}
+.hero h1{font-size:clamp(48px,5.2vw,72px);line-height:.98;letter-spacing:-.06em;margin:17px 0}
+.hero-copy p{font-size:11px;line-height:1.8;max-width:330px}
+.hero-art{height:clamp(330px,39vw,500px);max-height:560px}
+.hero-main{inset:0 7% 0 8%}
+.hero-inset{width:22%;height:27%}
+.hero-seal{width:68px;height:68px;font-size:10px}
+.section,.collection,.editorial-runway,.feature-studio,.craft{padding:clamp(64px,7vw,96px) var(--gutter)}
+.section-top{max-width:1240px;margin-bottom:30px}
+.section-top h2{font-size:clamp(36px,4.2vw,58px);line-height:1.02;letter-spacing:-.045em}
+.section-top p{font-size:10px;max-width:270px;line-height:1.8}
+.story{min-height:0;grid-template-columns:1.05fr .95fr;gap:5vw;padding:clamp(70px,8vw,108px) var(--gutter)}
+.story h2{font-size:clamp(48px,5.8vw,78px);line-height:.98;letter-spacing:-.055em}
+.story p{font-size:11px;line-height:1.85;max-width:420px}
+.story-visual{height:clamp(300px,38vw,470px)}
+.film-chapter{height:155vh}
+.film-sticky{min-height:540px}
+.film-copy{max-width:520px}
+.film-copy h2{font-size:clamp(52px,6.8vw,92px);line-height:.9;letter-spacing:-.065em;margin:20px 0}
+.film-copy p{font-size:11px;line-height:1.8;max-width:320px}
+.runway-heading h2{font-size:clamp(42px,5.4vw,72px)}
+.runway-gallery{grid-template-rows:minmax(280px,32vw) minmax(200px,23vw);gap:12px}
+.category-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:28px 16px}
+.category-image{height:clamp(160px,17vw,235px)}
+.category-card strong{font-size:clamp(16px,1.45vw,20px);margin-top:11px}
+.collection-tools{margin-bottom:24px}
+.product-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:32px 16px}
+.product-image{height:clamp(190px,21vw,285px)}
+.product-image img{padding:12px;object-fit:contain}
+.product-meta{padding-top:11px}
+.product-meta h3{font-size:clamp(15px,1.25vw,18px);line-height:1.2;min-height:2.4em;margin:6px 0 10px}
+.price{font-size:9px}
+.product-brand,.product-tag,.product-bottom .add{font-size:7px}
+.feature-grid{gap:14px}
+.feature-tile{min-height:clamp(260px,30vw,390px)}
+.feature-tile h3{font-size:clamp(22px,2.2vw,30px)}
+.craft h2{font-size:clamp(42px,5.2vw,70px)}
+.craft-item strong{font-size:18px}
+.occasion-grid{gap:14px}
+.occasion-card{height:clamp(250px,29vw,380px)}
+.campaign-inner{min-height:0;grid-template-columns:.9fr 1.1fr}
+.campaign-copy{padding:clamp(48px,6vw,82px) var(--gutter)}
+.campaign-copy h2{font-size:clamp(44px,5.2vw,70px);line-height:.98}
+.campaign-copy p{font-size:11px;line-height:1.8}
+.campaign-image{min-height:0;height:clamp(360px,42vw,520px)}
+.footer{padding:52px var(--gutter) 20px}
+.footer-logo{font-size:25px}
+.recent-section{padding:48px var(--gutter)}
+/* Tablet */
+@media(max-width:900px){
+ .intro-stage{grid-template-columns:.95fr 1.05fr;gap:20px}
+ .intro-display{font-size:clamp(44px,6vw,62px)}
+ .intro-art{height:clamp(280px,43vh,390px)}
+ .hero{min-height:0;grid-template-columns:.95fr 1.05fr;gap:22px}
+ .hero h1{font-size:clamp(44px,5.5vw,60px)}
+ .hero-art{height:clamp(300px,43vw,400px)}
+ .hero-inset,.hero-seal{display:none}
+ .category-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .category-image{height:clamp(180px,28vw,250px)}
+ .product-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .product-image{height:clamp(190px,25vw,250px)}
+ .campaign-inner{grid-template-columns:1fr 1fr}
+ .campaign-image{height:430px}
+}
+/* Mobile */
+@media(max-width:760px){
+ :root{--gutter:22px}
+ .intro-screen#cinemaIntro{padding:18px var(--gutter) 16px}
+ .intro-stage{grid-template-columns:1fr 1fr;gap:14px}
+ .intro-copy{max-width:100%}
+ .intro-display{font-size:clamp(38px,7vw,52px);margin:12px 0}
+ .intro-line{font-size:13px}
+ .intro-art{height:clamp(220px,38vh,300px);min-height:0}
+ .intro-art-stamp{display:none}
+ .hero{grid-template-columns:1fr;padding:44px var(--gutter) 48px;gap:20px}
+ .hero h1{font-size:clamp(44px,8vw,58px)}
+ .hero-art{height:clamp(280px,68vw,390px);max-height:none}
+ .hero-main{inset:0 5% 0 7%}
+ .section,.collection,.editorial-runway,.feature-studio,.craft{padding:58px var(--gutter)}
+ .section-top{margin-bottom:24px}
+ .section-top h2{font-size:clamp(34px,7vw,46px)}
+ .story{grid-template-columns:1fr;gap:24px;padding:62px var(--gutter)}
+ .story h2{font-size:clamp(44px,8vw,60px)}
+ .story-visual{height:clamp(260px,68vw,360px)}
+ .film-chapter{height:130vh}
+ .film-sticky{min-height:500px}
+ .film-copy{left:var(--gutter);right:var(--gutter);max-width:440px}
+ .film-copy h2{font-size:clamp(44px,8vw,62px)}
+ .runway-heading h2{font-size:clamp(40px,8vw,56px)}
+ .runway-gallery{grid-template-rows:minmax(230px,65vw) minmax(170px,45vw)}
+ .product-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 12px}
+ .product-image{height:clamp(180px,54vw,250px)}
+ .product-meta h3{font-size:15px}
+ .feature-tile{min-height:260px}
+ .occasion-card{height:clamp(240px,60vw,320px)}
+ .campaign-inner{grid-template-columns:1fr}
+ .campaign-copy{padding:50px var(--gutter)}
+ .campaign-copy h2{font-size:clamp(42px,8vw,58px)}
+ .campaign-image{height:58vw;min-height:240px}
+}
+@media(max-width:480px){
+ .intro-stage{grid-template-columns:1fr;gap:8px}
+ .intro-copy{max-width:330px}
+ .intro-display{font-size:clamp(42px,11vw,54px)}
+ .intro-art{height:clamp(145px,25vh,190px);max-height:190px}
+ .intro-art-image,.intro-art-reflection{inset:0 10%}
+ .intro-art-orbit,.intro-art-index,.intro-art-caption{display:none}
+ .hero h1{font-size:clamp(42px,11vw,54px)}
+ .hero-art{height:clamp(260px,78vw,340px)}
+ .section-top h2{font-size:clamp(32px,8vw,40px)}
+ .category-image{height:clamp(150px,43vw,190px)}
+ .product-image{height:clamp(165px,51vw,220px)}
+ .product-meta h3{font-size:14px}
+ .film-copy h2{font-size:clamp(40px,10vw,50px)}
+ .occasion-grid{grid-template-columns:1fr}
+ .occasion-card{height:280px}
+ .campaign-image{height:64vw}
+}
+
 </style>
 </head>
 <body>
